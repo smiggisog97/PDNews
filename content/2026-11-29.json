@@ -1,0 +1,709 @@
+{
+  "date": "2026-11-29",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1OvjOoirm1tw85JRyNJUaP08T1_Ck-dFupfs5aZtbeWo/edit",
+  "highlights": [
+    {
+      "headline": "GPT-6.2 launches, limits spark debate",
+      "summary": "OpenAI cut Astra API pricing 20%, while HN disputes usage limits.",
+      "ref": "gpt62-limits"
+    },
+    {
+      "headline": "Figma agent is generally available",
+      "summary": "It works from your published libraries.",
+      "ref": "figma-agent-ga"
+    },
+    {
+      "headline": "Lovable Drafts branch your app",
+      "summary": "Compare versions in parallel, publish one.",
+      "ref": "lovable-drafts"
+    },
+    {
+      "headline": "Gmail MCP drafts but does not send",
+      "summary": "A deliberate human-approval gate.",
+      "ref": "gmail-mcp-draft-only"
+    },
+    {
+      "headline": "Agents get sandboxes and eyes",
+      "summary": "Cua and Chrome DevTools MCP trend.",
+      "ref": "gh-chrome-mcp"
+    }
+  ],
+  "section_notes": {
+    "AI Industry News": "Quiet 24 hours. Items span the past 12 days and some figures come from secondary coverage."
+  },
+  "entries": [
+    {
+      "id": "gpt62-limits",
+      "section": "AI Industry News",
+      "headline": "GPT-6.2 launches with cheaper Astra pricing, and a fight over usage limits",
+      "summary": "[OpenAI](https://openai.com) released GPT-6.2 Astra and Sol on Nov 17. [AI Weekly](https://aiweekly.co/alerts/openai-ships-gpt-62-astra-at-840-20-below-gpt-6-astra) reports Astra API pricing at $8 input and $40 output per million tokens, 20% below GPT-6 Astra. [Sovereign Magazine](https://www.sovereignmagazine.com/article/openai-gpt-6-2-astra-sol-usage-limits) says ChatGPT and Codex move to a single token allowance in December. A [Hacker News thread](https://news.ycombinator.com/item?id=50651117) (473 points) claims Astra limits now run out 40% faster. OpenAI has not confirmed that figure.",
+      "why_it_matters": "Cheaper tokens and tighter caps can both be true. If your team lives in Codex or ChatGPT all day, the December allowance change matters more than the API price.",
+      "links": [
+        {
+          "label": "AI Weekly: GPT-6.2 Astra pricing",
+          "url": "https://aiweekly.co/alerts/openai-ships-gpt-62-astra-at-840-20-below-gpt-6-astra"
+        },
+        {
+          "label": "Sovereign Magazine: GPT-6.2 usage limits",
+          "url": "https://www.sovereignmagazine.com/article/openai-gpt-6-2-astra-sol-usage-limits"
+        },
+        {
+          "label": "Hacker News: usage cut thread",
+          "url": "https://news.ycombinator.com/item?id=50651117"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Nov 17 to 29",
+      "lead": true,
+      "takeaway": {
+        "label": "For builders",
+        "text": "Track tokens per finished task in your own workflow before December, so a limit change does not surprise you mid-sprint."
+      }
+    },
+    {
+      "id": "gmail-mcp-draft-only",
+      "section": "AI Industry News",
+      "headline": "Google's official Gmail MCP server can read and draft, but not send",
+      "summary": "[Google](https://blog.google)'s [Gmail MCP server docs](https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server) list search, thread retrieval, labels and draft creation, with no send tool. A [Hacker News thread](https://news.ycombinator.com/item?id=50653477) (282 points, 237 comments) debates Google steering agents to its own MCP servers. [Drag](https://www.dragapp.com/blog/gmail-mcp-server/) notes third-party servers do expose send, and says Google's own Claude connector may differ, which it could not verify.",
+      "why_it_matters": "Vendors are deciding which actions agents get. Human-approves-send is a product decision you can copy or work around.",
+      "links": [
+        {
+          "label": "Google: Configure the Gmail MCP server",
+          "url": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server"
+        },
+        {
+          "label": "Hacker News: Gmail MCP thread",
+          "url": "https://news.ycombinator.com/item?id=50653477"
+        },
+        {
+          "label": "Drag: Gmail MCP server guide",
+          "url": "https://www.dragapp.com/blog/gmail-mcp-server/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Nov 28",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Check a server's tool list before you design an agent flow around it."
+      }
+    },
+    {
+      "id": "figma-agent-ga",
+      "section": "Product Design & UX",
+      "headline": "Figma agent reaches general availability with library-aware tools",
+      "summary": "[Figma](https://www.figma.com)'s design agent is now generally available, per [Figma's blog](https://www.figma.com/blog/agent-custom-tools-context-skills/) and [AI Market Watch](https://www.ai-market-watch.com/news/figma-makes-its-ai-product-design-agent-generally-available-nu3wfv). Figma lists better latency, better access to Figma context, and tools that guide it to your design libraries. You pick a published library from the prompt box, and the agent uses its styles, components and variables. Full seats on Professional, Organization, Enterprise and some Education plans can use it, and Figma's AI credits apply. I could not find the primary GA post, so check dates in your plan.",
+      "why_it_matters": "The agent draws from your real design system instead of inventing components. That is the difference between a demo and something a team can review.",
+      "links": [
+        {
+          "label": "Figma: Agent custom tools and context",
+          "url": "https://www.figma.com/blog/agent-custom-tools-context-skills/"
+        },
+        {
+          "label": "AI Market Watch: Figma agent GA",
+          "url": "https://www.ai-market-watch.com/news/figma-makes-its-ai-product-design-agent-generally-available-nu3wfv"
+        },
+        {
+          "label": "Figma: How to put your design system to work with the agent",
+          "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "why_label": "Practical value",
+      "kicker": "Nov 2026",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Tidy variable names and component descriptions first. The agent is only as good as the library it reads."
+      }
+    },
+    {
+      "id": "lovable-drafts",
+      "section": "Product Design & UX",
+      "headline": "Lovable Drafts: explore versions of an app in parallel",
+      "summary": "[Lovable](https://lovable.dev)'s [Drafts](https://lovable.dev/blog/introducing-drafts) are copies of a project, each with its own chat and preview. Teams compare versions side by side, and nothing goes live until a draft is accepted and published. You can ask Lovable to spin up variants for you. An Update action rebases a draft onto the latest project version. Early coverage says the first release focused on front-end changes, though other Lovable pages suggest this has widened.",
+      "why_it_matters": "Exploration without risk to the live app is how designers actually work. It also makes variant review a team activity.",
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        },
+        {
+          "label": "Lovable docs: Drafts",
+          "url": "https://docs.lovable.dev/features/drafts.md"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "why_label": "Practical value",
+      "kicker": "Nov 18"
+    },
+    {
+      "id": "figma-oauth-allowlist",
+      "section": "Product Design & UX",
+      "headline": "Figma adds admin allowlists for OAuth apps and MCP clients",
+      "summary": "Release notes aggregated by [Releasebot](https://releasebot.io/updates/figma) say [Figma](https://www.figma.com) admins on Organization and Enterprise plans can approve OAuth apps, including MCP clients such as [Cursor](https://cursor.com), through an allowlist. A Nov 3 release also lets code layers pick up prototype connections from frames. Releasebot is a secondary source, so confirm in your admin settings.",
+      "why_it_matters": "Design systems are becoming agent surfaces, and admins want control over which clients touch them.",
+      "links": [
+        {
+          "label": "Releasebot: Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "why_label": "Practical value",
+      "kicker": "Nov 2026"
+    },
+    {
+      "id": "tool-figma-agent",
+      "section": "New AI Tools",
+      "headline": "Figma agent",
+      "summary": "Figma's native design agent that builds and edits on the canvas using your published libraries.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Figma agent",
+          "url": "https://www.figma.com/agents"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 9,
+      "date": "2026-11-29",
+      "audience": "Product designers with a maintained design system.",
+      "kicker": "GA"
+    },
+    {
+      "id": "tool-lovable-drafts",
+      "section": "New AI Tools",
+      "headline": "Lovable Drafts",
+      "summary": "Parallel copies of a Lovable project, each with its own chat and preview, published only when accepted.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Lovable Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-11-29",
+      "audience": "Designers and PMs who prototype working apps.",
+      "kicker": "Nov 18"
+    },
+    {
+      "id": "tool-chrome-mcp",
+      "section": "New AI Tools",
+      "headline": "Chrome DevTools MCP",
+      "summary": "An MCP server that lets coding agents inspect and debug a live Chrome session. Source: [repo](https://github.com/ChromeDevTools/chrome-devtools-mcp).",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Chrome DevTools MCP",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-11-29",
+      "audience": "Designers and engineers who want agents to check real rendered UI."
+    },
+    {
+      "id": "tool-moat",
+      "section": "New AI Tools",
+      "headline": "Moat",
+      "summary": "Pitched on Hacker News as an OpenRouter replacement for routing between models. 262 points, 150 comments. Details are thin, so read the page before relying on it.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Moat",
+          "url": "https://commandcode.ai/moat"
+        },
+        {
+          "label": "Hacker News: Moat thread",
+          "url": "https://news.ycombinator.com/item?id=50652184"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-11-29",
+      "audience": "Builders who switch models by cost per task.",
+      "kicker": "Nov 28"
+    },
+    {
+      "id": "tool-headroom",
+      "section": "New AI Tools",
+      "headline": "Headroom",
+      "summary": "A token compression library and MCP server, reported as gaining GitHub stars. Star counts come from a digest and are unverified.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-11-29",
+      "audience": "Anyone hitting context or token limits in agent workflows."
+    },
+    {
+      "id": "tool-cua",
+      "section": "New AI Tools",
+      "headline": "Cua",
+      "summary": "Drivers and sandboxes for computer-use agents, so agents can operate a desktop in isolation.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Cua",
+          "url": "https://github.com/trycua/cua"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-11-29",
+      "audience": "Teams testing agents that click through real UIs."
+    },
+    {
+      "id": "trend-gating",
+      "section": "Trends to Watch",
+      "headline": "Vendors decide what agents may do",
+      "summary": "Gmail's MCP server drafts but does not send, and Figma admins now allowlist MCP clients. Capability is being shaped per action, not just per product.",
+      "why_it_matters": "Agent UX is permission design. Approval steps and scopes are now interface work.",
+      "links": [
+        {
+          "label": "Google: Configure the Gmail MCP server",
+          "url": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server"
+        },
+        {
+          "label": "Releasebot: Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Study OAuth scopes and MCP tool lists as a design material."
+      }
+    },
+    {
+      "id": "trend-parallel",
+      "section": "Trends to Watch",
+      "headline": "Parallel drafts replace linear iteration",
+      "summary": "[Lovable](https://lovable.dev) Drafts and Figma's library-aware agent both let you branch ideas safely. Compare options, then merge one.",
+      "why_it_matters": "Comparing three variants beats refining one. Review skills matter more than generation skills.",
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        },
+        {
+          "label": "Figma: Agent custom tools and context",
+          "url": "https://www.figma.com/blog/agent-custom-tools-context-skills/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Practice writing evaluation criteria before you generate variants."
+      }
+    },
+    {
+      "id": "trend-cost",
+      "section": "Trends to Watch",
+      "headline": "Token budgets shape product choices",
+      "summary": "GPT-6.2 cut Astra's API price while ChatGPT and Codex move to token allowances in December, and users argue over limits.",
+      "why_it_matters": "Cost per finished task now decides which tool a team adopts.",
+      "links": [
+        {
+          "label": "AI Weekly: GPT-6.2 Astra pricing",
+          "url": "https://aiweekly.co/alerts/openai-ships-gpt-62-astra-at-840-20-below-gpt-6-astra"
+        },
+        {
+          "label": "Hacker News: usage cut thread",
+          "url": "https://news.ycombinator.com/item?id=50651117"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Measure tokens per accepted output in your own workflow."
+      }
+    },
+    {
+      "id": "insp-drafts",
+      "section": "Product Design Inspiration",
+      "headline": "Lovable Drafts: safe branching",
+      "summary": "Each draft is a copy with its own chat and preview. Nothing ships until you accept it.",
+      "why_it_matters": "Separating exploring from publishing removes the fear of breaking the live app.",
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "insp-library-picker",
+      "section": "Product Design Inspiration",
+      "headline": "Figma agent: pick a library in the prompt box",
+      "summary": "You choose a published library inside the prompt box, and the agent draws on its styles, components and variables.",
+      "why_it_matters": "The constraint sits where the intent is typed, so output stays on system.",
+      "links": [
+        {
+          "label": "Figma: How to put your design system to work with the agent",
+          "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "insp-draft-send",
+      "section": "Product Design Inspiration",
+      "headline": "Gmail MCP: drafts, human sends",
+      "summary": "The agent creates a draft and a person opens it and presses send.",
+      "why_it_matters": "A visible approval step is a trust pattern users understand immediately.",
+      "links": [
+        {
+          "label": "Google: Configure the Gmail MCP server",
+          "url": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "gh-cua",
+      "section": "GitHub & Open Source",
+      "headline": "trycua/cua",
+      "summary": "Drivers and sandboxes for computer-use agents.",
+      "why_it_matters": "Computer-use agents need isolated, repeatable environments, and this packages them.",
+      "links": [
+        {
+          "label": "trycua/cua",
+          "url": "https://github.com/trycua/cua"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Digest, Nov 27"
+    },
+    {
+      "id": "gh-headroom",
+      "section": "GitHub & Open Source",
+      "headline": "headroomlabs-ai/headroom",
+      "summary": "A token compression library that also runs as an MCP server.",
+      "why_it_matters": "Token cost is the new bottleneck, and compression is an easy lever.",
+      "links": [
+        {
+          "label": "headroomlabs-ai/headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Digest, Nov 27"
+    },
+    {
+      "id": "gh-chrome-mcp",
+      "section": "GitHub & Open Source",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "Lets coding agents inspect and debug live Chrome.",
+      "why_it_matters": "Agents can verify the UI they build instead of guessing.",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29"
+    },
+    {
+      "id": "buzz-photoshop",
+      "section": "Social Buzz",
+      "headline": "Photographers warned about Photoshop AI features",
+      "summary": "The [New York Times item](https://news.ycombinator.com/item?id=50647673) drew 660 points and 525 comments on Hacker News. Only the headline was available to me, so read the thread for substance.",
+      "why_it_matters": "AI features in creative tools are a trust and defaults question, not just a capability one.",
+      "links": [
+        {
+          "label": "Hacker News: Photoshop thread",
+          "url": "https://news.ycombinator.com/item?id=50647673"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Hacker News"
+    },
+    {
+      "id": "buzz-moat",
+      "section": "Social Buzz",
+      "headline": "Moat as an OpenRouter replacement",
+      "summary": "262 points and 150 comments on model routing without lock-in.",
+      "why_it_matters": "Teams want to switch models by price and quality.",
+      "links": [
+        {
+          "label": "Hacker News: Moat thread",
+          "url": "https://news.ycombinator.com/item?id=50652184"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Hacker News"
+    },
+    {
+      "id": "buzz-grh",
+      "section": "Social Buzz",
+      "headline": "Shorter GRH Lean verification from Anthropic",
+      "summary": "550 points and 349 comments. I read only the title, so treat it as a pointer.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Hacker News: GRH Lean thread",
+          "url": "https://news.ycombinator.com/item?id=50648050"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Hacker News"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "How to put your design system to work with the Figma agent",
+      "summary": "Figma's walkthrough for connecting libraries to the agent.",
+      "why_it_matters": "It applies directly to this week's GA.",
+      "links": [
+        {
+          "label": "Figma blog",
+          "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Article",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Library hygiene for agents."
+      }
+    },
+    {
+      "id": "learn-video",
+      "section": "Learning Corner",
+      "headline": "From Figma to Code: Build an Agent-Ready Design System With Claude",
+      "summary": "Turns a Figma design system into a React library with Claude Code and Figma MCP.",
+      "why_it_matters": "Shows the design to code loop end to end.",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=tUnrxo0qTAw"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Video",
+      "takeaway": {
+        "label": "Learn",
+        "text": "MCP based design to code handoff."
+      }
+    },
+    {
+      "id": "learn-github",
+      "section": "Learning Corner",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "Agent access to a live browser.",
+      "why_it_matters": "Try it on a page you designed.",
+      "links": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "GitHub",
+      "takeaway": {
+        "label": "Learn",
+        "text": "How agents verify UI."
+      }
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Lovable: Introducing Drafts",
+      "summary": "A concise look at a branching pattern.",
+      "why_it_matters": "Study the interaction model.",
+      "links": [
+        {
+          "label": "Lovable blog",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "Design resource",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Explore versus publish."
+      }
+    },
+    {
+      "id": "learn-workflow",
+      "section": "Learning Corner",
+      "headline": "Notion's Agent Operating Guide",
+      "summary": "Notion's MCP setup prompt asks agents to keep user preferences in an Agent Operating Guide page and to treat retrieved content as information, not instructions.",
+      "why_it_matters": "A reusable pattern for persistent agent preferences.",
+      "links": [
+        {
+          "label": "Notion MCP setup prompt",
+          "url": "https://developers.notion.com/prompts/setup/versions/0.0.5"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "AI workflow",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write your own operating guide."
+      }
+    },
+    {
+      "id": "opp-agent-ready",
+      "section": "Opportunities",
+      "headline": "Agent-ready design systems",
+      "summary": "Teams adopting the Figma agent need libraries with clean names, tokens and descriptions. Audit and fix them as a service.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Figma agent",
+          "url": "https://www.figma.com/agents"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29"
+    },
+    {
+      "id": "opp-approval",
+      "section": "Opportunities",
+      "headline": "Approval and permission UX for agents",
+      "summary": "Gmail's draft-only server shows demand for clear human-in-the-loop patterns. Design reusable ones.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Google: Configure the Gmail MCP server",
+          "url": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29"
+    },
+    {
+      "id": "opp-variant-review",
+      "section": "Opportunities",
+      "headline": "Variant review workflows",
+      "summary": "Drafts create many options. Build critique rubrics and review rituals.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29"
+    },
+    {
+      "id": "opp-cost",
+      "section": "Opportunities",
+      "headline": "Cost per task evals",
+      "summary": "Help teams measure tokens per accepted design output as token allowances arrive.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Sovereign Magazine: GPT-6.2 usage limits",
+          "url": "https://www.sovereignmagazine.com/article/openai-gpt-6-2-astra-sol-usage-limits"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Give the Figma agent a library and judge the result",
+      "summary": "Run one task two ways and compare. Under 30 minutes.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Figma agent",
+          "url": "https://www.figma.com/agents"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-29",
+      "kicker": "25 minutes",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Pick one screen you know well and write a one-paragraph brief."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Run it in the Figma agent with and without your library selected."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "List what each version got wrong and which library gaps caused it."
+        }
+      ]
+    }
+  ],
+  "dont_miss": [
+    "Audit your design library before using the Figma agent.",
+    "Try Lovable Drafts for a two-variant exploration.",
+    "Check which actions your agent tools can actually take."
+  ],
+  "footnote": "Sourced from vendor blogs, docs, Hacker News digests and aggregators. Several items rely on secondary sources and are flagged where unverified."
+}
