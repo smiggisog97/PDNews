@@ -1,0 +1,742 @@
+{
+  "date": "2026-11-30",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1vpn-v2HhliZzyWmC9HrLm08wGgIPkDuJk9Ri7o-YehA/edit",
+  "highlights": [
+    {
+      "headline": "Gemini 4 Neon lands, intro pricing ends tomorrow",
+      "summary": "Google's mid-tier model cuts cost per task by 32%, and Carbon and Argon intro pricing ends Dec 1.",
+      "ref": "gemini-4-neon"
+    },
+    {
+      "headline": "Figma agent is generally available",
+      "summary": "It follows your libraries and guidelines.",
+      "ref": "figma-agent-ga"
+    },
+    {
+      "headline": "Lovable Drafts branch your app",
+      "summary": "Compare full versions side by side.",
+      "ref": "lovable-drafts"
+    },
+    {
+      "headline": "Design systems become agent context",
+      "summary": "Spec-first beats prompt-first.",
+      "ref": "trend-context"
+    },
+    {
+      "headline": "Chrome DevTools MCP gives agents a browser",
+      "summary": "Official server, strong momentum.",
+      "ref": "gh-chrome-mcp"
+    }
+  ],
+  "section_notes": {
+    "AI Industry News": "Quiet 24 hours. Items span the past 3 weeks and some figures come from secondary coverage."
+  },
+  "entries": [
+    {
+      "id": "gemini-4-neon",
+      "section": "AI Industry News",
+      "headline": "Google's Gemini 4 Neon targets cheaper agentic coding, and intro pricing on Carbon ends tomorrow",
+      "kicker": "Nov 18",
+      "summary": "[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) released Gemini 4 Neon, a mid-tier model between Gemini 4 Carbon and Gemini 4 Hydrogen, with a 1 million token window and four thinking levels from Low to Extra High. Google says Neon costs 32% less per task than Carbon at the default setting. In [Google Antigravity](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/), Orchestrator can pair Neon as planner with Hydrogen as executor in one session. [InfoWorld](https://www.infoworld.com/article/4250618/google-launches-gemini-4-neon-touting-lower-costs-for-complex-ai-coding-tasks.html) covers the cost angle. Reports disagree on exact API prices and Orchestrator pairings, so check Google's pages before budgeting.",
+      "why_it_matters": "Introductory pricing for Carbon and Argon ends December 1. If your team runs agents on Gemini, the bill changes this week.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Run one real task on Neon at Low and High thinking levels and compare cost per finished task before the December 1 change."
+      },
+      "links": [
+        {
+          "label": "Google: Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "label": "Google Antigravity: Gemini 4 Neon",
+          "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+        },
+        {
+          "label": "InfoWorld: Gemini 4 Neon costs",
+          "url": "https://www.infoworld.com/article/4250618/google-launches-gemini-4-neon-touting-lower-costs-for-complex-ai-coding-tasks.html"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30",
+      "lead": true
+    },
+    {
+      "id": "fable-52",
+      "section": "AI Industry News",
+      "headline": "Anthropic's Claude Fable 5.2 and Mythos 5.2 ship with lower API prices",
+      "kicker": "Nov 9",
+      "summary": "[Anthropic](https://www.anthropic.com) released Claude Fable 5.2 and Claude Mythos 5.2, one underlying model in two forms. [SD Times](https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/) reports Fable is for general use with safety classifiers, and Mythos is for verified organizations. [9to5Mac](https://9to5mac.com/2026/11/09/anthropic-upgrades-claude-with-new-fable-5-2-model-details-here/) covers the upgrade. Coverage reports API prices about 20% below Fable 5.1 and gains in coding, though benchmark results are not uniform.",
+      "why_it_matters": "This is three weeks old but still the baseline other labs price against. Cheaper top-tier tokens make agent-heavy design workflows easier to justify.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Re-test your longest prototype or research-synthesis prompts on the new model. Faster output changes which tasks are worth delegating."
+      },
+      "links": [
+        {
+          "label": "SD Times: Claude Fable 5.2 and Mythos 5.2",
+          "url": "https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/"
+        },
+        {
+          "label": "9to5Mac: Fable 5.2 upgrade",
+          "url": "https://9to5mac.com/2026/11/09/anthropic-upgrades-claude-with-new-fable-5-2-model-details-here/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "apple-openai",
+      "section": "AI Industry News",
+      "headline": "Apple v. OpenAI trade secret fight continues over AI hardware",
+      "kicker": "Ongoing",
+      "summary": "[Apple](https://www.apple.com) sued [OpenAI](https://openai.com) in July, alleging trade secret misuse tied to OpenAI's hardware effort, per [MacRumors](https://www.macrumors.com/2026/07/10/apple-sues-openai/). OpenAI [published private emails](https://fortune.com/2026/08/04/openai-fires-back-at-apple-publishing-private-emails-to-counter-trade-secret-claims/) to rebut the claims, and Apple later sought an injunction, per [TechRepublic](https://www.techrepublic.com/article/news-apple-openai-trade-secrets-injunction/). A weekend roundup mentions a new OpenAI countersuit. I could not confirm that against a primary source.",
+      "why_it_matters": "Supplier access decides who ships AI hardware first. The outcome shapes what consumer AI devices designers get to design for in 2027.",
+      "links": [
+        {
+          "label": "MacRumors: Apple sues OpenAI",
+          "url": "https://www.macrumors.com/2026/07/10/apple-sues-openai/"
+        },
+        {
+          "label": "Fortune: OpenAI fires back",
+          "url": "https://fortune.com/2026/08/04/openai-fires-back-at-apple-publishing-private-emails-to-counter-trade-secret-claims/"
+        },
+        {
+          "label": "TechRepublic: Apple injunction request",
+          "url": "https://www.techrepublic.com/article/news-apple-openai-trade-secrets-injunction/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "figma-agent-ga",
+      "section": "Product Design & UX",
+      "headline": "Figma's design agent reaches general availability",
+      "kicker": "Nov",
+      "summary": "[Figma](https://www.figma.com) now lists its design agent as generally available, with lower latency, better multiplayer performance, more access to Figma context and new tools that guide how it uses your design libraries, per [AI Market Watch](https://www.ai-market-watch.com/news/figma-makes-its-ai-product-design-agent-generally-available-nu3wfv). Teams can add guidelines for the agent and follow what colleagues' agents are doing. Figma's [release notes](https://www.figma.com/release-notes) index did not show the GA entry when I checked. Figma help pages say agent use counts toward your monthly AI credits once GA.",
+      "why_it_matters": "An agent that respects your libraries and written guidelines can draft on-system layouts instead of generic ones. Budget AI credits before rolling it out to the whole team.",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Write a one-page guideline file (spacing, naming, component rules) and test whether the agent follows it on a real screen."
+      },
+      "links": [
+        {
+          "label": "AI Market Watch: Figma agent GA",
+          "url": "https://www.ai-market-watch.com/news/figma-makes-its-ai-product-design-agent-generally-available-nu3wfv"
+        },
+        {
+          "label": "Figma release notes",
+          "url": "https://www.figma.com/release-notes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "lovable-drafts",
+      "section": "Product Design & UX",
+      "headline": "Lovable Drafts: explore versions in parallel without touching the live app",
+      "kicker": "Nov 16",
+      "summary": "[Lovable](https://lovable.dev) introduced [Drafts](https://lovable.dev/blog/introducing-drafts). Each draft is a full copy of the app with its own chat and preview, so a team can compare versions side by side while the live app stays unchanged. Lovable says OLX uses drafts to test features and layouts before deciding what to keep. [Remio](https://www.remio.ai/post/lovable-drafts-adds-room-for-parallel-app-changes) cautions that parallel exploration helps only when the team shares a goal.",
+      "why_it_matters": "Designers can show three directions as working apps, not three frames. The cost is review time, so set a rule for who picks the winner.",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Run a design critique on two drafts of the same flow and ask the team to choose before anyone sees the code."
+      },
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        },
+        {
+          "label": "Remio: Drafts and parallel changes",
+          "url": "https://www.remio.ai/post/lovable-drafts-adds-room-for-parallel-app-changes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "notion-context",
+      "section": "Product Design & UX",
+      "headline": "Notion repositions itself as the context layer for agents",
+      "kicker": "Nov 11",
+      "summary": "A newsletter summary reports that [Notion](https://www.notion.com) published a strategy piece framing the company as the place agents get their context. See [Madison's Morning Memo](https://buttondown.com/madsford22/archive/notion-bets-on-being-the-context-layer-for-agents/). This is positioning, not a feature release.",
+      "why_it_matters": "Figma libraries, Notion docs and repo files are all becoming agent inputs. Whoever owns your team's source of truth decides how good the agent output is.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "Madison's Morning Memo: Notion and agent context",
+          "url": "https://buttondown.com/madsford22/archive/notion-bets-on-being-the-context-layer-for-agents/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tool-figma-agent",
+      "section": "New AI Tools",
+      "headline": "Figma design agent",
+      "summary": "Now generally available. Drafts and edits designs using your published libraries and written guidelines.",
+      "why_it_matters": "Closest thing to an on-system AI teammate for design work.",
+      "why_label": "Why try it",
+      "audience": "Product designers on Figma teams",
+      "links": [
+        {
+          "label": "Figma design agent",
+          "url": "https://www.figma.com/release-notes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tool-lovable-drafts",
+      "section": "New AI Tools",
+      "headline": "Lovable Drafts",
+      "summary": "Parallel full copies of an app, each with its own chat and preview, compared side by side.",
+      "why_it_matters": "Turns option exploration into working versions.",
+      "why_label": "Why try it",
+      "audience": "Designers and PMs prototyping in code",
+      "links": [
+        {
+          "label": "Lovable Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tool-antigravity",
+      "section": "New AI Tools",
+      "headline": "Google Antigravity with Gemini 4 Neon",
+      "summary": "Agent IDE where Orchestrator can pair a planner model with a faster executor model in one session. Neon rolls out to paid AI Pro and Ultra plans.",
+      "why_it_matters": "Test planner and executor splits before intro pricing ends December 1.",
+      "why_label": "Why try it",
+      "audience": "Designers who ship code, engineers",
+      "links": [
+        {
+          "label": "Google Antigravity with Gemini 4 Neon",
+          "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tool-superdesign",
+      "section": "New AI Tools",
+      "headline": "SuperDesign",
+      "summary": "Generates UI mockups and components from prompts on an infinite canvas, and works as a design skill inside coding agents like Claude Code and Cursor. The [GitHub repo](https://github.com/superdesigndev/superdesign) holds the original open-source IDE extension, now unmaintained.",
+      "why_it_matters": "Fast route from prompt to several UI options in the agent you already use.",
+      "why_label": "Why try it",
+      "audience": "Designers who work inside coding agents",
+      "links": [
+        {
+          "label": "SuperDesign",
+          "url": "https://www.superdesign.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tool-chrome-mcp",
+      "section": "New AI Tools",
+      "headline": "Chrome DevTools MCP",
+      "summary": "Official MCP server that lets coding agents debug pages and trace performance in Chrome, built on Puppeteer.",
+      "why_it_matters": "Lets an agent check its own UI output in a real browser.",
+      "why_label": "Why try it",
+      "audience": "Design engineers, front-end developers",
+      "links": [
+        {
+          "label": "Chrome DevTools MCP",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tool-aidesigndev",
+      "section": "New AI Tools",
+      "headline": "AiDesignDev",
+      "summary": "Product Hunt listing pitches it as Figma meets Cursor: design visually, ship real code. I could not verify the launch date.",
+      "why_it_matters": "Worth a look for the visual-to-code handoff, but verify before adopting.",
+      "why_label": "Why try it",
+      "audience": "Designers moving toward code",
+      "links": [
+        {
+          "label": "AiDesignDev",
+          "url": "https://www.producthunt.com/products/aidesigndev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tool-lokuma",
+      "section": "New AI Tools",
+      "headline": "Lokuma Design Agent",
+      "summary": "A design agent packaged as a skill that agents like Claude Code can call. Launch date not confirmed.",
+      "why_it_matters": "Shows how design capability is being packaged as an agent skill.",
+      "why_label": "Why try it",
+      "audience": "Designers using coding agents",
+      "links": [
+        {
+          "label": "Lokuma Design Agent",
+          "url": "https://www.producthunt.com/p/lokuma-ai/design-agent-by-lokuma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "trend-planner-executor",
+      "section": "Trends to Watch",
+      "headline": "Planner and executor model pairs",
+      "summary": "Antigravity's Orchestrator pairs a stronger planning model with a cheaper, faster executor in one session. Expect other agent tools to expose the same split.",
+      "why_it_matters": "Cost per finished task now depends on how you split work across models, not on one model's list price.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Practice writing a plan a cheaper model can execute: explicit steps, acceptance checks, files in scope."
+      },
+      "links": [
+        {
+          "label": "Google Antigravity: Gemini 4 Neon",
+          "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "trend-parallel",
+      "section": "Trends to Watch",
+      "headline": "Parallel exploration as a design primitive",
+      "summary": "Lovable Drafts and Figma's multiplayer agent work both let several versions or agents run side by side instead of one chat thread.",
+      "why_it_matters": "Design review shifts from judging one output to choosing between several, which needs clear criteria.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Define three decision criteria before you generate options, so choosing is fast."
+      },
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "trend-context",
+      "section": "Trends to Watch",
+      "headline": "Design systems become agent context",
+      "summary": "Figma's agent follows your libraries and guidelines, a [Show HN](https://news.ycombinator.com/item?id=47719485) project defines a design system up front for coding agents, and Notion pitches itself as the context layer.",
+      "why_it_matters": "A documented, machine-readable design system is now the main lever on AI output quality.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Audit whether your tokens, naming and component rules are written down somewhere an agent can read."
+      },
+      "links": [
+        {
+          "label": "Show HN: Figma for Coding Agents",
+          "url": "https://news.ycombinator.com/item?id=47719485"
+        },
+        {
+          "label": "Madison's Morning Memo: Notion and agent context",
+          "url": "https://buttondown.com/madsford22/archive/notion-bets-on-being-the-context-layer-for-agents/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "insp-drafts",
+      "section": "Product Design Inspiration",
+      "headline": "Lovable Drafts: each option is a full, living copy",
+      "summary": "Every draft carries its own chat and preview, so you compare running versions rather than screenshots. See [Lovable](https://lovable.dev/blog/introducing-drafts).",
+      "why_it_matters": "Isolation removes the fear of breaking the live app, which makes people willing to try bolder ideas.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "insp-figma-follow",
+      "section": "Product Design Inspiration",
+      "headline": "Figma's agent shows what colleagues' agents are doing",
+      "summary": "Per [AI Market Watch](https://www.ai-market-watch.com/news/figma-makes-its-ai-product-design-agent-generally-available-nu3wfv), you can follow other people's agents inside [Figma](https://www.figma.com), the same way you follow a cursor in a shared file.",
+      "why_it_matters": "Making agent activity visible keeps humans in the loop and prevents duplicate or conflicting work.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "AI Market Watch: Figma agent GA",
+          "url": "https://www.ai-market-watch.com/news/figma-makes-its-ai-product-design-agent-generally-available-nu3wfv"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "insp-thinking-levels",
+      "section": "Product Design Inspiration",
+      "headline": "Gemini 4's four named thinking levels",
+      "summary": "[Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) exposes Low to Extra High thinking levels, so users trade speed against depth with one control.",
+      "why_it_matters": "A single, named effort dial is easier to understand than separate token and temperature settings.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Google: Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "gh-chrome-mcp",
+      "section": "GitHub & Open Source",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "Official Chrome DevTools server for coding agents: debugging, performance traces, built on Puppeteer. Several forks exist, so install from the ChromeDevTools org.",
+      "why_it_matters": "It gives agents eyes in a real browser, which closes the loop on UI work.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "gh-last30days",
+      "section": "GitHub & Open Source",
+      "headline": "mvanhorn/last30days-skill",
+      "summary": "An open-source skill that gathers discussion from Reddit, Hacker News, GitHub, YouTube, X and more into one report. A roundup puts it on GitHub Trending on Nov 28.",
+      "why_it_matters": "It automates the research pass most designers do by hand before a brief.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "gh-scrapling",
+      "section": "GitHub & Open Source",
+      "headline": "D4Vinci/Scrapling",
+      "summary": "An adaptive web scraping framework with an MCP server so agents like Claude and Cursor can call it as a tool.",
+      "why_it_matters": "Competitive teardown and content audits get easier when an agent can fetch pages reliably.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "D4Vinci/Scrapling",
+          "url": "https://github.com/D4Vinci/Scrapling"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "gh-superdesign",
+      "section": "GitHub & Open Source",
+      "headline": "superdesigndev/superdesign",
+      "summary": "Open-source AI design agent. The repo README says the product is now a web app, and the original IDE extension is kept for history.",
+      "why_it_matters": "Read it to see how a design agent was wired into an IDE.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "superdesigndev/superdesign",
+          "url": "https://github.com/superdesigndev/superdesign"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "buzz-figma-agents",
+      "section": "Social Buzz",
+      "headline": "Show HN: Figma for Coding Agents",
+      "kicker": "Hacker News",
+      "summary": "A project that has coding agents follow a design-system file so generated UI stays on system. I could not confirm the post date or thread size.",
+      "why_it_matters": "Spec-first beats prompt-first for consistent UI, which supports the trend above.",
+      "links": [
+        {
+          "label": "Hacker News: Figma for Coding Agents",
+          "url": "https://news.ycombinator.com/item?id=47719485"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "buzz-aidesigndev",
+      "section": "Social Buzz",
+      "headline": "AiDesignDev on Product Hunt",
+      "kicker": "Product Hunt",
+      "summary": "Listed as launched this week with a visual-to-code pitch. Check the page for reviews and the actual launch date.",
+      "why_it_matters": "Signals continued demand for a design-to-code bridge outside Figma.",
+      "links": [
+        {
+          "label": "Product Hunt: AiDesignDev",
+          "url": "https://www.producthunt.com/products/aidesigndev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "buzz-lokuma",
+      "section": "Social Buzz",
+      "headline": "Lokuma Design Agent on Product Hunt",
+      "kicker": "Product Hunt",
+      "summary": "A design agent shipped as a skill that Claude Code and similar agents can call.",
+      "why_it_matters": "Design capability is moving into the agent's toolbox rather than a separate app.",
+      "links": [
+        {
+          "label": "Product Hunt: Lokuma Design Agent",
+          "url": "https://www.producthunt.com/p/lokuma-ai/design-agent-by-lokuma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Notion as the context layer for agents",
+      "kicker": "Article",
+      "summary": "Read the newsletter summary of Notion's strategy for agent context.",
+      "why_it_matters": "It frames why your docs and design system matter more as agents do more work.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "Madison's Morning Memo",
+          "url": "https://buttondown.com/madsford22/archive/notion-bets-on-being-the-context-layer-for-agents/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "learn-video",
+      "section": "Learning Corner",
+      "headline": "Command and control: Orchestrate app development with Gemini and MCP",
+      "kicker": "Codelab (no video verified)",
+      "summary": "I found no verified video on Neon or Orchestrator today. This hands-on Google codelab covers orchestrating app development with Gemini and MCP in Antigravity.",
+      "why_it_matters": "You build a working multi-step agent flow in under an hour.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "Google codelab",
+          "url": "https://codelabs.developers.google.com/gemini-mcp-agy"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "learn-github",
+      "section": "Learning Corner",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "kicker": "GitHub project",
+      "summary": "Read the README and install it with your coding agent.",
+      "why_it_matters": "Best practical example of giving an agent a real browser to check its work.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Editorial Taste design system",
+      "kicker": "Design resource",
+      "summary": "MIT-licensed monochrome editorial system with tokens, Geist type and a motion curve you can reuse.",
+      "why_it_matters": "A complete, readable token set is a good model for writing your own agent-ready design system.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "iamshakibali/editorial-taste",
+          "url": "https://github.com/iamshakibali/editorial-taste"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "learn-workflow",
+      "section": "Learning Corner",
+      "headline": "Planner plus executor in Antigravity",
+      "kicker": "AI workflow",
+      "summary": "Use Orchestrator with Gemini 4 Neon as planner and Hydrogen as executor. Neon plans and architects, Hydrogen handles routine edits and test runs, per [Google](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/).",
+      "why_it_matters": "It is the clearest template for splitting expensive thinking from cheap doing.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "Google Antigravity: Gemini 4 Neon",
+          "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "opp-guidelines",
+      "section": "Opportunities",
+      "headline": "Write agent-ready design guidelines",
+      "summary": "Figma's agent now follows libraries and written guidelines. Teams need someone to turn tribal design rules into a file an agent can obey.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "AI Market Watch: Figma agent GA",
+          "url": "https://www.ai-market-watch.com/news/figma-makes-its-ai-product-design-agent-generally-available-nu3wfv"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "opp-draft-review",
+      "section": "Opportunities",
+      "headline": "Own the review process for parallel drafts",
+      "summary": "With [Lovable Drafts](https://lovable.dev/blog/introducing-drafts), teams get many working options. A designer who defines criteria and runs the choice session adds real value.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Lovable: Introducing Drafts",
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "opp-cost",
+      "section": "Opportunities",
+      "headline": "Cost-per-task audits for AI workflows",
+      "summary": "Pricing shifts on Dec 1 and planner/executor splits make cost per finished task a real metric. Offer a short audit of a team's agent usage.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Google: Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "opp-skills",
+      "section": "Opportunities",
+      "headline": "Package design skills for coding agents",
+      "summary": "Tools like [SuperDesign](https://www.superdesign.dev) and the Lokuma agent show design know-how shipping as agent skills. A well-made skill is a product.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "SuperDesign",
+          "url": "https://www.superdesign.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Test whether an agent follows your design rules",
+      "kicker": "25 minutes",
+      "summary": "Check how well an agent respects a written design spec.",
+      "why_it_matters": null,
+      "takeaway": {
+        "label": "Learn",
+        "text": "Rules the agent ignored need to be reworded or encoded as tokens."
+      },
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "Write a 15-line spec: colors, spacing scale, button and card rules."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Give the same screen request to your coding agent twice, once with the spec and once without."
+        },
+        {
+          "label": "Step 3 (7 min)",
+          "text": "Count rule violations in each result and note which rules the agent ignored."
+        }
+      ],
+      "links": [
+        {
+          "label": "Chrome DevTools MCP",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-11-30"
+    }
+  ],
+  "dont_miss": [
+    "Check your Gemini usage before the December 1 pricing change.",
+    "Write a guideline file and test it with the Figma agent or your coding agent.",
+    "Run a two-draft critique in Lovable Drafts."
+  ],
+  "footnote": "Sourced from Google, Lovable, Figma, Anthropic and Apple coverage, GitHub, Hacker News and Product Hunt. The past 24 hours were quiet, so several items span the past 2 to 3 weeks. Figma GA, Product Hunt launch dates and the OpenAI countersuit claim rest on secondary sources."
+}
