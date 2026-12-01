@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-01",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1dhnbsEd2RQoRvcFKU1iEVu248E7qOqOfh9IF149LDE8/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic delays next frontier model",
+      "summary": "Pretraining reportedly pushed to at least January 2027 for safety work.",
+      "ref": "anthropic-delay"
+    },
+    {
+      "headline": "Anthropic post-quantum announcement expected",
+      "summary": "Reported by Reuters via Crypto Briefing, with no details yet.",
+      "ref": "anthropic-pq"
+    },
+    {
+      "headline": "Cursor agents ship live apps",
+      "summary": "Prompt to hosted app with database, logins and security checks.",
+      "ref": "cursor-live-apps"
+    },
+    {
+      "headline": "Replit Design merges design and build",
+      "summary": "Free suite with one-click variations and a built-in Mobbin library.",
+      "ref": "replit-design"
+    },
+    {
+      "headline": "Agent harnesses lead open source",
+      "summary": "MCP and orchestration projects dominate GitHub momentum.",
+      "ref": "trend-harnesses"
+    }
+  ],
+  "section_notes": {
+    "AI Industry News": "Quiet 24 hours. Coverage is secondary and some items are background."
+  },
+  "entries": [
+    {
+      "id": "anthropic-delay",
+      "section": "AI Industry News",
+      "headline": "Anthropic delays its next frontier model's pretraining by at least six weeks",
+      "kicker": "Nov 30",
+      "summary": "[Anthropic](https://www.anthropic.com) reportedly pushed pretraining of its next frontier model to at least January 2027 and reassigned over 100 technical staff to safety and security work, per [CASRAI](https://casrai.org/news/anthropic-delays-next-frontier-model-pretraining-six-weeks-safety-2026). [Android Headlines](https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html) reports that [OpenAI](https://openai.com) leadership joined Anthropic's CEO in calling for lawmakers and industry to rein in advanced AI, and that [Google](https://deepmind.google) gained ground with Gemini 4 Neon. Coverage is secondary and model names differ between outlets.",
+      "why_it_matters": "Frontier model cadence is slowing at the top labs. Plan on the current model generation for roughly the next quarter.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Do not schedule product work around a new flagship model landing in Q1. Invest in prompts, evals and context that carry across models."
+      },
+      "links": [
+        {
+          "label": "CASRAI: Anthropic delays pretraining",
+          "url": "https://casrai.org/news/anthropic-delays-next-frontier-model-pretraining-six-weeks-safety-2026"
+        },
+        {
+          "label": "Android Headlines: slowdown call and Gemini 4 Neon",
+          "url": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "anthropic-pq",
+      "section": "AI Industry News",
+      "headline": "Anthropic reportedly plans a post-quantum encryption security announcement",
+      "kicker": "Nov 30",
+      "summary": "[Crypto Briefing](https://cryptobriefing.com/anthropic-post-quantum-encryption-announcement/) cites Reuters saying [Anthropic](https://www.anthropic.com) plans an announcement about the security of post-quantum encryption. The company has not said what it will include.",
+      "why_it_matters": "An unconfirmed signal that security work is moving into the model roadmap. Treat it as a watch item until Anthropic publishes details.",
+      "links": [
+        {
+          "label": "Crypto Briefing: Anthropic post-quantum announcement",
+          "url": "https://cryptobriefing.com/anthropic-post-quantum-encryption-announcement/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "openai-pause",
+      "section": "AI Industry News",
+      "headline": "Context: OpenAI paused training of its most advanced models in September",
+      "kicker": "Sep 29",
+      "summary": "[OPB](https://www.opb.org/article/2026/09/29/openai-delays-latest-model-over-security-concerns/) reported on September 29 that [OpenAI](https://openai.com) delayed its newest model over security concerns and paused training of its most advanced models until additional safeguards are in place. This is background for this week's Anthropic delay, not a new development.",
+      "why_it_matters": "Two top labs pausing frontier training is a pattern. It affects how fast new capabilities reach the tools you design with.",
+      "links": [
+        {
+          "label": "OPB: OpenAI delays latest model",
+          "url": "https://www.opb.org/article/2026/09/29/openai-delays-latest-model-over-security-concerns/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cursor-live-apps",
+      "section": "Product Design & UX",
+      "headline": "Cursor cloud agents can take an app from prompt to a live URL",
+      "kicker": "Nov 5",
+      "summary": "[Cursor](https://cursor.com) added managed app deployment in November. Its cloud agents scaffold a web app, provision a database, configure logins and hosting, and check for security flaws before going live, according to [The New Stack](https://thenewstack.io/cursor-ai-app-deployment/). It is available on paid plans with cloud agents enabled.",
+      "why_it_matters": "Prototype to shared, working link is now one agent session. Design reviews can happen on a real URL instead of a Figma frame.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "The New Stack: Cursor app deployment",
+          "url": "https://thenewstack.io/cursor-ai-app-deployment/"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "replit-design",
+      "section": "Product Design & UX",
+      "headline": "Replit Design keeps ideation, design and build in one project",
+      "kicker": "Jul 29",
+      "summary": "[Replit](https://replit.com) launched [Replit Design](https://replit.com/blog/introducing-replit-design) in late July, free for all users. Its Ambient Intelligence feature proposes design variations and next steps you accept with one click, and a built-in [Mobbin](https://mobbin.com) reference library sits inside the product. Core and Pro users can turn a design frame into a working app in the same project. Pricing details for Design are not spelled out in launch coverage.",
+      "why_it_matters": "It targets the handoff gap directly. Worth knowing as the competitor to Figma plus a separate coding tool.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Replit: Introducing Replit Design",
+          "url": "https://replit.com/blog/introducing-replit-design"
+        },
+        {
+          "label": "Replit Design",
+          "url": "https://replit.com/design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "magic-patterns-agent",
+      "section": "Product Design & UX",
+      "headline": "Magic Patterns Agent 2.0 adds a mode that browses sites for references",
+      "kicker": "Apr 23",
+      "summary": "[Magic Patterns](https://www.magicpatterns.com) launched Agent 2.0 on April 23, with faster, cheaper outputs. A third-party write-up says the agent can browse websites for reference designs, fix bugs in generated output and analyze component libraries, per the [launch post](https://www.magicpatterns.com/blog/magic-patterns-agent-2-0).",
+      "why_it_matters": "Older than a week, but a good example of agents reading a design system before generating UI.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Magic Patterns: Agent 2.0 launch",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        },
+        {
+          "label": "Product Hunt: Magic Patterns Agent 2.0",
+          "url": "https://www.producthunt.com/p/magicpatterns/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tool-cursor-live",
+      "section": "New AI Tools",
+      "headline": "Cursor cloud agents with live apps",
+      "summary": "Builds a web app, provisions a database and logins, and deploys it to a live URL from one prompt.",
+      "why_it_matters": "Turns a prototype into something testers can click today.",
+      "why_label": "Why try it",
+      "audience": "Designers who prototype in code",
+      "links": [
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tool-replit-design",
+      "section": "New AI Tools",
+      "headline": "Replit Design",
+      "summary": "Free AI design suite with Ambient Intelligence variations and a built-in Mobbin library. Design frames convert to working apps.",
+      "why_it_matters": "Fast way to explore directions without leaving the build environment.",
+      "why_label": "Why try it",
+      "audience": "Designers and founders who build their own MVPs",
+      "links": [
+        {
+          "label": "Replit Design",
+          "url": "https://replit.com/design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tool-magic-patterns",
+      "section": "New AI Tools",
+      "headline": "Magic Patterns",
+      "summary": "AI design agent that generates UI from an idea and can analyze your component library. Agent 2.0 launched in April.",
+      "why_it_matters": "Useful when you want generated screens that respect existing components.",
+      "why_label": "Why try it",
+      "audience": "Product designers working from a component library",
+      "links": [
+        {
+          "label": "Magic Patterns",
+          "url": "https://www.magicpatterns.com"
+        },
+        {
+          "label": "Product Hunt launch",
+          "url": "https://www.producthunt.com/p/magicpatterns/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tool-flowstep",
+      "section": "New AI Tools",
+      "headline": "Flowstep",
+      "summary": "AI design engineer: prompt or edit on an infinite canvas and ship production code. Version 1.0 was announced for Product Hunt on May 5.",
+      "why_it_matters": "Combines canvas editing with code output in one surface.",
+      "why_label": "Why try it",
+      "audience": "Designers who want editable UI and code together",
+      "links": [
+        {
+          "label": "Flowstep on Product Hunt",
+          "url": "https://www.producthunt.com/p/flowstep/flowstep-1-0?page=2"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tool-chrome-mcp",
+      "section": "New AI Tools",
+      "headline": "Chrome DevTools MCP",
+      "summary": "Lets a coding agent drive and inspect a live Chrome session: DOM, console, network and performance.",
+      "why_it_matters": "Gives agents the evidence to fix UI bugs they can see rather than guess.",
+      "why_label": "Why try it",
+      "audience": "Designers and engineers using coding agents",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tool-open-design",
+      "section": "New AI Tools",
+      "headline": "Open Design",
+      "summary": "Local-first, open-source collaborative AI design agent workspace.",
+      "why_it_matters": "An open alternative if you want control over where designs and prompts live.",
+      "why_label": "Why try it",
+      "audience": "Teams that need local-first tooling",
+      "links": [
+        {
+          "label": "nexu-io/open-design",
+          "url": "https://github.com/nexu-io/open-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "trend-slowdown",
+      "section": "Trends to Watch",
+      "headline": "Frontier slowdown, tooling speedup",
+      "summary": "Top labs are delaying flagship models while tool vendors keep shipping on current ones, as in [Cursor's deployment launch](https://thenewstack.io/cursor-ai-app-deployment/).",
+      "why_it_matters": "Product value is moving from model releases to the workflows around them.",
+      "why_label": "Why now",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Get good at evals and context files that survive a model swap."
+      },
+      "links": [
+        {
+          "label": "The New Stack: Cursor app deployment",
+          "url": "https://thenewstack.io/cursor-ai-app-deployment/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "trend-design-to-app",
+      "section": "Trends to Watch",
+      "headline": "Design and build collapse into one surface",
+      "summary": "[Replit Design](https://replit.com/blog/introducing-replit-design), [Cursor](https://cursor.com) cloud agents and [Flowstep](https://www.producthunt.com/p/flowstep/flowstep-1-0?page=2) all aim to remove the handoff between canvas and code.",
+      "why_it_matters": "Roles blur. Designers who can ship a working URL gain leverage.",
+      "why_label": "Why now",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Practice taking a design frame to a deployed app end to end."
+      },
+      "links": [
+        {
+          "label": "Replit: Introducing Replit Design",
+          "url": "https://replit.com/blog/introducing-replit-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "trend-harnesses",
+      "section": "Trends to Watch",
+      "headline": "Agent harnesses dominate open source",
+      "kicker": "June data",
+      "summary": "A [Builder Radar roundup](https://buttondown.com/Builder-Radar/archive/builder-radar-week-of-june-21-2026/) from June found 7 of the top 10 GitHub repos in a week were frameworks, harnesses or memory layers for coding agents. The [GitHub Blog](https://github.blog/open-source/maintainers/from-mcp-to-multi-agents-the-top-10-open-source-ai-projects-on-github-right-now-and-why-they-matter/) tracks the same shift toward MCP and multi-agent projects.",
+      "why_it_matters": "The orchestration layer is where the open-source energy sits.",
+      "why_label": "Why now",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Understand MCP well enough to wire a design tool into an agent."
+      },
+      "links": [
+        {
+          "label": "Builder Radar",
+          "url": "https://buttondown.com/Builder-Radar/archive/builder-radar-week-of-june-21-2026/"
+        },
+        {
+          "label": "GitHub Blog: top open source AI projects",
+          "url": "https://github.blog/open-source/maintainers/from-mcp-to-multi-agents-the-top-10-open-source-ai-projects-on-github-right-now-and-why-they-matter/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "insp-ambient",
+      "section": "Product Design Inspiration",
+      "headline": "Replit's one-click suggested variations",
+      "summary": "[Replit Design](https://replit.com/blog/introducing-replit-design) shows variations and next steps and lets you accept them with a single click, without a detailed prompt.",
+      "why_it_matters": "It lowers the cost of exploring. Suggestions replace the blank prompt box.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Replit: Introducing Replit Design",
+          "url": "https://replit.com/blog/introducing-replit-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "insp-reference",
+      "section": "Product Design Inspiration",
+      "headline": "A reference library inside the tool",
+      "summary": "Replit built [Mobbin](https://mobbin.com) into [Replit Design](https://docs.replit.com/ko/design/what-is-replit-design), so inspiration and creation share a surface.",
+      "why_it_matters": "Reference gathering stops being a separate tab and context switch.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Replit docs: What is Replit Design",
+          "url": "https://docs.replit.com/ko/design/what-is-replit-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "insp-live-url",
+      "section": "Product Design Inspiration",
+      "headline": "Prompt to live URL with checks built in",
+      "summary": "[Cursor's](https://cursor.com) cloud agent flow ends on a hosted app, after the agent checks for security flaws, per [The New Stack](https://thenewstack.io/cursor-ai-app-deployment/).",
+      "why_it_matters": "The finish line is a shareable link, and safety is part of the flow instead of a later step.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "The New Stack: Cursor app deployment",
+          "url": "https://thenewstack.io/cursor-ai-app-deployment/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "gh-chrome-mcp",
+      "section": "GitHub & Open Source",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "The official MCP server that gives coding agents access to Chrome DevTools.",
+      "why_it_matters": "Closes the loop between generated UI and what actually renders.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "gh-open-design",
+      "section": "GitHub & Open Source",
+      "headline": "nexu-io/open-design",
+      "summary": "Local-first, open-source collaborative AI design agent workspace.",
+      "why_it_matters": "Matches the push for design tooling you can run and own.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "nexu-io/open-design",
+          "url": "https://github.com/nexu-io/open-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "gh-cadam",
+      "section": "GitHub & Open Source",
+      "headline": "Adam-CAD/CADAM",
+      "kicker": "June",
+      "summary": "Open-source AI CAD tool that drew strong Hacker News attention in June.",
+      "why_it_matters": "A rare example of AI generation for a precise, parametric domain.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "Adam-CAD/CADAM",
+          "url": "https://github.com/Adam-CAD/CADAM"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "gh-mcp-servers",
+      "section": "GitHub & Open Source",
+      "headline": "modelcontextprotocol/servers",
+      "summary": "The MCP servers registry, listed at about 89,000 stars in an August roundup.",
+      "why_it_matters": "The default place to find integrations for agents.",
+      "why_label": "Why it's gaining attention",
+      "links": [
+        {
+          "label": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "buzz-slowdown",
+      "section": "Social Buzz",
+      "headline": "Reaction to the frontier slowdown call",
+      "kicker": "News coverage",
+      "summary": "Discussion this week centers on [Anthropic's pretraining delay](https://casrai.org/news/anthropic-delays-next-frontier-model-pretraining-six-weeks-safety-2026) and the joint call to rein in advanced AI, covered by [Android Headlines](https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html). I could not verify live X, Reddit or Hacker News threads from this environment.",
+      "why_it_matters": "Sentiment signals how teams will plan model upgrades.",
+      "links": [
+        {
+          "label": "CASRAI: Anthropic delays pretraining",
+          "url": "https://casrai.org/news/anthropic-delays-next-frontier-model-pretraining-six-weeks-safety-2026"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "buzz-mp",
+      "section": "Social Buzz",
+      "headline": "Magic Patterns Agent 2.0 on Product Hunt",
+      "kicker": "Product Hunt, Apr 23",
+      "summary": "Ranked #3 Product of the Day with 318 upvotes and 29 comments, per a third-party tracker. Older launch, still a useful benchmark for AI design tools.",
+      "why_it_matters": "Shows what design practitioners upvote.",
+      "links": [
+        {
+          "label": "Product Hunt: Magic Patterns Agent 2.0",
+          "url": "https://www.producthunt.com/p/magicpatterns/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "buzz-flowstep",
+      "section": "Social Buzz",
+      "headline": "Flowstep 1.0 on Product Hunt",
+      "kicker": "Product Hunt, May 5",
+      "summary": "The team pitched it as an AI design engineer that ships real production code from an infinite canvas.",
+      "why_it_matters": "Another sign that canvas and code are merging.",
+      "links": [
+        {
+          "label": "Product Hunt: Flowstep 1.0",
+          "url": "https://www.producthunt.com/p/flowstep/flowstep-1-0?page=2"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "From MCP to multi-agents: top open source AI projects",
+      "kicker": "Article",
+      "summary": "The GitHub Blog's survey of fast-growing open source AI and MCP projects.",
+      "why_it_matters": "A map of the agent ecosystem you will be designing for.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "GitHub Blog",
+          "url": "https://github.blog/open-source/maintainers/from-mcp-to-multi-agents-the-top-10-open-source-ai-projects-on-github-right-now-and-why-they-matter/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "learn-video",
+      "section": "Learning Corner",
+      "headline": "Cursor Cloud Agents host live web apps",
+      "kicker": "Video",
+      "summary": "Walkthrough of Cursor's live apps with Postgres and SSO, including workflow and limits.",
+      "why_it_matters": "Shows the real constraints before you rely on it.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "YouTube walkthrough",
+          "url": "https://www.youtube.com/watch?v=Lg2DGjK4KmQ"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "learn-github",
+      "section": "Learning Corner",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "kicker": "GitHub project",
+      "summary": "Read the README and install it in your agent of choice.",
+      "why_it_matters": "A concrete, small MCP server you can understand in one sitting.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "What is Replit Design",
+      "kicker": "Design resource",
+      "summary": "Replit's docs on its design suite and how frames become apps.",
+      "why_it_matters": "A clear description of one vendor's design-to-build model.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "Replit docs",
+          "url": "https://docs.replit.com/ko/design/what-is-replit-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "learn-workflow",
+      "section": "Learning Corner",
+      "headline": "Prompt to deployed app with a cloud agent",
+      "kicker": "AI workflow",
+      "summary": "Describe a small tool, let the [Cursor](https://cursor.com) cloud agent build and host it, then review it on the live URL.",
+      "why_it_matters": "Teaches the review loop you will use with agent-built software.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "The New Stack: Cursor app deployment",
+          "url": "https://thenewstack.io/cursor-ai-app-deployment/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "opp-evals",
+      "section": "Opportunities",
+      "headline": "Design evals for AI features",
+      "summary": "With frontier models slowing, teams need designers who can define what good output looks like and test it across models.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "CASRAI: Anthropic delays pretraining",
+          "url": "https://casrai.org/news/anthropic-delays-next-frontier-model-pretraining-six-weeks-safety-2026"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "opp-prototype-url",
+      "section": "Opportunities",
+      "headline": "Ship prototypes as live URLs",
+      "summary": "Use [Cursor](https://cursor.com) or [Replit](https://replit.com) to give stakeholders working links instead of static frames.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Replit Design",
+          "url": "https://replit.com/design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "opp-mcp",
+      "section": "Opportunities",
+      "headline": "Build MCP integrations for design systems",
+      "summary": "Connect a design system to agents through MCP so generated UI uses real components. Start from the [servers registry](https://github.com/modelcontextprotocol/servers).",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "modelcontextprotocol/servers",
+          "url": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "opp-agent-ux",
+      "section": "Opportunities",
+      "headline": "Design the review UX for agent output",
+      "summary": "Tools like [Replit Design](https://replit.com/blog/introducing-replit-design) show one-click suggestions. Few products handle review, rollback and trust well yet.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Replit: Introducing Replit Design",
+          "url": "https://replit.com/blog/introducing-replit-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Let an agent see the page it built",
+      "kicker": "25 minutes",
+      "summary": "Install [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) in your coding agent and ask it to fix a real visual bug.",
+      "why_it_matters": null,
+      "takeaway": {
+        "label": "Learn",
+        "text": "Note which bugs the agent finds from DOM and console data that you would have missed."
+      },
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "Install the MCP server from the repo README in your coding agent."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Open a page with a layout or console error and ask the agent to diagnose and fix it using DevTools."
+        },
+        {
+          "label": "Step 3 (7 min)",
+          "text": "Compare against fixing it yourself. Record time and where the agent was wrong."
+        }
+      ],
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-01"
+    }
+  ],
+  "dont_miss": [
+    "Plan around current models: Anthropic's next flagship is reportedly delayed to January 2027 or later.",
+    "Try a cloud agent that deploys to a live URL, then review it like a user would.",
+    "Install Chrome DevTools MCP and let your agent debug a real UI bug."
+  ],
+  "footnote": "Sourced from CASRAI, Android Headlines, Crypto Briefing, OPB, The New Stack, Replit, Magic Patterns, Product Hunt, the GitHub Blog and GitHub. The past 24 hours were quiet, so several items span days to months. Anthropic and OpenAI coverage rests on secondary sources. Live X, Reddit and Hacker News threads could not be verified from this environment."
+}
