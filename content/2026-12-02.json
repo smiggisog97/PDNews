@@ -1,0 +1,710 @@
+{
+  "date": "2026-12-02",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1kwBQ3pMCU68ic_FpqsgbllX7JMJp-MfieYL82cOxFxM/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic and OpenAI both argue for pacing the frontier.",
+      "ref": "amodei-pacing-essay",
+      "summary": "[Anthropic](https://www.anthropic.com) will delay pretraining of its next model until at least January and try a 14-day wait after frontier training ([Axios](https://axios.com/2026/11/30/new-essay-pacing-ai-delay))."
+    },
+    {
+      "headline": "Google is third on the index and gaining on spend.",
+      "ref": "gemini-4-neon",
+      "summary": "[Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) scores 360.6 on the Artificial Analysis index, and Google passed Anthropic in daily OpenRouter spend."
+    },
+    {
+      "headline": "Agents are moving into the background.",
+      "ref": "cursor-automations",
+      "summary": "[Cursor](https://cursor.com) Automations run agents on schedules and events, a UX gap for designers to fill."
+    },
+    {
+      "headline": "Design editors are converging on canvas plus agent plus code.",
+      "ref": "buzz-ph-design",
+      "summary": "[AiDesignDev](https://www.producthunt.com/products/aidesigndev), [Luminova](https://www.producthunt.com/products/luminova) and [Paraflow](https://www.producthunt.com/products/paraflow) all appeared on Product Hunt."
+    },
+    {
+      "headline": "Mind the REVIEW.md gap.",
+      "ref": "claude-code-local-review",
+      "summary": "Local `/code-review` in [Claude Code](https://claude.com/product/claude-code) follows CLAUDE.md, not REVIEW.md ([docs](https://code.claude.com/docs/en/code-review-local))."
+    }
+  ],
+  "section_notes": {
+    "New AI Tools": "Launch dates for these Product Hunt listings were not independently verified. They surfaced in the past week.",
+    "Learning Corner": "No video was verified today, so that slot is omitted.",
+    "Social Buzz": "Direct X, Reddit and Hacker News access was unavailable today, so this section is thin."
+  },
+  "entries": [
+    {
+      "id": "amodei-pacing-essay",
+      "section": "AI Industry News",
+      "headline": "Anthropic's CEO details the training delay and a 14-day wait after frontier models; OpenAI echoes the call",
+      "summary": "[Anthropic](https://www.anthropic.com) CEO Dario Amodei published a new essay on November 30 saying the next model's pretraining will not start until at least January, and that the company will try an experimental 14-day waiting period after training each model that advances the frontier. He said the delay was proactive and not triggered by a security incident ([Axios](https://axios.com/2026/11/30/new-essay-pacing-ai-delay)). [OpenAI](https://openai.com)'s Sam Altman and Greg Brockman published a separate essay proposing limits on how far AI should exceed human intelligence. Reports differ on the length of the delay, with one outlet saying about six weeks ([Trending Topics](https://www.trendingtopics.eu/anthropic-brakes-next-ai-model-january-rsi/)).",
+      "why_it_matters": "Frontier model cadence is slowing at the top labs, while tooling keeps shipping. Plan around the models you have today, not the next release.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Pin your product to model capabilities that exist now. A slower frontier means prompt, eval and UX work compounds instead of being reset every quarter."
+      },
+      "lead": true,
+      "links": [
+        {
+          "label": "Anthropic's CEO details the training delay",
+          "url": "https://axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        },
+        {
+          "label": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/anthropic-brakes-next-ai-model-january-rsi/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "gemini-4-neon",
+      "section": "AI Industry News",
+      "headline": "Gemini 4 Neon puts Google third on the Artificial Analysis index",
+      "summary": "[Google](https://deepmind.google) released Gemini 4 Neon in mid-November. It scores 360.6 on the [Artificial Analysis](https://artificialanalysis.ai) Progress Index, ranking third behind Anthropic and OpenAI ([Crypto Briefing](https://cryptobriefing.com/google-third-artificial-analysis-progress-index/)). Google says it runs about 3x faster than its larger Carbon model, and it ships in the Gemini API, AI Studio and Antigravity ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)). Google DeepMind's Koray Kavukcuoglu attributed the comeback to using AI to build better models ([Cryptopolitan](https://www.cryptopolitan.com/google-ties-gemini-comeback-to-self-improving-ai-as-anthropic-slows-down/)).",
+      "why_it_matters": "Google is now a credible third option for coding and agent workloads, and the speed and price claims are worth testing against your current model.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Keep your model layer swappable. Run one real task from your product through Neon this week and compare cost and latency."
+      },
+      "links": [
+        {
+          "label": "Gemini 4 Neon puts Google third on the Artificial Analysis index",
+          "url": "https://cryptobriefing.com/google-third-artificial-analysis-progress-index/"
+        },
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google"
+        },
+        {
+          "label": "Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "label": "Cryptopolitan",
+          "url": "https://www.cryptopolitan.com/google-ties-gemini-comeback-to-self-improving-ai-as-anthropic-slows-down/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "openrouter-shift",
+      "section": "AI Industry News",
+      "headline": "Google passes Anthropic in daily OpenRouter spend",
+      "summary": "On [OpenRouter](https://openrouter.ai), Google has overtaken Anthropic in daily spending, as developers shift traffic toward Gemini ([Digital Today](https://www.digitaltoday.co.kr/en/view/132821/googles-gemini-rebounds-in-openrouter-spending)).",
+      "why_it_matters": "Router spend is a live signal of what developers actually ship with. It moves faster than benchmarks.",
+      "links": [
+        {
+          "label": "Google passes Anthropic in daily OpenRouter spend",
+          "url": "https://www.digitaltoday.co.kr/en/view/132821/googles-gemini-rebounds-in-openrouter-spending"
+        },
+        {
+          "label": "OpenRouter",
+          "url": "https://openrouter.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "figma-intelligent-canvas",
+      "section": "Product Design & UX",
+      "headline": "Figma's intelligent canvas and MCP access remain the baseline for design-to-code",
+      "summary": "No new Figma launch surfaced in the last 48 hours, so this is the standing context. At Config 2026 [Figma](https://www.figma.com) introduced the intelligent canvas for full-stack creation ([ITWire](https://itwire.com/business-it-news/business-software/at-config-2026-figma-introduces-the-intelligent-canvas-for-full-stack-creation)). Since March, Claude Code, Codex and other MCP clients can edit the canvas directly through use_figma ([Latent Space](https://latent.space/wiki/figma-89c63901/)).",
+      "why_it_matters": "Design files are now writable by agents, which makes the design system the contract between designers and coding tools.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Figma's intelligent canvas",
+          "url": "https://itwire.com/business-it-news/business-software/at-config-2026-figma-introduces-the-intelligent-canvas-for-full-stack-creation"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        },
+        {
+          "label": "Latent Space",
+          "url": "https://latent.space/wiki/figma-89c63901/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "cursor-automations",
+      "section": "Product Design & UX",
+      "headline": "Cursor Automations run agents on a schedule or an event",
+      "summary": "[Cursor](https://cursor.com) Automations run agents in Cursor's cloud on an hourly, daily or weekly schedule, or in response to events. [Firecrawl](https://www.firecrawl.dev) documents pairing it with its MCP for data access ([Firecrawl blog](https://www.firecrawl.dev/blog/cursor-automations)).",
+      "why_it_matters": "Recurring chores such as design-token drift checks, changelog drafts and visual regression triage can run without a person starting them.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Cursor Automations run agents on a schedule or an event",
+          "url": "https://www.firecrawl.dev/blog/cursor-automations"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        },
+        {
+          "label": "Firecrawl",
+          "url": "https://www.firecrawl.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "claude-code-local-review",
+      "section": "Product Design & UX",
+      "headline": "Claude Code's local /code-review follows CLAUDE.md",
+      "summary": "The local [Claude Code](https://claude.com/product/claude-code) `/code-review` command follows your CLAUDE.md, including in non-interactive runs. It does not read REVIEW.md, which configures the managed Code Review service on GitHub pull requests ([Claude Code docs](https://code.claude.com/docs/en/code-review-local)). One daily digest implied otherwise, so treat the docs as the source of truth.",
+      "why_it_matters": "Put review rules for local runs in CLAUDE.md and PR-service rules in REVIEW.md. Mixing them up means rules silently do not apply.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Claude Code's local /code-review follows CLAUDE.md",
+          "url": "https://code.claude.com/docs/en/code-review-local"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://claude.com/product/claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "tool-aidesigndev",
+      "section": "New AI Tools",
+      "headline": "AiDesignDev",
+      "summary": "A visual editor that pairs a Figma-style canvas with AI chat and produces deployable code from design changes. Listed on [Product Hunt](https://www.producthunt.com/products/aidesigndev) as launched this week.",
+      "why_it_matters": null,
+      "audience": "Designers who want to edit visually and ship real code.",
+      "links": [
+        {
+          "label": "AiDesignDev",
+          "url": "https://www.producthunt.com/products/aidesigndev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "tool-luminova",
+      "section": "New AI Tools",
+      "headline": "Luminova",
+      "summary": "A design editor with three AI modes (Chat, Plan, Agent) that scale from quick tweaks to full layout builds.",
+      "why_it_matters": null,
+      "audience": "Designers who want one tool for small edits and full layouts.",
+      "links": [
+        {
+          "label": "Luminova",
+          "url": "https://www.producthunt.com/products/luminova"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "tool-yugoo",
+      "section": "New AI Tools",
+      "headline": "Yugoo Design",
+      "summary": "An open-source plugin that adds an interactive design workbench to AI agent apps.",
+      "why_it_matters": null,
+      "audience": "Teams building agent products who need a design surface inside them.",
+      "links": [
+        {
+          "label": "Yugoo Design",
+          "url": "https://www.producthunt.com/products/yugoo-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "tool-paraflow",
+      "section": "New AI Tools",
+      "headline": "Paraflow",
+      "summary": "An AI product design agent that positions itself as a full team, from brief to design.",
+      "why_it_matters": null,
+      "audience": "Solo designers and PMs prototyping early concepts.",
+      "links": [
+        {
+          "label": "Paraflow",
+          "url": "https://www.producthunt.com/products/paraflow"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "tool-antigravity",
+      "section": "New AI Tools",
+      "headline": "Google Antigravity",
+      "summary": "Google's agentic development platform, now a desktop app, CLI and SDK. Gemini 4 Neon can plan while Hydrogen subagents execute in parallel ([The Next Web](https://thenextweb.com/news/google-antigravity-2-desktop-cli-sdk-io-2026)).",
+      "why_it_matters": null,
+      "audience": "Developers and design engineers who run multi-agent builds.",
+      "links": [
+        {
+          "label": "Google Antigravity",
+          "url": "https://antigravity.google"
+        },
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/google-antigravity-2-desktop-cli-sdk-io-2026"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "tool-firecrawl",
+      "section": "New AI Tools",
+      "headline": "Firecrawl",
+      "summary": "Web data API with a Skill and CLI for agents, plus an MCP server. Useful for pulling competitor UI references and docs into an agent's context.",
+      "why_it_matters": null,
+      "audience": "Researchers and builders feeding agents live web content.",
+      "links": [
+        {
+          "label": "Firecrawl",
+          "url": "https://www.firecrawl.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "trend-slowdown",
+      "section": "Trends to Watch",
+      "headline": "Slower frontier, faster tooling",
+      "summary": "Anthropic's delay and OpenAI's matching essay point to fewer headline model jumps while products around the models keep improving, from [Antigravity](https://antigravity.google) orchestration to [Cursor](https://cursor.com) Automations.",
+      "why_it_matters": "Your edge shifts from picking the newest model to designing better workflows, evals and review surfaces around the current one.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write evals for your own product tasks so a model swap is a measured decision."
+      },
+      "links": [
+        {
+          "label": "Anthropic's CEO details the training delay",
+          "url": "https://axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "label": "Antigravity",
+          "url": "https://antigravity.google"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "trend-mcp-skills",
+      "section": "Trends to Watch",
+      "headline": "MCP servers ship with their own skills",
+      "summary": "Trend write-ups note that MCP servers can now bundle skills, so an agent knows how to use a server's tools out of the box ([Firecrawl](https://www.firecrawl.dev/blog/agentic-ai-trends)).",
+      "why_it_matters": "A tool with a good skill is easier for agents to use correctly. Design systems can follow the same pattern.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read the MCP spec basics at the [Model Context Protocol site](https://modelcontextprotocol.io) and try writing one skill for your design system."
+      },
+      "links": [
+        {
+          "label": "MCP servers ship with their own skills",
+          "url": "https://www.firecrawl.dev/blog/agentic-ai-trends"
+        },
+        {
+          "label": "Firecrawl",
+          "url": "https://www.firecrawl.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "trend-scheduled-agents",
+      "section": "Trends to Watch",
+      "headline": "Scheduled and event-driven agents",
+      "summary": "[Cursor](https://cursor.com) Automations and scheduled tasks in [Claude](https://claude.ai) show agents moving from chat to background jobs.",
+      "why_it_matters": "Background agents need new UX: run history, diffs, approvals and clear failure states.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Study how existing tools show run logs and approvals, then sketch your own."
+      },
+      "links": [
+        {
+          "label": "Cursor Automations",
+          "url": "https://www.firecrawl.dev/blog/cursor-automations"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        },
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "insp-canvas-chat",
+      "section": "Product Design Inspiration",
+      "headline": "A canvas with chat beside it",
+      "summary": "[AiDesignDev](https://www.producthunt.com/products/aidesigndev) keeps a familiar Figma-style canvas and adds AI chat that edits it and outputs code.",
+      "why_it_matters": "Familiar direct manipulation stays the anchor, and AI is an assist, not a replacement. Users keep control and trust the result.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "AiDesignDev",
+          "url": "https://www.producthunt.com/products/aidesigndev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "insp-mode-ladder",
+      "section": "Product Design Inspiration",
+      "headline": "A ladder of AI modes",
+      "summary": "[Luminova](https://www.producthunt.com/products/luminova) offers Chat, Plan and Agent modes that scale with the size of the task.",
+      "why_it_matters": "Matching autonomy to task size lets users choose how much to delegate, which builds trust faster than a single always-on agent.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Luminova",
+          "url": "https://www.producthunt.com/products/luminova"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "insp-planner-executor",
+      "section": "Product Design Inspiration",
+      "headline": "Planner and executor roles made visible",
+      "summary": "In [Antigravity](https://antigravity.google), Gemini 4 Neon plans while Hydrogen subagents execute in parallel ([Antigravity blog](https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/)).",
+      "why_it_matters": "Separating plan from execution gives users a checkpoint to review before work fans out.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Planner and executor roles",
+          "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+        },
+        {
+          "label": "Antigravity",
+          "url": "https://antigravity.google"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "gh-github-mcp",
+      "section": "GitHub & Open Source",
+      "headline": "github/github-mcp-server",
+      "summary": "GitHub's official MCP server. A weekly tracker shows it growing 4.15x week over week with 1,918 new stars ([tracker](https://wferrell.substack.com/p/whats-trending-on-github)). Star counts from third-party trackers vary.",
+      "why_it_matters": "It is the reference for how a major platform exposes itself to agents.",
+      "kicker": "MCP",
+      "links": [
+        {
+          "label": "github/github-mcp-server",
+          "url": "https://github.com/github/github-mcp-server"
+        },
+        {
+          "label": "tracker",
+          "url": "https://wferrell.substack.com/p/whats-trending-on-github"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "gh-best-mcp",
+      "section": "GitHub & Open Source",
+      "headline": "tolkonepiu/best-of-mcp-servers",
+      "summary": "A ranked, regularly updated list of MCP servers.",
+      "why_it_matters": "A fast way to find a server for design, browser or data tasks before building your own.",
+      "kicker": "Directory",
+      "links": [
+        {
+          "label": "tolkonepiu/best-of-mcp-servers",
+          "url": "https://github.com/tolkonepiu/best-of-mcp-servers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "gh-awesome-agents",
+      "section": "GitHub & Open Source",
+      "headline": "Zijian-Ni/awesome-ai-agents-2026",
+      "summary": "A curated list of agent frameworks, tools and platforms for 2026.",
+      "why_it_matters": "A good map of the agent landscape for anyone choosing a stack.",
+      "kicker": "Directory",
+      "links": [
+        {
+          "label": "Zijian-Ni/awesome-ai-agents-2026",
+          "url": "https://github.com/Zijian-Ni/awesome-ai-agents-2026"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "buzz-pacing",
+      "section": "Social Buzz",
+      "headline": "Reaction to the frontier pacing essays",
+      "summary": "Coverage frames the Anthropic and OpenAI essays as a rare moment of alignment, with commentators noting OpenAI proposed no enforcement and relied on internal numbers outsiders cannot verify ([Android Headlines](https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html)).",
+      "why_it_matters": "The useful debate is about verification and enforcement, not the headline.",
+      "kicker": "Press",
+      "links": [
+        {
+          "label": "Reaction to the frontier pacing essays",
+          "url": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "buzz-ph-design",
+      "section": "Social Buzz",
+      "headline": "AI design editors on Product Hunt",
+      "summary": "Several AI design tools are listed on [Product Hunt](https://www.producthunt.com) this week, including [AiDesignDev](https://www.producthunt.com/products/aidesigndev), [Luminova](https://www.producthunt.com/products/luminova) and [Paraflow](https://www.producthunt.com/products/paraflow). The common pitch is canvas plus agent plus code.",
+      "why_it_matters": "The category is converging on one surface for design and build.",
+      "kicker": "Product Hunt",
+      "links": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com"
+        },
+        {
+          "label": "AiDesignDev",
+          "url": "https://www.producthunt.com/products/aidesigndev"
+        },
+        {
+          "label": "Luminova",
+          "url": "https://www.producthunt.com/products/luminova"
+        },
+        {
+          "label": "Paraflow",
+          "url": "https://www.producthunt.com/products/paraflow"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Top 16 Agentic AI Trends to Watch in 2026",
+      "summary": "A survey of agent trends including MCP servers that bundle skills.",
+      "why_it_matters": "A compact map of what to learn next.",
+      "kicker": "Article",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Pick two trends and note where they touch your product."
+      },
+      "links": [
+        {
+          "label": "Top 16 Agentic AI Trends to Watch in 2026",
+          "url": "https://www.firecrawl.dev/blog/agentic-ai-trends"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "learn-github",
+      "section": "Learning Corner",
+      "headline": "github/github-mcp-server",
+      "summary": "Read the tool definitions in the official GitHub MCP server.",
+      "why_it_matters": "Shows how well-named tools and parameters make agents reliable.",
+      "kicker": "GitHub project",
+      "links": [
+        {
+          "label": "github/github-mcp-server",
+          "url": "https://github.com/github/github-mcp-server"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Figma What's New",
+      "summary": "Figma's running changelog of design features.",
+      "why_it_matters": "The fastest way to see which design-to-code features are real before building on them.",
+      "kicker": "Design resource",
+      "links": [
+        {
+          "label": "Figma What's New",
+          "url": "https://www.figma.com/whats-new/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "learn-workflow",
+      "section": "Learning Corner",
+      "headline": "Plan with one model, execute with another",
+      "summary": "Use a planner and executor split like the one [Antigravity](https://antigravity.google) demonstrates: have a stronger model write the plan, review it, then let a faster model execute.",
+      "why_it_matters": "Reviewing a plan is cheaper than reviewing a finished diff.",
+      "kicker": "AI workflow",
+      "links": [
+        {
+          "label": "Antigravity planner and executor",
+          "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+        },
+        {
+          "label": "Antigravity",
+          "url": "https://antigravity.google"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "opp-agent-review-ux",
+      "section": "Opportunities",
+      "headline": "Design review UX for background agents",
+      "summary": "Scheduled agents such as [Cursor](https://cursor.com) Automations need run history, diff review and approval screens that few teams have designed well.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Cursor Automations",
+          "url": "https://www.firecrawl.dev/blog/cursor-automations"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "opp-model-evals",
+      "section": "Opportunities",
+      "headline": "Own the evals for your product's AI features",
+      "summary": "With a slower frontier, teams that measure quality on real tasks will beat teams that chase releases.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Anthropic's CEO details the training delay",
+          "url": "https://axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "opp-mcp-design-system",
+      "section": "Opportunities",
+      "headline": "Expose your design system through MCP",
+      "summary": "Agents can already edit canvases through [Figma](https://www.figma.com) MCP. A well-described design system MCP server with skills is a differentiator.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        },
+        {
+          "label": "Latent Space",
+          "url": "https://latent.space/wiki/figma-89c63901/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Compare Gemini 4 Neon with your current model on one design task",
+      "summary": "A 25-minute head-to-head on a real task from your product.",
+      "why_it_matters": "Gives you a measured view of cost, speed and quality instead of leaderboard claims.",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Pick one task, for example turning a rough screen description into a component spec. Write the prompt once."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Run it in [Google AI Studio](https://aistudio.google.com) with Gemini 4 Neon and in your current model."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "Score both on accuracy, speed and how much editing the output needs. Keep the notes as your first eval."
+        }
+      ],
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "label": "Google AI Studio",
+          "url": "https://aistudio.google.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-02"
+    }
+  ],
+  "dont_miss": [
+    "Read the Axios piece on the pacing essays, then decide what your roadmap assumes about model cadence.",
+    "Run the Gemini 4 Neon head-to-head from Today's Experiment.",
+    "Check whether your review rules live in the right file (CLAUDE.md versus REVIEW.md)."
+  ],
+  "footnote": "Sourced from web search results as of December 2, 2026. Direct access to X, Reddit, Hacker News and several publisher pages was unavailable in this run, so Social Buzz and tool details rely on search snippets and Product Hunt listings. The past 24 hours were light on new design-tool launches, so this brief includes items from the past two to three days. Star counts and launch dates from third-party trackers were not independently verified."
+}
