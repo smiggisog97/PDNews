@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-03",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1ZPkvBvyjEs0r2pwYVb_5sy5ifRSR2u-QBHJk9Pg2DZY/edit",
+  "highlights": [
+    {
+      "headline": "Top AI labs plead for outside limits on frontier AI.",
+      "summary": "[Axios](https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea) reports leaders at Anthropic, OpenAI and Google asking for rules.",
+      "ref": "pacing-congress"
+    },
+    {
+      "headline": "Figma Motion previews Lottie output before export.",
+      "summary": "Physics springs and Lottie previews arrived in November ([Releasebot](https://releasebot.io/updates/figma)).",
+      "ref": "figma-motion"
+    },
+    {
+      "headline": "Cursor adds realtime voice chat.",
+      "summary": "[Cursor](https://cursor.com/docs/release-notes) 2026.11.06 lets you talk to the agent while it works.",
+      "ref": "cursor-voice"
+    },
+    {
+      "headline": "Grok Build is open source.",
+      "summary": "[xAI](https://x.ai/blog/grok-build-open-source) released its terminal agent code.",
+      "ref": "grok-build"
+    },
+    {
+      "headline": "Apple widens its OpenAI trade secret suit.",
+      "summary": "[Engadget](https://engadget.com/2248199/apple-adds-more-allegations-to-its-trade-secrets-lawsuit-against-openai) covers the new allegations.",
+      "ref": "apple-openai-suit"
+    }
+  ],
+  "section_notes": {
+    "New AI Tools": "Launch dates for several listings were not independently verified. Items reported only by aggregators are labeled as such.",
+    "Learning Corner": "No video was verified today, so that slot is omitted.",
+    "Social Buzz": "Direct X, Reddit and Hacker News access was unavailable, so this section relies on search summaries.",
+    "AI Industry News": "Claims from aggregators with no primary source (a Claude Apple Watch app, an Amazon model named Ergo, GPT-6 in Grok Build, Apple's 481 trade secrets figure) could not be confirmed and are left out."
+  },
+  "entries": [
+    {
+      "id": "pacing-congress",
+      "section": "AI Industry News",
+      "headline": "Axios: top AI builders say they do not trust themselves to control what they are making",
+      "summary": "[Axios](https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea) reports on a new plea from leaders at [Anthropic](https://www.anthropic.com), [OpenAI](https://openai.com) and [Google](https://deepmind.google) for outside rules on frontier AI. AI news digests dated December 2 describe a second essay from Anthropic CEO Dario Amodei that asks Congress to set limits, including audits and a pause before new models are used to build the next one. His original essay is [We Must Pace the Frontier](https://darioamodei.com/post/we-must-pace-the-frontier).",
+      "why_it_matters": "The labs are now asking for regulation in public and in writing. That raises the odds that model release cadence and audit requirements become a planning input, not just a safety topic.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Do not build a roadmap that assumes a new frontier model every quarter. Invest in evals, prompts and UX that carry across models."
+      },
+      "lead": true,
+      "links": [
+        {
+          "label": "Axios report",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        },
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google"
+        },
+        {
+          "label": "We Must Pace the Frontier",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "apple-openai-suit",
+      "section": "AI Industry News",
+      "headline": "Apple widens its trade secret lawsuit against OpenAI",
+      "summary": "[Apple](https://www.apple.com) added more allegations to its trade secret case against [OpenAI](https://openai.com), according to [Engadget](https://engadget.com/2248199/apple-adds-more-allegations-to-its-trade-secrets-lawsuit-against-openai). The suit was filed July 10 over OpenAI's hardware business and former Apple employees. OpenAI says it has no interest in other companies' trade secrets.",
+      "why_it_matters": "Hardware is the next front for AI labs, and talent moves between them are now litigated. Expect more scrutiny of consumer AI devices.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "AI hardware is a live design space. Watch how OpenAI and Apple frame voice, glanceable and ambient interfaces."
+      },
+      "links": [
+        {
+          "label": "Apple adds more allegations",
+          "url": "https://engadget.com/2248199/apple-adds-more-allegations-to-its-trade-secrets-lawsuit-against-openai"
+        },
+        {
+          "label": "Apple",
+          "url": "https://www.apple.com"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "grok-build",
+      "section": "AI Industry News",
+      "headline": "xAI's Grok Build terminal agent is now open source",
+      "summary": "[xAI](https://x.ai)'s terminal coding agent [Grok Build](https://x.ai/cli) runs on Grok 4.6, supports subagents, skills, headless mode and ACP, and has an [open source release](https://x.ai/blog/grok-build-open-source). One aggregator claims it now also supports OpenAI's GPT-6 family. That claim has no primary source, so treat it as unconfirmed.",
+      "why_it_matters": "A fourth major terminal agent with open code gives teams a model-agnostic option to benchmark against [Claude Code](https://claude.com/product/claude-code) and [Codex](https://openai.com/codex).",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Read the open source release to see how it handles skills and subagents, then compare the patterns with the agent you use today."
+      },
+      "links": [
+        {
+          "label": "Grok Build open source",
+          "url": "https://x.ai/blog/grok-build-open-source"
+        },
+        {
+          "label": "Grok Build",
+          "url": "https://x.ai/cli"
+        },
+        {
+          "label": "xAI",
+          "url": "https://x.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "figma-motion",
+      "section": "Product Design & UX",
+      "headline": "Figma Motion adds physics-based springs and Lottie export previews",
+      "summary": "Per [Releasebot](https://releasebot.io/updates/figma)'s tracking of [Figma](https://www.figma.com)'s release notes, Motion gained physics-based springs on November 10 and a preview of how an animation plays as a Lottie file before export on November 12. Both are macOS desktop app only. Figma also rolled out extended collections for multi-brand design systems and JSON import and export of variables in November.",
+      "why_it_matters": "Seeing the real Lottie output before export removes a common handoff failure, where the animation looks different in production.",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Preview Lottie output for one existing animation and compare it with what engineering ships."
+      },
+      "links": [
+        {
+          "label": "Figma release notes via Releasebot",
+          "url": "https://releasebot.io/updates/figma"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "cursor-voice",
+      "section": "Product Design & UX",
+      "headline": "Cursor 2026.11.06 adds realtime voice chat with the agent",
+      "summary": "[Cursor](https://cursor.com) now lets you describe changes, check progress and hear updates by voice while the agent works, per its [release notes](https://cursor.com/docs/release-notes). October releases added monitoring and control of local agents from an iPhone and shareable interactive canvases from cloud agents.",
+      "why_it_matters": "Voice plus phone control turns coding agents into something you supervise, not something you sit in front of.",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Try describing a UI tweak aloud and note where speech is faster than typing and where it is not."
+      },
+      "links": [
+        {
+          "label": "Cursor release notes",
+          "url": "https://cursor.com/docs/release-notes"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "tool-magicpatterns",
+      "section": "New AI Tools",
+      "headline": "Magic Patterns",
+      "summary": "AI design agent that goes from idea to editable UI. [Agent 2.0](https://www.magicpatterns.com/blog/magic-patterns-agent-2-0) adds drop-in skills, connectors for outside context and an MCP layer that exports production-ready code to coding agents.",
+      "why_it_matters": null,
+      "audience": "Designers who prototype with real components and hand off to coding agents.",
+      "links": [
+        {
+          "label": "Magic Patterns",
+          "url": "https://www.magicpatterns.com"
+        },
+        {
+          "label": "Agent 2.0",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        }
+      ],
+      "tool_rating": 8,
+      "image_url": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "tool-grokbuild",
+      "section": "New AI Tools",
+      "headline": "Grok Build",
+      "summary": "Open source terminal coding agent from xAI with subagents, skills and headless mode.",
+      "why_it_matters": null,
+      "audience": "Developers and design engineers who want a second agent to compare.",
+      "links": [
+        {
+          "label": "Grok Build",
+          "url": "https://x.ai/cli"
+        }
+      ],
+      "tool_rating": 7,
+      "image_url": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "tool-aidesigner",
+      "section": "New AI Tools",
+      "headline": "AIDesigner",
+      "summary": "AI UI generator that launched January 6, 2026 and shipped an MCP version on April 7, 2026.",
+      "why_it_matters": null,
+      "audience": "Designers who want generated UI inside a coding agent workflow.",
+      "links": [
+        {
+          "label": "AIDesigner",
+          "url": "https://www.producthunt.com/products/aidesigner/launches"
+        }
+      ],
+      "tool_rating": 6,
+      "image_url": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "tool-agentwatch",
+      "section": "New AI Tools",
+      "headline": "AgentWatch",
+      "summary": "iPhone, Apple Watch and Live Activity companion that monitors AI coding agents running on your Mac.",
+      "why_it_matters": null,
+      "audience": "Anyone running long agent tasks who wants glanceable status.",
+      "links": [
+        {
+          "label": "AgentWatch",
+          "url": "https://apps.apple.com/app/id6761702872"
+        }
+      ],
+      "tool_rating": 6,
+      "image_url": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "tool-rover",
+      "section": "New AI Tools",
+      "headline": "Rover",
+      "summary": "Free Apple Watch app that talks to [Claude](https://claude.ai) over Wi-Fi or cellular with no iPhone needed. You supply your own [Anthropic](https://www.anthropic.com) API key. It is a third party app, not an official Anthropic one.",
+      "why_it_matters": null,
+      "audience": "Developers who want quick assistant access on the wrist.",
+      "links": [
+        {
+          "label": "Rover",
+          "url": "https://apps.apple.com/us/app/rover/id6760636208"
+        }
+      ],
+      "tool_rating": 5,
+      "image_url": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "tool-designlumo",
+      "section": "New AI Tools",
+      "headline": "DesignLumo",
+      "summary": "Prompt-to-design tool with editable outputs, on its first Product Hunt launch. Launch date not verified.",
+      "why_it_matters": null,
+      "audience": "Designers testing quick concept exploration.",
+      "links": [
+        {
+          "label": "DesignLumo",
+          "url": "https://www.producthunt.com/posts/designlumo"
+        }
+      ],
+      "tool_rating": 5,
+      "image_url": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "trend-pacing",
+      "section": "Trends to Watch",
+      "headline": "Release cadence becomes a policy question",
+      "summary": "Labs are publicly asking for audits and pauses ([Axios](https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea)).",
+      "why_it_matters": "If frontier models arrive more slowly, product quality comes from workflow, evals and interface design.",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write a small eval set for your product's AI features so any model swap is measurable."
+      },
+      "links": [
+        {
+          "label": "Axios report",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "trend-supervision",
+      "section": "Trends to Watch",
+      "headline": "Agent supervision moves to phone, watch and voice",
+      "summary": "[Cursor](https://cursor.com) added voice chat and iPhone control, and apps like [AgentWatch](https://apps.apple.com/app/id6761702872) monitor agents from a watch.",
+      "why_it_matters": "Agents run for minutes or hours, so the design problem shifts to status, interruption and approval on small screens.",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Study Live Activities and watch complications as patterns for long-running task status."
+      },
+      "links": [
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        },
+        {
+          "label": "AgentWatch",
+          "url": "https://apps.apple.com/app/id6761702872"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "trend-mcp-design",
+      "section": "Trends to Watch",
+      "headline": "Design tools ship MCP and skills as first-class surfaces",
+      "summary": "[Magic Patterns](https://www.magicpatterns.com/blog/magic-patterns-agent-2-0) and [AIDesigner](https://www.producthunt.com/products/aidesigner/launches) both expose MCP so coding agents consume designs directly.",
+      "why_it_matters": "Design output is becoming structured input for agents, not a screenshot for a human to rebuild.",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Learn what an MCP server exposes, then ask what your design system would expose."
+      },
+      "links": [
+        {
+          "label": "Magic Patterns Agent 2.0",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        },
+        {
+          "label": "AIDesigner",
+          "url": "https://www.producthunt.com/products/aidesigner/launches"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "insp-voice",
+      "section": "Product Design Inspiration",
+      "headline": "Talking to the agent while it works",
+      "summary": "[Cursor](https://cursor.com)'s realtime voice chat lets you check progress and hear updates without leaving what you are doing.",
+      "why_it_matters": "It treats the agent like a colleague you can interrupt, with no mode switch to a text box.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Cursor release notes",
+          "url": "https://cursor.com/docs/release-notes"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "insp-lottie",
+      "section": "Product Design Inspiration",
+      "headline": "Preview before you export",
+      "summary": "[Figma](https://www.figma.com) Motion shows how an animation will play as Lottie before you export it ([Releasebot](https://releasebot.io/updates/figma)).",
+      "why_it_matters": "It shows the real result at the moment of decision, so there is no surprise after handoff.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Figma release notes via Releasebot",
+          "url": "https://releasebot.io/updates/figma"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "insp-glance",
+      "section": "Product Design Inspiration",
+      "headline": "Glanceable agent status on the wrist",
+      "summary": "[AgentWatch](https://apps.apple.com/app/id6761702872) puts the state of a Mac coding agent into a watch face and Live Activity.",
+      "why_it_matters": "Long tasks need one-second status checks. Small surfaces force the design to show only what needs a decision.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "AgentWatch",
+          "url": "https://apps.apple.com/app/id6761702872"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "gh-bestmcp",
+      "section": "GitHub & Open Source",
+      "headline": "tolkonepiu/best-of-mcp-servers",
+      "summary": "A ranked, regularly updated list of MCP servers. It includes [MCPJungle](https://github.com/mcpjungle/MCPJungle), a self-hosted MCP registry for agents.",
+      "why_it_matters": "Fast way to find which MCP servers are alive and maintained.",
+      "kicker": "Directory",
+      "links": [
+        {
+          "label": "tolkonepiu/best-of-mcp-servers",
+          "url": "https://github.com/tolkonepiu/best-of-mcp-servers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "gh-1mcp",
+      "section": "GitHub & Open Source",
+      "headline": "1mcp-app/agent",
+      "summary": "Aggregates multiple MCP servers behind one endpoint.",
+      "why_it_matters": "One config instead of many cuts setup friction across agents.",
+      "kicker": "Repository",
+      "links": [
+        {
+          "label": "1mcp-app/agent",
+          "url": "https://github.com/1mcp-app/agent"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "gh-repocontext",
+      "section": "GitHub & Open Source",
+      "headline": "nduc99911/repo-context-mcp",
+      "summary": "MCP server that gives coding agents a repo map, code search and token-aware context packs. Listed on [Trendshift](https://trendshift.io/repositories/147507).",
+      "why_it_matters": "Context budget is the main limit for coding agents, and this targets it directly.",
+      "kicker": "Repository",
+      "links": [
+        {
+          "label": "nduc99911/repo-context-mcp",
+          "url": "https://github.com/nduc99911/repo-context-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "buzz-worktrees",
+      "section": "Social Buzz",
+      "headline": "Git worktrees are not an isolation boundary for parallel agents",
+      "summary": "A [Hacker News](https://news.ycombinator.com) thread argues that running parallel agents in worktrees does not isolate them, since they share the machine, credentials and ports. It drew 34 comments. Date of the thread not verified.",
+      "why_it_matters": "Parallel agents are becoming default, and isolation is the gap.",
+      "kicker": "Hacker News",
+      "links": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "buzz-failures",
+      "section": "Social Buzz",
+      "headline": "Five recurring failure modes of AI coding assistants",
+      "summary": "An HN post catalogued five failure modes ([AI Weekly](https://aiweekly.co/alerts/hn-post-catalogs-five-failure-modes-of-ai-coding-assistants)). Replies recommended planning in markdown and adding AGENTS.md or CLAUDE.md files to set standards.",
+      "why_it_matters": "Practitioner consensus: written rules and plans beat bigger prompts.",
+      "kicker": "Hacker News",
+      "links": [
+        {
+          "label": "AI Weekly summary",
+          "url": "https://aiweekly.co/alerts/hn-post-catalogs-five-failure-modes-of-ai-coding-assistants"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Coding Agents in 2026: Three Hard Lessons HN Developers Learned",
+      "summary": "A [DEV Community](https://dev.to) write-up of what Hacker News developers learned the expensive way.",
+      "why_it_matters": "Cheap way to avoid common agent mistakes before making them.",
+      "kicker": "Article",
+      "links": [
+        {
+          "label": "Coding Agents in 2026",
+          "url": "https://dev.to/terminalblog/coding-agents-in-2026-three-hard-lessons-hn-developers-learned-the-expensive-way-15lc"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "learn-github",
+      "section": "Learning Corner",
+      "headline": "1mcp-app/agent",
+      "summary": "One endpoint for many MCP servers. Read the README to learn how aggregation works.",
+      "why_it_matters": "Teaches MCP server composition in an hour.",
+      "kicker": "GitHub project",
+      "links": [
+        {
+          "label": "1mcp-app/agent",
+          "url": "https://github.com/1mcp-app/agent"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Figma Release Notes",
+      "summary": "The official [Figma](https://www.figma.com) changelog, including Motion and variables updates.",
+      "why_it_matters": "Primary source for what shipped, without aggregator lag.",
+      "kicker": "Design resource",
+      "links": [
+        {
+          "label": "Figma Release Notes",
+          "url": "https://www.figma.com/release-notes/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "learn-workflow",
+      "section": "Learning Corner",
+      "headline": "Write the plan in markdown, keep rules in AGENTS.md",
+      "summary": "The workflow HN practitioners recommend: plan in a markdown file, review it, then let the agent execute, with standards in AGENTS.md or CLAUDE.md ([AI Weekly](https://aiweekly.co/alerts/hn-post-catalogs-five-failure-modes-of-ai-coding-assistants)).",
+      "why_it_matters": "Makes agent work reviewable and repeatable.",
+      "kicker": "AI workflow",
+      "links": [
+        {
+          "label": "AI Weekly summary",
+          "url": "https://aiweekly.co/alerts/hn-post-catalogs-five-failure-modes-of-ai-coding-assistants"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "opp-supervision",
+      "section": "Opportunities",
+      "headline": "Design the supervision UX for long-running agents",
+      "summary": "Status, interruption and approval flows on phone, watch and voice are unsolved.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        },
+        {
+          "label": "AgentWatch",
+          "url": "https://apps.apple.com/app/id6761702872"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "opp-evals",
+      "section": "Opportunities",
+      "headline": "Own evals for your product's AI features",
+      "summary": "If model cadence slows, quality work compounds. Designers who can write eval rubrics become decision makers.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Axios report",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "opp-mcp",
+      "section": "Opportunities",
+      "headline": "Expose your design system through MCP",
+      "summary": "Agents consume structured design data. Whoever defines that interface shapes the output.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Magic Patterns Agent 2.0",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Give an agent your design rules in one file",
+      "summary": "A 25-minute test of whether written rules improve agent output on a UI task.",
+      "why_it_matters": "Shows how much of agent quality comes from your own documentation.",
+      "why_label": "Why now",
+      "steps": [
+        {
+          "label": "Step 1 (10 min)",
+          "text": "Write an AGENTS.md with your spacing, color token and component naming rules."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Ask [Cursor](https://cursor.com) to build a small settings screen once without the file and once with it."
+        },
+        {
+          "label": "Step 3 (5 min)",
+          "text": "Compare the two and note which rules the agent ignored."
+        }
+      ],
+      "links": [
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-03"
+    }
+  ],
+  "dont_miss": [
+    "Read the Axios piece and decide what your roadmap assumes about model cadence.",
+    "Run the AGENTS.md experiment from Today's Experiment.",
+    "Preview a Lottie export in Figma Motion against what engineering ships."
+  ],
+  "footnote": "Sourced from web search results as of December 3, 2026. Direct access to several publishers (including Axios, X, Reddit and Hacker News) was unavailable in this run, so details rely on search summaries. The past 24 hours were light on verifiable design-tool launches, so this brief includes items from the past several weeks where noted. Third-party dates and counts were not independently verified."
+}
