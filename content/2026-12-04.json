@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-04",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1gF6phIGfWF2z28Q0owgIKZJnGf0zOM-KcUVy2b_Yots/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic reports a theoretical lattice cryptography attack, not usable today.",
+      "summary": "Four papers published Nov 30; experts say real systems are safe ([AP](https://www.valleynewslive.com/2026/12/01/anthropic-says-it-found-theoretical-way-crack-encryption-that-protects-internet/)).",
+      "ref": "lattice-crypto"
+    },
+    {
+      "headline": "Vendors jointly back faster post-quantum migration.",
+      "summary": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others on Dec 2 ([Techmeme](https://www.techmeme.com/261202/p51)).",
+      "ref": "pqc-guidance"
+    },
+    {
+      "headline": "Figma allowlists MCP clients like Cursor and Claude Code.",
+      "summary": "Admins on Organization and Enterprise plans get control ([Releasebot](https://releasebot.io/updates/figma)).",
+      "ref": "figma-allowlist"
+    },
+    {
+      "headline": "Agent skills dominate GitHub trending.",
+      "summary": "superpowers, CLI-Anything and Google's stitch-skills lead ([report](https://github.com/kouweizhu/agents-radar/issues/1204)).",
+      "ref": "trend-skills"
+    },
+    {
+      "headline": "ChatGPT drops its old voice modes Dec 11.",
+      "summary": "Check any workflow that depends on them ([OpenAI](https://openai.com/hu-HU/products/release-notes/)).",
+      "ref": "chatgpt-voice"
+    }
+  ],
+  "section_notes": {
+    "New AI Tools": "Launch dates for several listings were not independently verified.",
+    "Social Buzz": "Direct X, Reddit and Hacker News access was unavailable, so this section relies on search summaries and Show HN mirrors.",
+    "Learning Corner": "No video was verified today, so that slot is omitted."
+  },
+  "entries": [
+    {
+      "id": "lattice-crypto",
+      "section": "AI Industry News",
+      "headline": "Anthropic says its models found a theoretical attack on lattice cryptography",
+      "summary": "[Anthropic](https://www.anthropic.com) published four theoretical papers on Nov 30 describing a new way to attack the math behind lattice-based encryption, per the [AP report](https://www.valleynewslive.com/2026/12/01/anthropic-says-it-found-theoretical-way-crack-encryption-that-protects-internet/). [NPR](https://www.kuow.org/npr-news/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption) says RSA is unaffected, and [Decrypt](https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking) reports the attack would need far larger lattices than real systems use, so nothing is broken today.",
+      "why_it_matters": "AI models are now producing original security research, and the review process (a 21-member [review group](https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/), government drafts) is a template other labs will be measured against.",
+      "kicker": "Nov 30",
+      "takeaway": {
+        "label": "For builders",
+        "text": "No action on your encryption today. Track your dependency on ML-KEM and ML-DSA libraries so you can swap when guidance changes."
+      },
+      "links": [
+        {
+          "label": "AP report",
+          "url": "https://www.valleynewslive.com/2026/12/01/anthropic-says-it-found-theoretical-way-crack-encryption-that-protects-internet/"
+        },
+        {
+          "label": "NPR",
+          "url": "https://www.kuow.org/npr-news/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption"
+        },
+        {
+          "label": "Decrypt",
+          "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking"
+        },
+        {
+          "label": "Betanews",
+          "url": "https://www.betanews.com/article/anthropic-claude-lattice-cryptography-papers/"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "pqc-guidance",
+      "section": "AI Industry News",
+      "headline": "Big AI and cloud vendors jointly back faster post-quantum migration",
+      "summary": "[Techmeme](https://www.techmeme.com/261202/p51) reports Amazon, [Anthropic](https://www.anthropic.com), Apple, Cloudflare, [Google](https://blog.google), [Microsoft](https://www.microsoft.com), [OpenAI](https://openai.com) and Oracle jointly backed US guidance urging faster adoption of [NIST](https://www.nist.gov) post-quantum cryptography on Dec 2.",
+      "why_it_matters": "Rare alignment across direct competitors. Expect security reviews and enterprise procurement to start asking about post-quantum readiness.",
+      "kicker": "Dec 2",
+      "links": [
+        {
+          "label": "Techmeme",
+          "url": "https://www.techmeme.com/261202/p51"
+        },
+        {
+          "label": "NIST",
+          "url": "https://www.nist.gov"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aws-ai-factories",
+      "section": "AI Industry News",
+      "headline": "AWS AI Factories put managed model stacks inside customer data centers",
+      "summary": "[AWS](https://aws.amazon.com) describes [AI Factories](https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/) as dedicated environments it runs in a customer's own facility, bundling Amazon Bedrock and SageMaker. [Unite.ai](https://www.unite.ai/?p=542435) reports Claude is coming to these on-premises setups, though that claim rests on a secondary source.",
+      "why_it_matters": "Regulated customers get frontier models inside their own perimeter. That changes what your product can promise on data residency.",
+      "kicker": "Dec 2026",
+      "takeaway": {
+        "label": "For builders",
+        "text": "If you sell to banks, telcos or government, design for a deployment mode where inference never leaves the customer site."
+      },
+      "links": [
+        {
+          "label": "AWS AI Factories FAQ",
+          "url": "https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/"
+        },
+        {
+          "label": "Unite.ai",
+          "url": "https://www.unite.ai/?p=542435"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "chatgpt-voice",
+      "section": "AI Industry News",
+      "headline": "ChatGPT retires its advanced and standard voice modes on Dec 11",
+      "summary": "[OpenAI](https://openai.com)'s [release notes](https://openai.com/hu-HU/products/release-notes/) say the voice modes are being removed from ChatGPT on Dec 11, 2026. The same notes cover [ChatGPT Wallet](https://openai.com/hu-HU/products/release-notes/), introduced Nov 13.",
+      "why_it_matters": "Voice is being consolidated into one experience. If you built workflows or prototypes on the old modes, check them before the cutoff.",
+      "kicker": "Dec 11",
+      "links": [
+        {
+          "label": "OpenAI release notes",
+          "url": "https://openai.com/hu-HU/products/release-notes/"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "figma-allowlist",
+      "section": "Product Design & UX",
+      "headline": "Figma adds an OAuth allowlist that covers MCP clients like Cursor and Claude Code",
+      "summary": "[Figma](https://www.figma.com)'s [release notes](https://releasebot.io/updates/figma) say Organization and Enterprise admins can now allowlist approved OAuth apps, including MCP clients such as [Cursor](https://cursor.com) and [Claude Code](https://claude.com/product/claude-code). Rollout is over the coming days.",
+      "why_it_matters": "Design-to-code agents are now a governed part of the design stack. Teams blocked on security review get a clear path to turn them on.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://claude.com/product/claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "figma-viewer",
+      "section": "Product Design & UX",
+      "headline": "Figma viewer updates: comment indicators and resume where you left off",
+      "summary": "The same [Figma release notes](https://releasebot.io/updates/figma) list smaller viewer improvements: comment indicators and a resume-where-you-left-off behavior.",
+      "why_it_matters": "Small changes aimed at stakeholders who open files rarely. They reduce the 'where was I' tax for reviewers.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "tool-stitch",
+      "section": "New AI Tools",
+      "headline": "Stitch skills",
+      "summary": "Agent Skills for [Google Stitch](https://stitch.withgoogle.com): 16 skills in three bundles that generate screens, extract a DESIGN.md from code, and turn Stitch screens into React components. Works with Claude Code, Cursor, Codex and Copilot via the Stitch MCP server.",
+      "why_it_matters": null,
+      "audience": "Designers who want one design system file shared between design and code.",
+      "tool_rating": 8,
+      "links": [
+        {
+          "label": "Stitch",
+          "url": "https://stitch.withgoogle.com"
+        },
+        {
+          "label": "stitch-skills repo",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        }
+      ],
+      "image_url": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "tool-magicpatterns",
+      "section": "New AI Tools",
+      "headline": "Magic Patterns",
+      "summary": "AI design agent that goes from idea to editable UI. [Agent 2.0](https://www.magicpatterns.com/blog/magic-patterns-agent-2-0) adds drop-in skills, connectors and an MCP layer that exports code to coding agents.",
+      "why_it_matters": null,
+      "audience": "Designers who prototype with real components and hand off to coding agents.",
+      "tool_rating": 8,
+      "links": [
+        {
+          "label": "Magic Patterns",
+          "url": "https://www.magicpatterns.com"
+        },
+        {
+          "label": "Agent 2.0",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "tool-cursorplugins",
+      "section": "New AI Tools",
+      "headline": "Cursor plugins",
+      "summary": "Official [Cursor](https://cursor.com) plugin collection and spec: about 130 plugins bundling skills, rules and MCP servers, from code review to Gmail, Drive and Playwright.",
+      "why_it_matters": null,
+      "audience": "Anyone configuring Cursor for a team.",
+      "tool_rating": 7,
+      "links": [
+        {
+          "label": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": "https://avatars.githubusercontent.com/u/126759922?s=400&v=4",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "tool-aidesigner",
+      "section": "New AI Tools",
+      "headline": "AIDesigner",
+      "summary": "Offers an MCP so coding agents generate UI consistent with an existing project. Listed on [Product Hunt](https://www.producthunt.com/products/aidesigner/launches). Launch date not verified.",
+      "why_it_matters": null,
+      "audience": "Developers and designers who want agent output that matches their design system.",
+      "tool_rating": 6,
+      "links": [
+        {
+          "label": "AIDesigner",
+          "url": "https://www.producthunt.com/products/aidesigner/launches"
+        }
+      ],
+      "image_url": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "tool-v0",
+      "section": "New AI Tools",
+      "headline": "v0",
+      "summary": "[Vercel](https://vercel.com)'s v0, positioned for production apps and agents, with GitHub repo import and a Git panel for opening pull requests, per a [2026 analysis](https://www.refontelearning.com/blog/ai-design-to-code-tools-figma-make-v0-lovable).",
+      "why_it_matters": null,
+      "audience": "Designers who want to ship UI changes as pull requests.",
+      "tool_rating": 7,
+      "links": [
+        {
+          "label": "v0",
+          "url": "https://v0.app"
+        },
+        {
+          "label": "Analysis",
+          "url": "https://www.refontelearning.com/blog/ai-design-to-code-tools-figma-make-v0-lovable"
+        }
+      ],
+      "image_url": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "tool-last30days",
+      "section": "New AI Tools",
+      "headline": "last30days-skill",
+      "summary": "Agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, gaining about 690 stars today.",
+      "why_it_matters": null,
+      "audience": "Researchers and PMs who want a fast competitive scan.",
+      "tool_rating": 7,
+      "links": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ],
+      "image_url": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "tool-autoclip",
+      "section": "New AI Tools",
+      "headline": "autoclip",
+      "summary": "Local-first open-source AI video clipper that generates subtitles, covers and platform-specific copy, up to about 790 stars today.",
+      "why_it_matters": null,
+      "audience": "Designers and marketers cutting product demos into short clips.",
+      "tool_rating": 6,
+      "links": [
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        }
+      ],
+      "image_url": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "trend-skills",
+      "section": "Trends to Watch",
+      "headline": "Agent skills are the new unit of distribution",
+      "summary": "Today's [trending list](https://github.com/kouweizhu/agents-radar/issues/1204) is dominated by skills and harness infrastructure, not models: [superpowers](https://github.com/obra/superpowers), [CLI-Anything](https://github.com/HKUDS/CLI-Anything), [stitch-skills](https://github.com/google-labs-code/stitch-skills) and [cursor/plugins](https://github.com/cursor/plugins).",
+      "why_it_matters": "Workflow knowledge is being packaged as portable files that any agent can load.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write one SKILL.md for a task you repeat weekly."
+      },
+      "links": [
+        {
+          "label": "Trend report",
+          "url": "https://github.com/kouweizhu/agents-radar/issues/1204"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "trend-governance",
+      "section": "Trends to Watch",
+      "headline": "MCP clients are getting enterprise controls",
+      "summary": "[Figma](https://www.figma.com)'s allowlist treats [Cursor](https://cursor.com) and [Claude Code](https://claude.com/product/claude-code) as managed apps with admin-level approval.",
+      "why_it_matters": "Adoption moves from individual experiments to policy. Designers who understand permission scopes will lead rollouts.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read what scopes your design tool's MCP server requests."
+      },
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "trend-readonly",
+      "section": "Trends to Watch",
+      "headline": "Read-only by default agent tooling",
+      "summary": "The [AWS incident response agent](https://wpnews.pro/news/show-hn-sample-incident-response-agent-open-source-ai-agent-from-aws-cirt) shown on Show HN is a read-only stdio MCP tool server.",
+      "why_it_matters": "Limiting write access is becoming a visible design choice for trustworthy agents.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Audit which of your agent's tools can write, and why."
+      },
+      "links": [
+        {
+          "label": "Show HN: AWS incident response agent",
+          "url": "https://wpnews.pro/news/show-hn-sample-incident-response-agent-open-source-ai-agent-from-aws-cirt"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "insp-designmd",
+      "section": "Product Design Inspiration",
+      "headline": "A DESIGN.md that both humans and agents read",
+      "summary": "[Stitch skills](https://github.com/google-labs-code/stitch-skills) extracts a DESIGN.md from existing code and applies it across generated screens.",
+      "why_it_matters": "One plain-text source of truth removes the handoff gap and keeps agent output on brand.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "insp-resume",
+      "section": "Product Design Inspiration",
+      "headline": "Resume where you left off in Figma viewers",
+      "summary": "[Figma](https://www.figma.com) adds resume-where-you-left-off and comment indicators for viewers, per its [release notes](https://releasebot.io/updates/figma).",
+      "why_it_matters": "It serves the occasional visitor by restoring context instead of asking them to rebuild it.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "insp-folders",
+      "section": "Product Design Inspiration",
+      "headline": "Plugins as folders with a manifest",
+      "summary": "[cursor/plugins](https://github.com/cursor/plugins) packages each plugin as one directory with a manifest, skills, rules and MCP config.",
+      "why_it_matters": "A predictable structure makes extensions easy to inspect, share and trust.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins"
+        }
+      ],
+      "image_url": "https://avatars.githubusercontent.com/u/126759922?s=400&v=4",
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "gh-superpowers",
+      "section": "GitHub & Open Source",
+      "headline": "obra/superpowers",
+      "summary": "An agentic skills framework and software development methodology, gaining about 975 stars today.",
+      "why_it_matters": "Shows how much interest there is in structured agent workflows.",
+      "kicker": "Repo",
+      "links": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "gh-cli-anything",
+      "section": "GitHub & Open Source",
+      "headline": "HKUDS/CLI-Anything",
+      "summary": "Framework for wrapping CLI tools as MCP-compatible agent skills, up about 580 stars today.",
+      "why_it_matters": "Turns existing command-line software into agent-usable tools.",
+      "kicker": "Repo",
+      "links": [
+        {
+          "label": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "gh-firecrawl",
+      "section": "GitHub & Open Source",
+      "headline": "firecrawl/firecrawl",
+      "summary": "[Firecrawl](https://www.firecrawl.dev), web data infrastructure for agents, at 215,128 stars with about 840 gained today.",
+      "why_it_matters": "Live web data is a core dependency for research and design-competitive-analysis agents.",
+      "kicker": "Repo",
+      "links": [
+        {
+          "label": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "label": "Firecrawl",
+          "url": "https://www.firecrawl.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "gh-stitch",
+      "section": "GitHub & Open Source",
+      "headline": "google-labs-code/stitch-skills",
+      "summary": "Google Labs' library of 16 Agent Skills for Stitch, up about 400 stars today.",
+      "why_it_matters": "One of the few official bridges between an AI design tool and coding agents.",
+      "kicker": "Repo",
+      "links": [
+        {
+          "label": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "buzz-imp",
+      "section": "Social Buzz",
+      "headline": "Show HN: Imp, a workflow engine for coding agents",
+      "summary": "A [Show HN post](https://wpnews.pro/news/show-hn-imp-a-workflow-engine-for-coding-agents) on orchestrating coding agents as repeatable workflows.",
+      "why_it_matters": "Reflects the shift from single prompts to defined pipelines.",
+      "kicker": "Hacker News",
+      "links": [
+        {
+          "label": "Show HN: Imp",
+          "url": "https://wpnews.pro/news/show-hn-imp-a-workflow-engine-for-coding-agents"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "buzz-linedesk",
+      "section": "Social Buzz",
+      "headline": "Show HN: Linedesk, a self-hostable AI phone receptionist",
+      "summary": "An MIT-licensed [open-source project](https://wpnews.pro/news/show-hn-linedesk-open-source-ai-phone-receptionist-you-can-self-host) with an MCP server.",
+      "why_it_matters": "A concrete voice-agent product you can read and fork.",
+      "kicker": "Hacker News",
+      "links": [
+        {
+          "label": "Show HN: Linedesk",
+          "url": "https://wpnews.pro/news/show-hn-linedesk-open-source-ai-phone-receptionist-you-can-self-host"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Anthropic break cryptography: why nobody is panicking",
+      "summary": "[Decrypt](https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking) explains the lattice result and its limits.",
+      "why_it_matters": "Teaches how to read an alarming AI headline against its actual scope.",
+      "kicker": "Article",
+      "links": [
+        {
+          "label": "Decrypt article",
+          "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "learn-github",
+      "section": "Learning Corner",
+      "headline": "obra/superpowers",
+      "summary": "Study how a trending skills framework structures agent behavior.",
+      "why_it_matters": "Best current example of methodology as code.",
+      "kicker": "GitHub project",
+      "links": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Editorial Taste design system",
+      "summary": "The MIT-licensed [Editorial Taste](https://github.com/iamshakibali/editorial-taste) system: tokens, spacing rhythm and motion in a monochrome editorial style.",
+      "why_it_matters": "A compact reference for building a restrained, token-driven system.",
+      "kicker": "Design resource",
+      "links": [
+        {
+          "label": "Editorial Taste",
+          "url": "https://github.com/iamshakibali/editorial-taste"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "learn-workflow",
+      "section": "Learning Corner",
+      "headline": "Research a topic with last30days-skill",
+      "summary": "Run [last30days-skill](https://github.com/mvanhorn/last30days-skill) on a competitor or pattern and compare it with your own scan.",
+      "why_it_matters": "A 10-minute research workflow you can reuse.",
+      "kicker": "AI workflow",
+      "links": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "opp-designmd",
+      "section": "Opportunities",
+      "headline": "Offer DESIGN.md setup as a service",
+      "summary": "Teams adopting agents need design rules written in machine-readable form. Use [Stitch skills](https://github.com/google-labs-code/stitch-skills) to extract and refine them.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "opp-governance",
+      "section": "Opportunities",
+      "headline": "Design the admin and approval UX for AI tools",
+      "summary": "[Figma](https://www.figma.com) just shipped allowlists for MCP clients. Permission screens, audit logs and approval flows are still thin everywhere.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "opp-onprem",
+      "section": "Opportunities",
+      "headline": "Design for on-premises and sovereign AI deployments",
+      "summary": "With [AWS AI Factories](https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/), regulated buyers want admin-grade UX that works without cloud calls.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "AWS AI Factories FAQ",
+          "url": "https://aws.amazon.com/about-aws/global-infrastructure/ai-factories/faqs/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Write a DESIGN.md and test it in an agent",
+      "summary": "A 25-minute test of whether a written design file improves agent UI output.",
+      "why_it_matters": "Shows how much quality comes from your own documentation.",
+      "why_label": "Why now",
+      "steps": [
+        {
+          "label": "Step 1 (10 min)",
+          "text": "Write a DESIGN.md with your color tokens, spacing scale and type rules, modeled on [stitch-skills](https://github.com/google-labs-code/stitch-skills)."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Ask [Cursor](https://cursor.com) to build a small settings screen once without the file and once with it."
+        },
+        {
+          "label": "Step 3 (5 min)",
+          "text": "Compare the two and note which rules the agent ignored."
+        }
+      ],
+      "links": [
+        {
+          "label": "stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-04"
+    }
+  ],
+  "dont_miss": [
+    "Skim the AP report on the lattice result and note what is theoretical versus practical.",
+    "Run the DESIGN.md experiment.",
+    "Check whether your team's MCP clients need Figma admin approval."
+  ],
+  "footnote": "Sourced from web search results as of December 4, 2026. Direct access to several publishers (Techmeme, Releasebot, X, Reddit, Hacker News) was unavailable, so details rely on search summaries. The past 24 hours were light on verifiable design-tool launches, so this brief includes items from the past several days where noted. Tool launch dates and star counts were not independently verified."
+}
