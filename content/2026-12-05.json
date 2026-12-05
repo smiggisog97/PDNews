@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-05",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/18ZRZafRMLwH04JqMbNya2gOcyldAd9S5sqy4yl3HxAo/edit",
+  "highlights": [
+    {
+      "headline": "Tech giants and the US government push faster post-quantum migration.",
+      "summary": "Fortune, Dec 3.",
+      "ref": "pqc-rush"
+    },
+    {
+      "headline": "Gemini 4 Neon is rolling out across the Gemini API and app.",
+      "summary": "Google, Nov 18.",
+      "ref": "gemini-neon"
+    },
+    {
+      "headline": "ChatGPT retires old voice modes Dec 11.",
+      "summary": "Check any dependent workflow.",
+      "ref": "chatgpt-voice"
+    },
+    {
+      "headline": "Figma's design agent gains custom tools and wider context.",
+      "summary": "Reads PRDs and research from connected tools.",
+      "ref": "figma-agent-tools"
+    },
+    {
+      "headline": "Skills and memory layers lead GitHub trending.",
+      "summary": "ECC and claude-mem top the Dec 5 report.",
+      "ref": "trend-skills"
+    }
+  ],
+  "section_notes": {
+    "New AI Tools": "Most listings are recent product updates, not launches in the past 24 hours, because little dated news was available.",
+    "Social Buzz": "Direct access to X, Reddit and Hacker News was unavailable, so this relies on search results.",
+    "Learning Corner": "No video was verified today, so that slot is omitted."
+  },
+  "entries": [
+    {
+      "id": "pqc-rush",
+      "section": "AI Industry News",
+      "headline": "Tech giants and the US government push a faster move to post-quantum encryption",
+      "kicker": "Dec 3",
+      "summary": "[Fortune](https://fortune.com/2026/12/03/big-tech-nsa-post-quantum-encryption-warning-ai-anthropic-cloudflare/) reports on Dec 3 that big tech companies and the US government are rushing to change how the internet stays secure, with [Anthropic](https://www.anthropic.com) and [Cloudflare](https://www.cloudflare.com) named in the coverage and AI-found weaknesses in newer encryption as the backdrop. This continues the story from yesterday's brief.",
+      "why_it_matters": "Security reviews and enterprise procurement are starting to ask about post-quantum readiness. AI labs are now both the source of the research and a party to the response.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Inventory which libraries and vendors handle your key exchange so you can swap algorithms when guidance lands."
+      },
+      "links": [
+        {
+          "label": "Fortune",
+          "url": "https://fortune.com/2026/12/03/big-tech-nsa-post-quantum-encryption-warning-ai-anthropic-cloudflare/"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com"
+        },
+        {
+          "label": "Cloudflare",
+          "url": "https://www.cloudflare.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "gemini-neon",
+      "section": "AI Industry News",
+      "headline": "Gemini 4 Neon is rolling out across Google's developer and consumer surfaces",
+      "kicker": "Nov 18",
+      "summary": "[Google](https://blog.google) introduced [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) on Nov 18, pitched as frontier-level intelligence with fast task completion. It is available in the Gemini API in Google AI Studio, Gemini for business, Google Antigravity for paid subscribers, and the Gemini app for Pro and Ultra subscribers.",
+      "why_it_matters": "Neon is the speed-oriented tier of the Gemini 4 family, which makes it the practical default for interactive product features where latency shapes the experience.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Test latency-sensitive flows (inline suggestions, voice, live previews) against a faster model before you design around loading states."
+      },
+      "links": [
+        {
+          "label": "Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "label": "Google",
+          "url": "https://blog.google"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "chatgpt-voice",
+      "section": "AI Industry News",
+      "headline": "ChatGPT retires Advanced and Standard voice on Dec 11",
+      "kicker": "Dec 11",
+      "summary": "[OpenAI](https://openai.com) lists in its [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) that Advanced and Standard voice leave ChatGPT Voice on Dec 11, 2026. Recent entries also include ChatGPT Wallet (Nov 13), which lets ChatGPT make purchases on a user's behalf.",
+      "why_it_matters": "A single voice mode simplifies the product, but any internal workflow or demo that depends on the old modes breaks in six days.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Re-test any voice demo or prototype before Dec 11."
+      },
+      "links": [
+        {
+          "label": "ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "claude-surfaces",
+      "section": "AI Industry News",
+      "headline": "Claude adds Whiteboards, Sheets and Meetings to the main app",
+      "kicker": "Nov 10 to 12",
+      "summary": "[Anthropic](https://www.anthropic.com) shipped Whiteboards, Sheets and Claude Data on Nov 10 and Claude Meetings on Nov 12, per its [release notes](https://support.claude.com/en/articles/12138966-release-notes). Meetings adds Claude to a video call so work starts while you talk.",
+      "why_it_matters": "The assistant is moving from a chat box to a shared workspace. Brainstorm and meeting surfaces now compete directly with design collaboration tools.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Try a whiteboard session with Claude on your next problem framing and note where it replaces a sticky-note round."
+      },
+      "links": [
+        {
+          "label": "Claude release notes",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "figma-agent-tools",
+      "section": "Product Design & UX",
+      "headline": "Figma's design agent gets custom tools, more context and skills",
+      "kicker": "Figma blog",
+      "summary": "[Figma](https://www.figma.com) published an update to its [design agent](https://www.figma.com/blog/agent-custom-tools-context-skills/): you can prompt it to build reusable plugins, and it can pull in PRDs and research from Notion, Slack, GitHub or Linear. Building plugins or shaders will cost AI credits once the agent is generally available.",
+      "why_it_matters": "The agent now reads the same context a designer reads before starting, which is where most generic AI output falls apart.",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Write a skill file that encodes your team's component and spacing rules, then test the agent against it."
+      },
+      "links": [
+        {
+          "label": "Figma blog",
+          "url": "https://www.figma.com/blog/agent-custom-tools-context-skills/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "figma-3ways",
+      "section": "Product Design & UX",
+      "headline": "Three ways product designers use the Figma agent",
+      "kicker": "Figma blog",
+      "summary": "Figma's own [guide](https://www.figma.com/blog/3-ways-product-designers-use-the-figma-agent/) walks through using the agent for craft, speed and creative expression, with examples for product designers.",
+      "why_it_matters": "It is the clearest official picture of where Figma expects the designer to sit: directing the agent, then refining the result.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Figma blog",
+          "url": "https://www.figma.com/blog/3-ways-product-designers-use-the-figma-agent/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "t-figma-agent",
+      "section": "New AI Tools",
+      "headline": "Figma design agent",
+      "kicker": "Figma",
+      "summary": "Agent inside [Figma](https://www.figma.com/agents) that designs from a prompt, uses your files and connected context, and can build plugins.",
+      "why_it_matters": "Native to the file where design work already lives.",
+      "audience": "Product designers and design system teams.",
+      "links": [
+        {
+          "label": "Figma agents",
+          "url": "https://www.figma.com/agents"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "t-lovable",
+      "section": "New AI Tools",
+      "headline": "Lovable",
+      "kicker": "Lovable",
+      "summary": "[Lovable](https://lovable.dev) builds full-stack apps from prompts. Its 2026 additions include Skills (May 19) and Subagents (June 1), plus a Figma import.",
+      "why_it_matters": "Fast path from design to a working prototype.",
+      "audience": "Designers who want working prototypes without an engineer.",
+      "links": [
+        {
+          "label": "Lovable",
+          "url": "https://lovable.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "t-v0",
+      "section": "New AI Tools",
+      "headline": "v0",
+      "kicker": "v0",
+      "summary": "[v0](https://v0.app) from Vercel was relaunched in February around existing codebases. It now inspects Figma files directly and has Design Mode refinements.",
+      "why_it_matters": "Prototypes that match a real repo.",
+      "audience": "Designers working next to a React codebase.",
+      "links": [
+        {
+          "label": "v0",
+          "url": "https://v0.app"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "t-framer",
+      "section": "New AI Tools",
+      "headline": "Framer 3.0",
+      "kicker": "Framer",
+      "summary": "[Framer](https://www.framer.com) 3.0 (June 16) puts agents on the canvas to design pages, build components and connect the CMS, with Git-style branching to review agent edits.",
+      "why_it_matters": "Branching makes agent edits reviewable.",
+      "audience": "Designers shipping marketing sites.",
+      "links": [
+        {
+          "label": "Framer",
+          "url": "https://www.framer.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "t-figma-coding",
+      "section": "New AI Tools",
+      "headline": "Figma for Coding Agents (Show HN)",
+      "kicker": "Show HN",
+      "summary": "A [Show HN post](https://hn.svelte.dev/item/47719485) describes a tool that gives coding agents a Figma-like design surface. Date not confirmed.",
+      "why_it_matters": "Worth a look to see how others bridge design and agents.",
+      "audience": "Designers who work with Claude Code or Cursor.",
+      "links": [
+        {
+          "label": "Show HN thread",
+          "url": "https://hn.svelte.dev/item/47719485"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 5,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "t-whiteboard",
+      "section": "New AI Tools",
+      "headline": "Claude Whiteboards",
+      "kicker": "Claude",
+      "summary": "Whiteboards in [Claude](https://claude.ai) let you brainstorm and structure ideas with the assistant in the same conversation.",
+      "why_it_matters": "Useful for early framing work.",
+      "audience": "Designers and PMs in discovery.",
+      "links": [
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "trend-skills",
+      "section": "Trends to Watch",
+      "headline": "Skills and memory layers for coding agents",
+      "kicker": "Trend",
+      "summary": "The trending repos this week are agent harnesses, skill libraries and memory layers such as [ECC](https://github.com/affaan-m/ECC) and [claude-mem](https://github.com/thedotmack/claude-mem), per the [agents-radar report](https://github.com/duanyytop/agents-radar/issues/4608).",
+      "why_it_matters": "Teams are encoding their conventions as files the agent reads, not prompts they retype. Figma's agent skills follow the same pattern.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write one skill file for your design system and measure how often the agent follows it."
+      },
+      "links": [
+        {
+          "label": "agents-radar report",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4608"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "trend-always-on",
+      "section": "Trends to Watch",
+      "headline": "Always-on assistants and shared workspaces",
+      "kicker": "Trend",
+      "summary": "[Claude Duet](https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/) (research preview) joins ChatGPT dots and Meta Muse in the always-on category, while Claude adds Meetings and Whiteboards.",
+      "why_it_matters": "Interfaces are shifting from a prompt box to presence in the places work happens. Design for interruption, consent and handoff.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Sketch how your product would behave when an agent speaks first."
+      },
+      "links": [
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "insp-context",
+      "section": "Product Design Inspiration",
+      "headline": "Figma agent pulling context from Notion, Slack and Linear",
+      "kicker": "Product Hunt",
+      "summary": "The [Figma agent](https://www.producthunt.com/posts/figma-agent) starts from your PRD and research instead of a blank prompt.",
+      "why_it_matters": "Starting from the real brief removes the cold-start problem and makes output reviewable against a source.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Figma agent on Product Hunt",
+          "url": "https://www.producthunt.com/posts/figma-agent"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "insp-meetings",
+      "section": "Product Design Inspiration",
+      "headline": "Claude Meetings",
+      "kicker": "Nov 12",
+      "summary": "[Claude Meetings](https://support.claude.com/en/articles/12138966-release-notes) adds the assistant to a call so work begins during the conversation.",
+      "why_it_matters": "The work happens where the decision is made, and nobody has to re-explain afterward.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Claude release notes",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "insp-voice",
+      "section": "Product Design Inspiration",
+      "headline": "ChatGPT consolidating voice modes",
+      "kicker": "Dec 11",
+      "summary": "Retiring [Advanced and Standard voice](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) leaves one voice experience.",
+      "why_it_matters": "Fewer modes means fewer choices to explain. Removing a setting is a design decision too.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "gh-ecc",
+      "section": "GitHub & Open Source",
+      "headline": "ECC",
+      "kicker": "GitHub",
+      "summary": "[ECC](https://github.com/affaan-m/ECC) (about 316k stars): Agent harness with skill, memory and security layers for Claude Code, Codex and Cursor.",
+      "why_it_matters": "Listed in the [agents-radar report](https://github.com/duanyytop/agents-radar/issues/4608) for Dec 5. Star counts differ between mirrors.",
+      "links": [
+        {
+          "label": "ECC",
+          "url": "https://github.com/affaan-m/ECC"
+        },
+        {
+          "label": "agents-radar report",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4608"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "gh-claudemem",
+      "section": "GitHub & Open Source",
+      "headline": "claude-mem",
+      "kicker": "GitHub",
+      "summary": "[claude-mem](https://github.com/thedotmack/claude-mem) (about 122k stars): Persistent memory that carries context across coding sessions.",
+      "why_it_matters": "Listed in the [agents-radar report](https://github.com/duanyytop/agents-radar/issues/4608) for Dec 5. Star counts differ between mirrors.",
+      "links": [
+        {
+          "label": "claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem"
+        },
+        {
+          "label": "agents-radar report",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4608"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "gh-agentreach",
+      "section": "GitHub & Open Source",
+      "headline": "Agent-Reach",
+      "kicker": "GitHub",
+      "summary": "[Agent-Reach](https://github.com/Panniantong/Agent-Reach) (about 117k stars): CLI that lets agents browse Twitter, Reddit, YouTube and GitHub without API fees.",
+      "why_it_matters": "Listed in the [agents-radar report](https://github.com/duanyytop/agents-radar/issues/4608) for Dec 5. Star counts differ between mirrors.",
+      "links": [
+        {
+          "label": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        },
+        {
+          "label": "agents-radar report",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4608"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "gh-pptmaster",
+      "section": "GitHub & Open Source",
+      "headline": "ppt-master",
+      "kicker": "GitHub",
+      "summary": "[ppt-master](https://github.com/hugohe3/ppt-master) (about 82k stars): Turns documents or topics into PowerPoint decks with animations, charts and narration.",
+      "why_it_matters": "Listed in the [agents-radar report](https://github.com/duanyytop/agents-radar/issues/4608) for Dec 5. Star counts differ between mirrors.",
+      "links": [
+        {
+          "label": "ppt-master",
+          "url": "https://github.com/hugohe3/ppt-master"
+        },
+        {
+          "label": "agents-radar report",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4608"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "gh-openwebui",
+      "section": "GitHub & Open Source",
+      "headline": "Open WebUI",
+      "kicker": "GitHub",
+      "summary": "[Open WebUI](https://github.com/open-webui/open-webui) (about 160k stars): Web interface for local and API-based LLMs, built in Svelte.",
+      "why_it_matters": "Listed in the [agents-radar report](https://github.com/duanyytop/agents-radar/issues/4608) for Dec 5. Star counts differ between mirrors.",
+      "links": [
+        {
+          "label": "Open WebUI",
+          "url": "https://github.com/open-webui/open-webui"
+        },
+        {
+          "label": "agents-radar report",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4608"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "buzz-hn",
+      "section": "Social Buzz",
+      "headline": "Show HN: Figma for Coding Agents",
+      "kicker": "Hacker News",
+      "summary": "The [Show HN thread](https://hn.svelte.dev/item/47719485) discusses giving coding agents a design surface, a theme that keeps recurring as designers and engineers share agents.",
+      "why_it_matters": "It shows the design to code handoff being redrawn around agents.",
+      "links": [
+        {
+          "label": "Show HN thread",
+          "url": "https://hn.svelte.dev/item/47719485"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Article: 3 ways product designers use the Figma agent",
+      "kicker": "Article",
+      "summary": "[Figma's guide](https://www.figma.com/blog/3-ways-product-designers-use-the-figma-agent/) shows concrete designer workflows.",
+      "why_it_matters": "Short, practical, and from the vendor, so it reflects what ships.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Pick one workflow and try it on a live task."
+      },
+      "links": [
+        {
+          "label": "Figma blog",
+          "url": "https://www.figma.com/blog/3-ways-product-designers-use-the-figma-agent/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "learn-github",
+      "section": "Learning Corner",
+      "headline": "GitHub project: claude-mem",
+      "kicker": "GitHub",
+      "summary": "[claude-mem](https://github.com/thedotmack/claude-mem) adds persistent memory to coding sessions.",
+      "why_it_matters": "Memory is a core pattern to understand before designing agent UX.",
+      "links": [
+        {
+          "label": "claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Design resource: Figma design agent skills and custom tools",
+      "kicker": "Design",
+      "summary": "Figma's [update post](https://www.figma.com/blog/agent-custom-tools-context-skills/) explains how to extend the agent.",
+      "why_it_matters": "Shows how a design system becomes machine-readable.",
+      "links": [
+        {
+          "label": "Figma blog",
+          "url": "https://www.figma.com/blog/agent-custom-tools-context-skills/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "learn-workflow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: PRD to agent to review",
+      "kicker": "Workflow",
+      "summary": "Feed a real PRD into the [Figma agent](https://www.figma.com/agents), generate one flow, then review it against the PRD line by line.",
+      "why_it_matters": "Trains the review habit that agent work demands.",
+      "links": [
+        {
+          "label": "Figma agents",
+          "url": "https://www.figma.com/agents"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "opp-skills",
+      "section": "Opportunities",
+      "headline": "Design system skills as a service",
+      "summary": "Teams adopting [Figma's agent](https://www.figma.com/agents) need their rules written as skills. Offer audits that turn a design system into agent-readable instructions.",
+      "why_it_matters": "Few designers can do this yet.",
+      "links": [
+        {
+          "label": "Figma agents",
+          "url": "https://www.figma.com/agents"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "opp-handoff",
+      "section": "Opportunities",
+      "headline": "Agent-aware handoff specs",
+      "summary": "With [Show HN projects](https://hn.svelte.dev/item/47719485) bridging design and coding agents, specs written for agents are a new deliverable.",
+      "why_it_matters": "Early practitioners set the conventions.",
+      "links": [
+        {
+          "label": "Show HN thread",
+          "url": "https://hn.svelte.dev/item/47719485"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "opp-voice",
+      "section": "Opportunities",
+      "headline": "Voice and always-on UX",
+      "summary": "With [ChatGPT consolidating voice](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) and always-on assistants arriving, conversation design for interruption is in demand.",
+      "why_it_matters": "Few shipped patterns exist.",
+      "links": [
+        {
+          "label": "ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Write one skill file for your design system",
+      "kicker": "25 minutes",
+      "summary": "Under 30 minutes: give an agent your rules and see if it follows them.",
+      "why_it_matters": "You find out how much of your design system is actually explicit.",
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "List ten rules: spacing, type, button usage, naming."
+        },
+        {
+          "label": "Step 2 (7 min)",
+          "text": "Save them as a markdown skill file and load it in [Figma's agent](https://www.figma.com/agents) or [Claude](https://claude.ai)."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "Ask for one screen, then mark each rule as followed or missed."
+        }
+      ],
+      "links": [
+        {
+          "label": "Figma agents",
+          "url": "https://www.figma.com/agents"
+        },
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-05"
+    }
+  ],
+  "dont_miss": [
+    "Test any workflow that uses ChatGPT's old voice modes before Dec 11.",
+    "Read Figma's update on design agent custom tools and context.",
+    "Write one skill file for your design system (Today's Experiment)."
+  ],
+  "footnote": "Sourced from web search results on Dec 5, 2026. Several news sites and aggregators could not be reached, so many items are from the past few weeks and some details rest on secondary sources."
+}
