@@ -1,0 +1,736 @@
+{
+  "date": "2026-12-06",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1Ew8HMww6TME1-fPUDyEItxuawLb8dTwL9ZDhx7qj8pA/edit",
+  "highlights": [
+    {
+      "headline": "OpenAI and Anthropic models found encryption weaknesses; both pull security plans to 2027.",
+      "summary": "TechCrunch, Dec 5.",
+      "ref": "crypto-flaws"
+    },
+    {
+      "headline": "Three frontier labs ask for strict limits on AI.",
+      "summary": "Axios, Dec 2.",
+      "ref": "lab-limits"
+    },
+    {
+      "headline": "Claude ships a voice-first Apple Watch app.",
+      "summary": "Techloy, Dec 1.",
+      "ref": "claude-watch"
+    },
+    {
+      "headline": "Framer lets your own agent work on the canvas.",
+      "summary": "Top of Product Hunt, Dec 4.",
+      "ref": "framer-agents"
+    },
+    {
+      "headline": "DESIGN.md and generative UI repos lead GitHub trending.",
+      "summary": "awesome-design-md and OpenUI.",
+      "ref": "trend-design-md"
+    }
+  ],
+  "section_notes": {
+    "New AI Tools": "Several items are recent updates rather than launches from the past 24 hours, because little dated news was available.",
+    "Social Buzz": "X and Reddit were not reachable, so this relies on search results.",
+    "Learning Corner": "No video was verified today, so that slot is omitted."
+  },
+  "entries": [
+    {
+      "id": "crypto-flaws",
+      "section": "AI Industry News",
+      "headline": "OpenAI and Anthropic models found weaknesses in encryption math, and both pull security plans forward",
+      "kicker": "Dec 5",
+      "summary": "Unreleased models from [OpenAI](https://openai.com) and [Anthropic](https://www.anthropic.com) separately found weaknesses in some of the math that protects data online, [TechCrunch reports](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat) on Dec 5. Both say it is not an immediate threat. [Fortune](https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/) adds that both moved their post-quantum plans to 2027 and now test cryptographic ability before release.",
+      "why_it_matters": "Model capability testing is becoming a release gate, and security teams will ask vendors about it. Expect procurement questions on post-quantum readiness.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "List which libraries and vendors handle your key exchange so you can swap algorithms when guidance lands."
+      },
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+        },
+        {
+          "label": "Fortune",
+          "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "lab-limits",
+      "section": "AI Industry News",
+      "headline": "Anthropic, OpenAI and Google DeepMind ask for strict limits on frontier AI",
+      "kicker": "Dec 2",
+      "summary": "[Axios](https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea) reports on Dec 2 that leaders at all three labs pleaded for regulation. Anthropic's Dario Amodei proposed mandatory risk assessments, independent audits and embedded evaluators at labs, plus a pause before new models are used to build the next one. [Google DeepMind](https://deepmind.google) joined the call.",
+      "why_it_matters": "Rules on audits and evaluation would change release cadence for the models your tools depend on.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Avoid hard dependence on a single model version; abstract the model behind your own interface."
+      },
+      "links": [
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+        },
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "claude-watch",
+      "section": "AI Industry News",
+      "headline": "Claude gets a voice-first Apple Watch app",
+      "kicker": "Dec 1",
+      "summary": "[Anthropic](https://www.anthropic.com) shipped a Claude app for Apple Watch around Dec 1 through an update to the iPhone app. It opens straight into voice mode, lets you switch models, works over Wi-Fi or cellular without the phone, and lets you approve tool actions. It needs watchOS 26 or later and is available on every plan.",
+      "why_it_matters": "A tiny screen with no keyboard forces the design question of what an AI conversation looks like when voice and glanceable approvals are the whole interface.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Study the approve-tool-action pattern: it is a compact model for human-in-the-loop on any small surface."
+      },
+      "links": [
+        {
+          "label": "Techloy",
+          "url": "https://www.techloy.com/brief/anthropic-launches-dedicated-claude-app-for-apple-watch-1oxtyop/"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "gemini-search",
+      "section": "AI Industry News",
+      "headline": "Gemini 4 Neon lands in Google Search AI Mode",
+      "kicker": "Dec 5",
+      "summary": "[Google](https://blog.google) now offers Gemini 4 Neon in the model dropdown of AI Mode in Search, per a [weekly roundup](https://howmachinesthink.substack.com/p/ai-update-december-week-1). The same roundup lists a Dec 15 shutdown of the Gemini 4 Argon API.",
+      "why_it_matters": "Model choice is moving into mainstream consumer UI, and API deprecations keep arriving on short notice.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "If you call Gemini 4 Argon, migrate before Dec 15."
+      },
+      "links": [
+        {
+          "label": "Weekly roundup",
+          "url": "https://howmachinesthink.substack.com/p/ai-update-december-week-1"
+        },
+        {
+          "label": "Google",
+          "url": "https://blog.google"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "figma-allowlist",
+      "section": "Product Design & UX",
+      "headline": "Figma adds an admin allowlist for MCP clients such as Cursor and Claude Code",
+      "kicker": "Dec 4",
+      "summary": "[Figma's release notes](https://releasebot.io/updates/figma) from Dec 4 describe a new Extensions tab in the admin console where admins approve OAuth apps, including MCP clients, and review access requests. The notes also mention one-prompt image generation across several models.",
+      "why_it_matters": "Design systems are now read by agents, and IT teams want control over which agents get in.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "framer-agents",
+      "section": "Product Design & UX",
+      "headline": "Framer lets you bring your own agent onto the canvas",
+      "kicker": "Dec 4",
+      "summary": "[Framer](https://www.framer.com) agents can edit pages, components, styles, CMS content and SEO settings in a live project, and its [external agents](https://www.framer.com/external-agents/) feature connects Claude Code, Codex, Cursor and Gemini CLI. Framer's [launch post](https://www.framer.com/blog/building-framer-agents/) describes the approach, and it topped Product Hunt's [Dec 4 leaderboard](https://www.producthunt.com/leaderboard/daily/2026/12/4).",
+      "why_it_matters": "Your own agent can now work inside the design surface instead of exporting to code.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Framer blog",
+          "url": "https://www.framer.com/blog/building-framer-agents/"
+        },
+        {
+          "label": "Framer external agents",
+          "url": "https://www.framer.com/external-agents/"
+        },
+        {
+          "label": "Product Hunt, Dec 4",
+          "url": "https://www.producthunt.com/leaderboard/daily/2026/12/4"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "claude-design",
+      "section": "Product Design & UX",
+      "headline": "Claude Design folds into Claude as the standalone site closes Dec 14",
+      "kicker": "Dec 14",
+      "summary": "[Trending Topics](https://www.trendingtopics.eu/anthropic-launches-claude-design-challenging-lovable-and-figma/) covered Claude Design as a challenger to [Lovable](https://lovable.dev) and Figma. A comparison guide says the standalone site closes Dec 14 and the work moves into [Claude](https://claude.ai) as artifacts.",
+      "why_it_matters": "Design generation is merging into general chat tools, so the artifact is becoming the prototype.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/anthropic-launches-claude-design-challenging-lovable-and-figma/"
+        },
+        {
+          "label": "Lovable",
+          "url": "https://lovable.dev"
+        },
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "t-framer",
+      "section": "New AI Tools",
+      "headline": "Framer Agents",
+      "kicker": "Tool",
+      "summary": "Agents and external agents that edit a live [Framer](https://www.framer.com) site, including through Claude Code and Codex.",
+      "why_it_matters": "Strongest agent-on-canvas story this week.",
+      "audience": "Designers shipping marketing sites.",
+      "links": [
+        {
+          "label": "Framer",
+          "url": "https://www.framer.com"
+        },
+        {
+          "label": "External agents",
+          "url": "https://www.framer.com/external-agents/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "t-hexby",
+      "section": "New AI Tools",
+      "headline": "Hexby",
+      "kicker": "Tool",
+      "summary": "[Hexby](https://hexby.ai) lets you design directly in your codebase with your agents and team, per the Dec 1 Product Hunt [leaderboard](https://www.producthunt.com/leaderboard/daily/2026/12/1).",
+      "why_it_matters": "Codebase-first design is the opposite of canvas export.",
+      "audience": "Design engineers.",
+      "links": [
+        {
+          "label": "Hexby",
+          "url": "https://hexby.ai"
+        },
+        {
+          "label": "Product Hunt, Dec 1",
+          "url": "https://www.producthunt.com/leaderboard/daily/2026/12/1"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "t-v0",
+      "section": "New AI Tools",
+      "headline": "v0",
+      "kicker": "Tool",
+      "summary": "[v0](https://v0.app) now inspects Figma files directly and has Design Mode refinements and design system chips.",
+      "why_it_matters": "Closes the Figma to code gap.",
+      "audience": "Designers who prototype in code.",
+      "links": [
+        {
+          "label": "v0",
+          "url": "https://v0.app"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "t-lovable",
+      "section": "New AI Tools",
+      "headline": "Lovable",
+      "kicker": "Tool",
+      "summary": "[Lovable](https://lovable.dev) apps can now use Claude models for in-app AI features with no API key, per its [changelog](https://docs.lovable.dev/changelog).",
+      "why_it_matters": "Removes the key setup step for AI features.",
+      "audience": "Founders and designers building AI apps.",
+      "links": [
+        {
+          "label": "Lovable",
+          "url": "https://lovable.dev"
+        },
+        {
+          "label": "Changelog",
+          "url": "https://docs.lovable.dev/changelog"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "t-cdp",
+      "section": "New AI Tools",
+      "headline": "Chrome DevTools MCP",
+      "kicker": "Tool",
+      "summary": "[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) exposes Chrome DevTools to coding agents.",
+      "why_it_matters": "Lets agents see and debug the real rendered page.",
+      "audience": "Anyone using coding agents on front end work.",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "t-cursorplug",
+      "section": "New AI Tools",
+      "headline": "Cursor plugins",
+      "kicker": "Tool",
+      "summary": "The [Cursor](https://cursor.com) plugin specification and official plugins live in [cursor/plugins](https://github.com/cursor/plugins).",
+      "why_it_matters": "One packaging format for rules and tools.",
+      "audience": "Teams standardizing agent setups.",
+      "links": [
+        {
+          "label": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": "https://avatars.githubusercontent.com/u/126759922?s=400&v=4",
+      "tool_rating": 6,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "trend-design-md",
+      "section": "Trends to Watch",
+      "headline": "DESIGN.md: design systems written for agents",
+      "summary": "[awesome-design-md](https://github.com/VoltAgent/awesome-design-md) leads GitHub trending with brand design systems as plain markdown files for coding agents. Figma's new MCP allowlist points the same direction.",
+      "why_it_matters": "A written, explicit design system is now an input to the tool chain.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write your own DESIGN.md and test how well an agent follows it."
+      },
+      "links": [
+        {
+          "label": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "trend-genui",
+      "section": "Trends to Watch",
+      "headline": "Generative UI needs a standard",
+      "summary": "[OpenUI](https://github.com/thesysdev/openui) proposes a streaming-first language so models emit structured UI, and the maintainers claim up to 67% fewer tokens than JSON. That figure is their own benchmark.",
+      "why_it_matters": "Interfaces generated at runtime need component contracts that designers define.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Think of your component library as an API the model calls."
+      },
+      "links": [
+        {
+          "label": "OpenUI",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "insp-watch",
+      "section": "Product Design Inspiration",
+      "headline": "Claude on Apple Watch: approvals at a glance",
+      "summary": "The [watch app](https://www.techloy.com/brief/anthropic-launches-dedicated-claude-app-for-apple-watch-1oxtyop/) opens in voice mode and surfaces tool approvals.",
+      "why_it_matters": "It strips the interface to one action per moment.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Techloy",
+          "url": "https://www.techloy.com/brief/anthropic-launches-dedicated-claude-app-for-apple-watch-1oxtyop/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "insp-framer",
+      "section": "Product Design Inspiration",
+      "headline": "Framer: agent on the same canvas you edit",
+      "summary": "[Framer](https://www.framer.com/blog/building-framer-agents/) shows the agent's edits in the live project, not in a chat transcript.",
+      "why_it_matters": "Changes are visible where the work lives, so review is fast.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Framer",
+          "url": "https://www.framer.com/blog/building-framer-agents/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "insp-figma-admin",
+      "section": "Product Design Inspiration",
+      "headline": "Figma's Extensions tab: consent as a first-class screen",
+      "summary": "[Figma](https://www.figma.com) puts approved apps and pending requests in one admin view.",
+      "why_it_matters": "Permission management is shown as a queue people can scan.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "gh-designmd",
+      "section": "GitHub & Open Source",
+      "headline": "VoltAgent/awesome-design-md",
+      "kicker": "GitHub",
+      "summary": "Design systems from popular brands as DESIGN.md files for coding agents (about 1,600 stars gained today).",
+      "why_it_matters": "Fits the shift to agent-readable design rules.",
+      "links": [
+        {
+          "label": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "gh-skills",
+      "section": "GitHub & Open Source",
+      "headline": "mattpocock/skills",
+      "kicker": "GitHub",
+      "summary": "Agent skills for experienced engineers from the author's own setup (about 1,125 stars today).",
+      "why_it_matters": "A real-world model for skill files.",
+      "links": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "gh-openui",
+      "section": "GitHub & Open Source",
+      "headline": "thesysdev/openui",
+      "kicker": "GitHub",
+      "summary": "Open standard proposal for generative UI (about 964 stars today).",
+      "why_it_matters": "Tackles runtime-generated interfaces.",
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "gh-cdp",
+      "section": "GitHub & Open Source",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "kicker": "GitHub",
+      "summary": "Chrome DevTools for coding agents (about 345 stars today).",
+      "why_it_matters": "Gives agents eyes on real pages.",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "gh-cursor",
+      "section": "GitHub & Open Source",
+      "headline": "cursor/plugins",
+      "kicker": "GitHub",
+      "summary": "Cursor's plugin spec and official plugins (about 274 stars today).",
+      "why_it_matters": "A packaging standard for agent extensions.",
+      "links": [
+        {
+          "label": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins"
+        }
+      ],
+      "image_url": "https://avatars.githubusercontent.com/u/126759922?s=400&v=4",
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "buzz-hn",
+      "section": "Social Buzz",
+      "headline": "Hacker News: frontier models are far better at visual design",
+      "kicker": "Hacker News",
+      "summary": "The [Dec 2 Hacker News digest](https://zeli.app/digest/2026-12-02.md) lists a top item on late-2026 models being much better at visual design, with [Simon Willison](https://simonwillison.net) arguing code-generated images beat bitmap output.",
+      "why_it_matters": "Designers can expect SVG and code-drawn assets from models.",
+      "links": [
+        {
+          "label": "HN digest",
+          "url": "https://zeli.app/digest/2026-12-02.md"
+        },
+        {
+          "label": "Simon Willison",
+          "url": "https://simonwillison.net"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "buzz-ph",
+      "section": "Social Buzz",
+      "headline": "Product Hunt: agents everywhere",
+      "kicker": "Product Hunt",
+      "summary": "A [Dec 5 digest](https://github.com/HuggerHustle/ai-radar/issues/397) counts 17 AI launches, nearly half about building, testing or equipping agents.",
+      "why_it_matters": "The market is crowding around agent tooling.",
+      "links": [
+        {
+          "label": "PH digest",
+          "url": "https://github.com/HuggerHustle/ai-radar/issues/397"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Article: Building Agents for Framer",
+      "kicker": "Article",
+      "summary": "[Framer's post](https://www.framer.com/blog/building-framer-agents/) explains how agents work inside a design project.",
+      "why_it_matters": "Vendor view of agent-on-canvas design.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Note what the agent can and cannot touch."
+      },
+      "links": [
+        {
+          "label": "Framer blog",
+          "url": "https://www.framer.com/blog/building-framer-agents/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "learn-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: openui",
+      "kicker": "GitHub",
+      "summary": "Read the [OpenUI README](https://github.com/thesysdev/openui) for how components become model-callable.",
+      "why_it_matters": "Core generative UI concept.",
+      "links": [
+        {
+          "label": "OpenUI",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Design resource: awesome-design-md",
+      "kicker": "Design",
+      "summary": "Browse [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) to see how brand systems are written for agents.",
+      "why_it_matters": "Templates for your own file.",
+      "links": [
+        {
+          "label": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "learn-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: connect your agent to Framer",
+      "kicker": "Workflow",
+      "summary": "Follow Framer's [external agents](https://www.framer.com/external-agents/) setup, then ask your agent to restyle one page.",
+      "why_it_matters": "Hands-on in 20 minutes.",
+      "links": [
+        {
+          "label": "Framer external agents",
+          "url": "https://www.framer.com/external-agents/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "opp-designmd",
+      "section": "Opportunities",
+      "headline": "DESIGN.md authoring",
+      "summary": "Teams need design rules written for agents. Offer to convert a design system, following [awesome-design-md](https://github.com/VoltAgent/awesome-design-md).",
+      "why_it_matters": "Few designers do this yet.",
+      "links": [
+        {
+          "label": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "opp-genui",
+      "section": "Opportunities",
+      "headline": "Generative UI component contracts",
+      "summary": "[OpenUI](https://github.com/thesysdev/openui) needs designers who define which components a model may use.",
+      "why_it_matters": "An early standard rewards early practice.",
+      "links": [
+        {
+          "label": "OpenUI",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "opp-small",
+      "section": "Opportunities",
+      "headline": "Voice and small-screen AI UX",
+      "summary": "With [Claude on Apple Watch](https://www.techloy.com/brief/anthropic-launches-dedicated-claude-app-for-apple-watch-1oxtyop/), conversation design for approvals is in demand.",
+      "why_it_matters": "Few shipped patterns exist.",
+      "links": [
+        {
+          "label": "Techloy",
+          "url": "https://www.techloy.com/brief/anthropic-launches-dedicated-claude-app-for-apple-watch-1oxtyop/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "opp-access",
+      "section": "Opportunities",
+      "headline": "Agent access governance design",
+      "summary": "[Figma's allowlist](https://releasebot.io/updates/figma) shows admins need clear consent UI for agents.",
+      "why_it_matters": "Enterprise buyers pay for this.",
+      "links": [
+        {
+          "label": "Figma release notes",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Write a DESIGN.md for one product",
+      "kicker": "25 minutes",
+      "summary": "Under 30 minutes: give an agent your rules and check if it follows them.",
+      "why_it_matters": "You learn how much of your design system is explicit.",
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "Skim one file in [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) for structure."
+        },
+        {
+          "label": "Step 2 (7 min)",
+          "text": "Write ten rules for your product: spacing, type, buttons, naming."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "Paste them into [Claude](https://claude.ai), ask for one screen, and mark each rule followed or missed."
+        }
+      ],
+      "links": [
+        {
+          "label": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        },
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-06"
+    }
+  ],
+  "dont_miss": [
+    "Migrate off Gemini 4 Argon before Dec 15.",
+    "Connect your agent to Framer and try one edit.",
+    "Write a DESIGN.md for your product (Today's Experiment)."
+  ],
+  "footnote": "Sourced from web search results on Dec 6, 2026. Several news sites could not be reached, so some details rest on secondary sources."
+}
