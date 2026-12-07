@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-07",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1av_S-40KaHVmXPS4WlEOmjFLFTOjCZT-9sBeVGQLAic/edit",
+  "highlights": [
+    {
+      "headline": "NSA asks AI labs to pause cryptography research",
+      "summary": "Press reports say the NSA asked OpenAI and Anthropic to pause related work.",
+      "ref": "nsa-crypto"
+    },
+    {
+      "headline": "Dots reaches ChatGPT Plus worldwide",
+      "summary": "OpenAI's always-on assistant is now a $20 feature.",
+      "ref": "dots"
+    },
+    {
+      "headline": "Gemini 4 Neon hits 100 trillion tokens",
+      "summary": "Mid-tier models carry the volume.",
+      "ref": "gemini-neon"
+    },
+    {
+      "headline": "OpenUI leads generative UI interest",
+      "summary": "Over 1,000 stars today for a streaming UI language.",
+      "ref": "openui-ux"
+    },
+    {
+      "headline": "Three official Figma import routes in Lovable",
+      "summary": "Design handoff runs through MCP.",
+      "ref": "figma-import"
+    }
+  ],
+  "section_notes": {
+    "New AI Tools": "Little dated launch news was available, so some tools are older listings.",
+    "Social Buzz": "Hacker News, X and Reddit were not reachable.",
+    "Learning Corner": "No video was verified today, so that slot is omitted."
+  },
+  "entries": [
+    {
+      "id": "nsa-crypto",
+      "section": "AI Industry News",
+      "headline": "NSA asks OpenAI and Anthropic to pause AI cryptography research",
+      "kicker": "Dec 6",
+      "summary": "After [OpenAI](https://openai.com) and [Anthropic](https://www.anthropic.com) said their unreleased models found weaknesses in some internet encryption, [Cybernews reports](https://cybernews.com/ai-news/openai-anthropic-encryption-research/) that the NSA asked both to pause related research. [CNBC](https://cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html) says both labs are accelerating their move to stronger cryptography standards, and [Gizmodo](https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325) reports the NSA urging immediate encryption upgrades. Press accounts differ on whether the pause is a request or a requirement, and none of the parties has confirmed the details.",
+      "why_it_matters": "Government oversight of frontier model capability is arriving through security channels first. Expect vendor questionnaires about post-quantum readiness.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Inventory where your product handles key exchange and TLS so you can upgrade algorithms quickly."
+      },
+      "links": [
+        {
+          "label": "Cybernews",
+          "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
+        },
+        {
+          "label": "CNBC",
+          "url": "https://cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+        },
+        {
+          "label": "Gizmodo",
+          "url": "https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "dots",
+      "section": "AI Industry News",
+      "headline": "OpenAI brings Dots, its always-on assistant, to ChatGPT Plus worldwide",
+      "kicker": "Dec 2",
+      "summary": "[OpenAI](https://openai.com) extended Dots to the $20 ChatGPT Plus plan on Dec 2, previously a higher-tier feature, per [Techloy](https://www.techloy.com/brief/openai-expands-dots-assistant-to-chatgpt-plus-users-globally-1c9qvsm/). It reaches the EEA, UK and Switzerland for the first time, and is on by default for Enterprise workspaces. The Plus rollout is gradual and limited to adults.",
+      "why_it_matters": "A persistent agent is now a mass-market default, so users will expect products to hand work to background agents.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Design for tasks that finish while the user is away: status, review and undo, not only chat."
+      },
+      "links": [
+        {
+          "label": "Techloy",
+          "url": "https://www.techloy.com/brief/openai-expands-dots-assistant-to-chatgpt-plus-users-globally-1c9qvsm/"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "gemini-neon",
+      "section": "AI Industry News",
+      "headline": "Gemini 4 Neon passes 100 trillion tokens in two weeks",
+      "kicker": "Dec 2026",
+      "summary": "[Google](https://deepmind.google) says its mid-tier Gemini 4 Neon, introduced Nov 18, crossed 100 trillion tokens on its APIs in two weeks, according to [The Open Press](https://theopenpress.in/article/gemini-4-neon-100-trillion-tokens-two-weeks-pichai). Google also launched Gemini 4 Live and Live Translate for faster voice use.",
+      "why_it_matters": "Mid-tier models carry most real usage. Voice latency is becoming a design constraint, not a feature.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Test your default model choice against the mid tier for cost and speed before reaching for the top model."
+      },
+      "links": [
+        {
+          "label": "The Open Press",
+          "url": "https://theopenpress.in/article/gemini-4-neon-100-trillion-tokens-two-weeks-pichai"
+        },
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "figma-import",
+      "section": "Product Design & UX",
+      "headline": "Three official ways to bring Figma designs into Lovable",
+      "kicker": "Guide",
+      "summary": "A [design-first workflow guide](https://designpixil.com/blog/figma-to-lovable) lists [Lovable](https://lovable.dev)'s three routes for importing [Figma](https://www.figma.com) work: its own plugin, the Figma MCP server in the desktop app, and .fig file upload. A [Nov 2026 comparison](https://modeinspect.com/blog/prototyping-tools) notes the Figma MCP server is free during beta and will become usage-based.",
+      "why_it_matters": "Design-to-code handoff now runs through MCP. The beta pricing change is a planning risk for teams that rely on it.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Figma to Lovable guide",
+          "url": "https://designpixil.com/blog/figma-to-lovable"
+        },
+        {
+          "label": "Prototyping tools compared",
+          "url": "https://modeinspect.com/blog/prototyping-tools"
+        },
+        {
+          "label": "Lovable",
+          "url": "https://lovable.dev"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "openui-ux",
+      "section": "Product Design & UX",
+      "headline": "Generative UI gets a streaming language",
+      "kicker": "GitHub",
+      "summary": "[OpenUI](https://github.com/thesysdev/openui) from [Thesys](https://www.thesys.dev) lets an agent write UI in a compact language that renders as it streams: charts, tables, forms and cards. Thesys claims up to 67% fewer tokens than JSON, a vendor benchmark not independently checked.",
+      "why_it_matters": "Interfaces that an agent composes at runtime need a design system the agent can use.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        },
+        {
+          "label": "Thesys",
+          "url": "https://www.thesys.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "t-wonder",
+      "section": "New AI Tools",
+      "headline": "Wonder",
+      "kicker": "Tool",
+      "summary": "A design agent that works on a canvas, aimed at agencies and heavy users at roughly $200 a month per its [Product Hunt page](https://www.producthunt.com/posts/wonder-2000). Launch date not confirmed.",
+      "why_it_matters": "Worth a look if you pay for canvas-based design agents.",
+      "audience": "Agencies and senior designers.",
+      "links": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/posts/wonder-2000"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "t-paraflow",
+      "section": "New AI Tools",
+      "headline": "Paraflow",
+      "kicker": "Tool",
+      "summary": "An AI product design agent that acts as product manager and designer on one canvas, per its [Product Hunt listing](https://www.producthunt.com/posts/paraflow).",
+      "why_it_matters": "Covers the brief-to-screen step in one place.",
+      "audience": "Designers who also write product specs.",
+      "links": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/posts/paraflow"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "t-magic",
+      "section": "New AI Tools",
+      "headline": "Magic Patterns Agent 2.0",
+      "kicker": "Tool",
+      "summary": "Prototypes using your existing design system, then hands off to engineering, per [Product Hunt](https://www.producthunt.com/posts/magic-patterns-agent-2-0). Launched in April, listed here because it fits the design-system-first trend.",
+      "why_it_matters": "Design-system-aware generation is the useful part.",
+      "audience": "Product designers with a mature design system.",
+      "links": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/posts/magic-patterns-agent-2-0"
+        },
+        {
+          "label": "Magic Patterns",
+          "url": "https://www.magicpatterns.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "t-yugoo",
+      "section": "New AI Tools",
+      "headline": "Yugoo Design",
+      "kicker": "Tool",
+      "summary": "An open-source plugin that turns your agent app into an ideation and design workbench, per [Product Hunt](https://www.producthunt.com/products/yugoo-design).",
+      "why_it_matters": "Free to try inside tools you already use.",
+      "audience": "Designers comfortable with agent apps.",
+      "links": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/products/yugoo-design"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "t-hexby",
+      "section": "New AI Tools",
+      "headline": "Hexby",
+      "kicker": "Tool",
+      "summary": "A new AI product tagged as launched this week on [Product Hunt](https://www.producthunt.com/posts/hexby-ai). I could not verify details beyond the listing.",
+      "why_it_matters": "Check the listing before investing time.",
+      "audience": "Early adopters.",
+      "links": [
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/posts/hexby-ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 5,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "trend-genui",
+      "section": "Trends to Watch",
+      "headline": "Generative UI moves from demo to standard",
+      "summary": "[OpenUI](https://github.com/thesysdev/openui) topped GitHub trending with over 1,000 stars today, and lists integrations with the Vercel AI SDK, LangChain and CopilotKit.",
+      "why_it_matters": "The interface becomes an output of the model, so component libraries become prompts.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read the OpenUI README and note how components are described to a model."
+      },
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "trend-local",
+      "section": "Trends to Watch",
+      "headline": "Local and on-device inference",
+      "summary": "Three of today's top ten GitHub trending repos run models locally: [Strata](https://github.com/Niko1221/Strata), [omlx](https://github.com/jundot/omlx) and [unsloth](https://github.com/unslothai/unsloth).",
+      "why_it_matters": "Private, offline AI features are becoming practical to ship.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Run one small local model and note the latency your users would feel."
+      },
+      "links": [
+        {
+          "label": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx"
+        },
+        {
+          "label": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "insp-dots",
+      "section": "Product Design Inspiration",
+      "headline": "ChatGPT Dots: an assistant that lives in the background",
+      "summary": "The [Dots rollout](https://www.techloy.com/brief/openai-expands-dots-assistant-to-chatgpt-plus-users-globally-1c9qvsm/) turns the assistant from a thread into a presence.",
+      "why_it_matters": "It shifts the pattern from asking to supervising.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Techloy",
+          "url": "https://www.techloy.com/brief/openai-expands-dots-assistant-to-chatgpt-plus-users-globally-1c9qvsm/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "insp-stream",
+      "section": "Product Design Inspiration",
+      "headline": "OpenUI: UI that renders as the model streams",
+      "summary": "[OpenUI](https://github.com/thesysdev/openui) shows charts and forms progressively instead of after a long wait.",
+      "why_it_matters": "Perceived speed improves when structure appears before details.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "insp-import",
+      "section": "Product Design Inspiration",
+      "headline": "Lovable's three-route Figma import",
+      "summary": "[Lovable](https://lovable.dev) offers plugin, MCP and file routes, per the [guide](https://designpixil.com/blog/figma-to-lovable).",
+      "why_it_matters": "Offering several entry points meets teams at their existing workflow.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Figma to Lovable guide",
+          "url": "https://designpixil.com/blog/figma-to-lovable"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "gh-openui",
+      "section": "GitHub & Open Source",
+      "headline": "thesysdev/openui",
+      "kicker": "GitHub",
+      "summary": "Open generative UI framework with a streaming language (about 1,056 stars today).",
+      "why_it_matters": "Matches the shift to model-composed interfaces.",
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "gh-icm",
+      "section": "GitHub & Open Source",
+      "headline": "RinDig/icm-architect",
+      "kicker": "GitHub",
+      "summary": "An agent skill that turns a process or problem into an ICM workspace, or restructures a folder into one (about 2,723 stars today).",
+      "why_it_matters": "Biggest daily gain on the list, a sign of demand for agent-ready project structure.",
+      "links": [
+        {
+          "label": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "gh-cdp",
+      "section": "GitHub & Open Source",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "kicker": "GitHub",
+      "summary": "Chrome DevTools tooling for coding agents (about 405 stars today).",
+      "why_it_matters": "Lets an agent inspect and debug a live page.",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "gh-worker",
+      "section": "GitHub & Open Source",
+      "headline": "andrewyng/openworker",
+      "kicker": "GitHub",
+      "summary": "Listed on trending with about 427 stars today, no description on the page.",
+      "why_it_matters": "Andrew Ng's name draws attention; read the README before relying on it.",
+      "links": [
+        {
+          "label": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "gh-strata",
+      "section": "GitHub & Open Source",
+      "headline": "Niko1221/Strata",
+      "kicker": "GitHub",
+      "summary": "Runs large AI models on consumer hardware with one-click installs on Windows, Linux and Mac (about 1,170 stars today).",
+      "why_it_matters": "Lowers the barrier to local models.",
+      "links": [
+        {
+          "label": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "buzz-ph",
+      "section": "Social Buzz",
+      "headline": "Product Hunt: OpenUI discussion",
+      "kicker": "Product Hunt",
+      "summary": "The [OpenUI thread on Product Hunt](https://www.producthunt.com/p/thesys/openui-2) is where makers discuss generative UI. [Hacker News](https://news.ycombinator.com), X and Reddit could not be reached today, so this section is thin.",
+      "why_it_matters": "Shows where practitioners are testing the idea.",
+      "links": [
+        {
+          "label": "OpenUI on Product Hunt",
+          "url": "https://www.producthunt.com/p/thesys/openui-2"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Article: Figma to Lovable, a design-first workflow",
+      "kicker": "Article",
+      "summary": "The [guide](https://designpixil.com/blog/figma-to-lovable) compares the three import routes.",
+      "why_it_matters": "Practical and current.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Pick one route and import a real frame."
+      },
+      "links": [
+        {
+          "label": "designpixil",
+          "url": "https://designpixil.com/blog/figma-to-lovable"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "learn-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: thesysdev/openui",
+      "kicker": "GitHub",
+      "summary": "Read the [README](https://github.com/thesysdev/openui) for how components are declared to a model.",
+      "why_it_matters": "Clearest view of generative UI today.",
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Design resource: Best prototyping tools in 2026",
+      "kicker": "Resource",
+      "summary": "[A comparison of 16 tools with prices](https://modeinspect.com/blog/prototyping-tools).",
+      "why_it_matters": "Good for picking a stack.",
+      "links": [
+        {
+          "label": "modeinspect",
+          "url": "https://modeinspect.com/blog/prototyping-tools"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "learn-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: debug a live page with an agent",
+      "kicker": "Workflow",
+      "summary": "Connect [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) to a coding agent and ask it to find a layout bug.",
+      "why_it_matters": "Closes the loop between design intent and the rendered page.",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "opp-genui",
+      "section": "Opportunities",
+      "headline": "Generative UI component design",
+      "summary": "Teams adopting [OpenUI](https://github.com/thesysdev/openui) need component sets that models can compose well.",
+      "why_it_matters": "Few designers have done this.",
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "opp-bg",
+      "section": "Opportunities",
+      "headline": "Background-agent UX",
+      "summary": "With [Dots](https://www.techloy.com/brief/openai-expands-dots-assistant-to-chatgpt-plus-users-globally-1c9qvsm/) reaching Plus users, products need status, review and undo patterns for long-running agents.",
+      "why_it_matters": "Mass-market agents raise the bar for supervision UX.",
+      "links": [
+        {
+          "label": "Techloy",
+          "url": "https://www.techloy.com/brief/openai-expands-dots-assistant-to-chatgpt-plus-users-globally-1c9qvsm/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "opp-sec",
+      "section": "Opportunities",
+      "headline": "Plain-language security UX",
+      "summary": "With the NSA story in the news, [Cybernews](https://cybernews.com/ai-news/openai-anthropic-encryption-research/) coverage shows demand for explaining post-quantum upgrades to non-experts.",
+      "why_it_matters": "Security communication is an underserved design area.",
+      "links": [
+        {
+          "label": "Cybernews",
+          "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Import a Figma frame into Lovable",
+      "kicker": "25 minutes",
+      "summary": "Under 30 minutes: test one import route end to end.",
+      "why_it_matters": "You learn where design intent survives and where it breaks.",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Read the [guide](https://designpixil.com/blog/figma-to-lovable) and pick one route."
+        },
+        {
+          "label": "Step 2 (15 min)",
+          "text": "Import one frame from [Figma](https://www.figma.com) into [Lovable](https://lovable.dev)."
+        },
+        {
+          "label": "Step 3 (5 min)",
+          "text": "List three differences between your design and the output."
+        }
+      ],
+      "links": [
+        {
+          "label": "Lovable",
+          "url": "https://lovable.dev"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        },
+        {
+          "label": "Guide",
+          "url": "https://designpixil.com/blog/figma-to-lovable"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-07"
+    }
+  ],
+  "dont_miss": [
+    "Read up on the NSA and AI cryptography story before vendor questions arrive.",
+    "Skim the OpenUI README.",
+    "Run the Figma to Lovable import experiment."
+  ],
+  "footnote": "Sourced from web search results on Dec 7, 2026. Several news sites could not be reached, so some details rest on secondary sources."
+}
