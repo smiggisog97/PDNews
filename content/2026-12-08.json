@@ -1,0 +1,706 @@
+{
+  "date": "2026-12-08",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1DWX1pghzC-NPKOWK3_zZZPmBO17uqLdKEtEzEOonj1o/edit",
+  "highlights": [
+    {
+      "headline": "Gemini 4 Live cuts voice and translation latency",
+      "summary": "Sub-second first audio and 70+ language translation in the Live API.",
+      "ref": "gemini-live"
+    },
+    {
+      "headline": "Anthropic opens self-hosted Managed Agents beta",
+      "summary": "Agent harness and credentials run inside the customer perimeter.",
+      "ref": "managed-agents"
+    },
+    {
+      "headline": "Google Labs launches Pillowfort",
+      "summary": "Pause a running game and annotate it directly.",
+      "ref": "pillowfort-news"
+    },
+    {
+      "headline": "FLUX 3.1 Image arrives",
+      "summary": "Three-second image generation and edits.",
+      "ref": "flux31"
+    },
+    {
+      "headline": "Taste Skill leads design-focused GitHub growth",
+      "summary": "Design guidance for coding agents is a fast-rising pattern.",
+      "ref": "gh-taste"
+    }
+  ],
+  "section_notes": {
+    "New AI Tools": "Little dated launch news was available, so some tools are older listings.",
+    "Social Buzz": "Hacker News, X, Reddit and Product Hunt were not reachable.",
+    "Learning Corner": "No video was verified today, so that slot is omitted."
+  },
+  "entries": [
+    {
+      "id": "gemini-live",
+      "section": "AI Industry News",
+      "headline": "Google ships Gemini 4 Live and Gemini 4 Live Translate",
+      "kicker": "Dec 2",
+      "summary": "[Google DeepMind](https://deepmind.google) released [Gemini 4 Live and Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/), a faster voice model and a speech-to-speech translator covering 70+ languages. Coverage reports first audio in about 0.39 seconds and translation starting in under two seconds. Both are in the [Google AI Studio](https://aistudio.google.com) Live API with 2,000+ voices, pricing matches the prior generation, and audio carries SynthID watermarks. Most latency figures come from secondary write-ups, so independent tests are still worth waiting for.",
+      "why_it_matters": "Voice latency is what separates a conversation from a command line. Sub-second first audio makes voice a credible primary interface for real products, not a demo.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Design turn-taking, interruption and error recovery now, because the model will no longer be the bottleneck."
+      },
+      "links": [
+        {
+          "label": "Google blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "managed-agents",
+      "section": "AI Industry News",
+      "headline": "Anthropic opens a private beta of self-hosted Claude Managed Agents",
+      "kicker": "Nov 12",
+      "summary": "[Anthropic](https://www.anthropic.com) lets eligible organizations run the harness, sandboxes, credentials and session history for [Claude](https://claude.ai) Managed Agents inside their own cloud or on-premise environment. [Only model calls leave the perimeter](https://claude.com/blog/self-hosted-claude-managed-agents). Access is gated through an Anthropic account team with no pricing disclosed. [The New Stack](https://thenewstack.io/self-hosted-claude-managed-agents/) notes the license lets Anthropic require hosted access to some models on safety grounds.",
+      "why_it_matters": "Regulated companies were blocked from agent products because data and credentials had to leave their network. This removes the objection and signals where enterprise agent spending is heading.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "If you sell into banks or telcos, design for agents running in the customer's environment: logs, approvals and permissions must be visible in your UI."
+      },
+      "links": [
+        {
+          "label": "Anthropic blog",
+          "url": "https://claude.com/blog/self-hosted-claude-managed-agents"
+        },
+        {
+          "label": "The New Stack",
+          "url": "https://thenewstack.io/self-hosted-claude-managed-agents/"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "pillowfort-news",
+      "section": "AI Industry News",
+      "headline": "Google Labs launches Pillowfort, a Gemini 4 game canvas",
+      "kicker": "Dec 3",
+      "summary": "[Google Labs](https://labs.google) released [Pillowfort](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/), an experimental canvas for building and remixing playable 2D and 3D games from an idea, a sketch or another game. You can pause the running game and circle, sketch or pin comments directly on screen to steer changes. It is free in preview and reportedly rolling out first in seven countries for adults.",
+      "why_it_matters": "Direct annotation on the live artifact is a stronger feedback loop than a text prompt. Expect it to spread to app and web builders.",
+      "links": [
+        {
+          "label": "Google blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "flux31",
+      "section": "AI Industry News",
+      "headline": "Black Forest Labs releases FLUX 3.1 Image",
+      "kicker": "Dec 3",
+      "summary": "[Black Forest Labs](https://bfl.ai) announced [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1), which it calls the fastest frontier image model: generation and edits in about 3 seconds at 1 MP, 4K output, mask editing, multi-reference composition and style transfer. Listed prices are $0.015 per fast edit and $0.030 per quality image. These are the company's own claims.",
+      "why_it_matters": "At three seconds per image, generation becomes interactive. Image tools can move from a submit-and-wait pattern to live, scrub-and-tweak controls.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Test the multi-reference and style transfer modes on your brand assets before committing to a pipeline."
+      },
+      "links": [
+        {
+          "label": "BFL announcement",
+          "url": "https://bfl.ai/blog/flux-3-1"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "config",
+      "section": "Product Design & UX",
+      "headline": "Figma's Config 2026 direction: the intelligent canvas",
+      "kicker": "Oct 2026",
+      "summary": "[Figma](https://www.figma.com) framed its platform as an [intelligent canvas for full-stack creation](https://itwire.com/business-it-news/business-software/at-config-2026-figma-introduces-the-intelligent-canvas-for-full-stack-creation) at Config 2026, covering code layers, Figma Motion, shaders and generative plugins. I found no new Figma announcement dated this week, so this is the current baseline rather than breaking news.",
+      "why_it_matters": "Design files are becoming runnable. Teams that treat Figma as a handoff artifact will lag teams that treat it as a build surface.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "ITWire coverage",
+          "url": "https://itwire.com/business-it-news/business-software/at-config-2026-figma-introduces-the-intelligent-canvas-for-full-stack-creation"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "juice",
+      "section": "Product Design & UX",
+      "headline": "Juice-1: a model trained for design taste",
+      "kicker": "Dec 4",
+      "summary": "Pietro Schirano (@skirano) introduced [Juice-1](https://notes.nicolasdeville.com/ai/juice/), a research-preview model that turns a plain-language description into finished HTML for web pages and app screens. Access is through an app, an API, or a plugin for [Claude](https://claude.ai) and [ChatGPT](https://chatgpt.com). The headline 92% versus 67% \"slop-free\" benchmark is self-reported and judged by Juice's own model. Generation takes a couple of minutes.",
+      "why_it_matters": "Specialist design models are an alternative to prompting general models harder. The claim is unproven, but the direction is real.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Write-up",
+          "url": "https://notes.nicolasdeville.com/ai/juice/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "t-pillow",
+      "section": "New AI Tools",
+      "headline": "Pillowfort",
+      "kicker": "Dec 3",
+      "summary": "Google Labs canvas for building, remixing and exporting playable 2D and 3D games, with on-screen annotation of the live game.",
+      "why_it_matters": null,
+      "audience": "Designers prototyping interactive and game-like experiences, and anyone studying annotation-driven editing.",
+      "links": [
+        {
+          "label": "Pillowfort",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        },
+        {
+          "label": "Google Labs",
+          "url": "https://labs.google"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "t-flux",
+      "section": "New AI Tools",
+      "headline": "FLUX 3.1 Image",
+      "kicker": "Dec 3",
+      "summary": "Fast image generation and editing model with mask edits, multi-reference composition and 4K output.",
+      "why_it_matters": null,
+      "audience": "Designers who need quick moodboards, asset variations and image edits.",
+      "links": [
+        {
+          "label": "FLUX 3.1 Image",
+          "url": "https://bfl.ai/models/flux-3-image"
+        },
+        {
+          "label": "Announcement",
+          "url": "https://bfl.ai/blog/flux-3-1"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "t-flows",
+      "section": "New AI Tools",
+      "headline": "ElevenLabs Flows Agent",
+      "kicker": "Nov 2026",
+      "summary": "A conversational co-editor inside [ElevenLabs](https://elevenlabs.io) Flows. It picks models, creates and connects nodes, runs generations, and lets you take over at any point. Flows is still labeled alpha in some docs.",
+      "why_it_matters": null,
+      "audience": "Creators and motion designers building multi-step voice, image and video pipelines.",
+      "links": [
+        {
+          "label": "Flows Agent",
+          "url": "https://elevenlabs.io/blog/introducing-flows-agent"
+        },
+        {
+          "label": "Flows",
+          "url": "https://elevenlabs.io/flows"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "t-juice",
+      "section": "New AI Tools",
+      "headline": "Juice-1",
+      "kicker": "Dec 4",
+      "summary": "Design-taste model that outputs finished HTML pages and app screens from a description. Research preview, self-reported benchmarks.",
+      "why_it_matters": null,
+      "audience": "Designers and frontend builders comparing specialist models against general ones.",
+      "links": [
+        {
+          "label": "Juice-1 write-up",
+          "url": "https://notes.nicolasdeville.com/ai/juice/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "t-taste",
+      "section": "New AI Tools",
+      "headline": "Taste Skill",
+      "kicker": "Ongoing",
+      "summary": "Portable SKILL.md files that give coding agents ([Cursor](https://cursor.com), [Claude Code](https://claude.com/product/claude-code), [Codex](https://openai.com/codex), [Windsurf](https://windsurf.com), [GitHub Copilot](https://github.com/features/copilot)) design guidance on layout, type, spacing and motion, with VARIANCE, MOTION and DENSITY dials. MIT licensed. Install with `npx skills add https://github.com/Leonxlnx/taste-skill`.",
+      "why_it_matters": null,
+      "audience": "Designers who ship UI through coding agents and want less generic output.",
+      "links": [
+        {
+          "label": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "t-live",
+      "section": "New AI Tools",
+      "headline": "Gemini 4 Live Translate",
+      "kicker": "Dec 2",
+      "summary": "Speech-to-speech translation in 70+ languages, available in the Google Translate app, Meet for eligible subscribers, AI Studio and the Live API.",
+      "why_it_matters": null,
+      "audience": "Teams building multilingual voice features, relevant for Bangla and cross-border support.",
+      "links": [
+        {
+          "label": "Gemini 4 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "label": "Google AI Studio",
+          "url": "https://aistudio.google.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "t-invoke",
+      "section": "New AI Tools",
+      "headline": "InvokeAI v7 (alpha)",
+      "kicker": "Dec 8",
+      "summary": "Open-source creative suite moving to a single workbench with Canvas, Video, Gallery and Workflows. Upgrading modifies your database so v6 cannot read it: install in a new root directory. Requires Python 3.12.",
+      "why_it_matters": null,
+      "audience": "Designers who want local, controllable image workflows.",
+      "links": [
+        {
+          "label": "InvokeAI",
+          "url": "https://github.com/invoke-ai/InvokeAI"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 5,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "trend-annot",
+      "section": "Trends to Watch",
+      "headline": "Annotate the artifact, not the prompt",
+      "kicker": "Trend",
+      "summary": "Pillowfort's pause-and-circle editing and Juice-1's page-level output both move feedback onto the thing being made.",
+      "why_it_matters": "Prompt text is a lossy way to point at a visual problem. Direct pointing is faster and more precise.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Study how pins, circles and comments translate into model instructions."
+      },
+      "links": [
+        {
+          "label": "Pillowfort",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        },
+        {
+          "label": "Juice-1",
+          "url": "https://notes.nicolasdeville.com/ai/juice/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "trend-perimeter",
+      "section": "Trends to Watch",
+      "headline": "Agents move inside the customer perimeter",
+      "kicker": "Trend",
+      "summary": "[Anthropic's self-hosted Managed Agents](https://claude.com/blog/self-hosted-claude-managed-agents) and the agent-harness repos climbing GitHub point the same way: control planes you run yourself.",
+      "why_it_matters": "Enterprise buyers want agents they can audit. Observability and approval UI becomes product surface, not plumbing.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read how permission scoping and audit trails are shown to operators."
+      },
+      "links": [
+        {
+          "label": "Anthropic blog",
+          "url": "https://claude.com/blog/self-hosted-claude-managed-agents"
+        },
+        {
+          "label": "Trending radar",
+          "url": "https://github.com/OneForAllHub/trending-ai-mcp-radar"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "trend-voice",
+      "section": "Trends to Watch",
+      "headline": "Voice reaches conversational latency",
+      "kicker": "Trend",
+      "summary": "[Gemini 4 Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) reports sub-second first audio and halved translation delay.",
+      "why_it_matters": "Once latency stops breaking the illusion, interaction design (interruptions, confirmation, repair) is the differentiator.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Prototype one voice flow and note every moment the user does not know whether the system heard them."
+      },
+      "links": [
+        {
+          "label": "Google blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "insp-pin",
+      "section": "Product Design Inspiration",
+      "headline": "Pillowfort: sketch on the running game",
+      "kicker": "Dec 3",
+      "summary": "Pause the game, circle a problem, pin a comment, and the change happens in place.",
+      "why_it_matters": "Feedback is attached to the exact pixel, so no description step is needed.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Pillowfort",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "insp-handoff",
+      "section": "Product Design Inspiration",
+      "headline": "Flows Agent: take over at any point",
+      "kicker": "Nov 2026",
+      "summary": "The agent builds the node graph, and you can grab the controls and hand them back.",
+      "why_it_matters": "Autonomy is reversible, so users trust it with more.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Flows Agent",
+          "url": "https://elevenlabs.io/blog/introducing-flows-agent"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "insp-translate",
+      "section": "Product Design Inspiration",
+      "headline": "Live Translate: speed as the feature",
+      "kicker": "Dec 2",
+      "summary": "Translation starts in under two seconds and audio is watermarked with [SynthID](https://deepmind.google/technologies/synthid/).",
+      "why_it_matters": "Speed removes the awkward pause, and the watermark answers the trust question without extra UI.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Google blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "gh-taste",
+      "section": "GitHub & Open Source",
+      "headline": "Leonxlnx/taste-skill",
+      "kicker": "Skills",
+      "summary": "Design-taste skills for coding agents, listed at roughly 125k stars on the [trending radar](https://github.com/OneForAllHub/trending-ai-mcp-radar) with about +99 growth in the radar's window.",
+      "why_it_matters": "Design judgment packaged as a file any agent can load is the cheapest way to raise output quality.",
+      "why_label": "Why it's rising",
+      "links": [
+        {
+          "label": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "gh-orca",
+      "section": "GitHub & Open Source",
+      "headline": "stablyai/orca",
+      "kicker": "Agents",
+      "summary": "Runs a fleet of bots using your own coding-assistant subscriptions. About +516 on the radar.",
+      "why_it_matters": "Parallel agent orchestration is the current bottleneck for solo builders.",
+      "why_label": "Why it's rising",
+      "links": [
+        {
+          "label": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "gh-hyper",
+      "section": "GitHub & Open Source",
+      "headline": "heygen-com/hyperframes",
+      "kicker": "Video",
+      "summary": "Open-source AI video editor for editing or remaking footage.",
+      "why_it_matters": "Open tooling for video lowers the cost of motion prototypes.",
+      "why_label": "Why it's rising",
+      "links": [
+        {
+          "label": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "gh-graph",
+      "section": "GitHub & Open Source",
+      "headline": "Graphify-Labs/graphify",
+      "kicker": "Knowledge",
+      "summary": "Turns codebases, docs and PDFs into a queryable knowledge graph.",
+      "why_it_matters": "Useful for giving agents design-system and product-doc context.",
+      "why_label": "Why it's rising",
+      "links": [
+        {
+          "label": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "gh-forma",
+      "section": "GitHub & Open Source",
+      "headline": "wrong-nebula/forma",
+      "kicker": "3D",
+      "summary": "A small Rust rewrite of headless Blender aimed at AI agents doing 3D modeling.",
+      "why_it_matters": "Agent-driven 3D opens a path to generated product visuals.",
+      "why_label": "Why it's rising",
+      "links": [
+        {
+          "label": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "buzz-gh",
+      "section": "Social Buzz",
+      "headline": "GitHub star velocity: harnesses and taste skills",
+      "kicker": "GitHub",
+      "summary": "The [trending radar](https://github.com/OneForAllHub/trending-ai-mcp-radar) shows agent harnesses ([affaan-m/ECC](https://github.com/affaan-m/ECC), [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [stablyai/orca](https://github.com/stablyai/orca)) and design-taste skills gaining fastest. [Hacker News](https://news.ycombinator.com), X, Reddit and Product Hunt could not be reached today.",
+      "why_it_matters": "Star velocity is a rough but fast read on what builders are actually installing.",
+      "links": [
+        {
+          "label": "Trending radar",
+          "url": "https://github.com/OneForAllHub/trending-ai-mcp-radar"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "learn-article",
+      "section": "Learning Corner",
+      "headline": "Article: Operate Claude Managed Agents inside your security perimeter",
+      "kicker": "Article",
+      "summary": "Anthropic's explanation of the self-hosted architecture.",
+      "why_it_matters": "Shows where agent trust boundaries sit, which shapes the UI operators need.",
+      "why_label": "Why it's worth it",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Note which components stay local and which calls cross the boundary."
+      },
+      "links": [
+        {
+          "label": "Anthropic blog",
+          "url": "https://claude.com/blog/self-hosted-claude-managed-agents"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "learn-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: Leonxlnx/taste-skill",
+      "kicker": "GitHub",
+      "summary": "The skill pack described above.",
+      "why_it_matters": "Read the SKILL.md files to see how design rules are phrased for models.",
+      "why_label": "Why it's worth it",
+      "links": [
+        {
+          "label": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "learn-design",
+      "section": "Learning Corner",
+      "headline": "Design resource: Pillowfort announcement",
+      "kicker": "Design",
+      "summary": "Google's write-up of annotation-driven game editing.",
+      "why_it_matters": "A clear example of feedback-on-artifact interaction design.",
+      "why_label": "Why it's worth it",
+      "links": [
+        {
+          "label": "Google blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "learn-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: build a pipeline by conversation",
+      "kicker": "Workflow",
+      "summary": "[ElevenLabs](https://elevenlabs.io) describes Flows Agent creating and connecting nodes from a chat request.",
+      "why_it_matters": "A repeatable pattern: describe the outcome, review the graph, take over where taste matters.",
+      "why_label": "Why it's worth it",
+      "links": [
+        {
+          "label": "Flows Agent",
+          "url": "https://elevenlabs.io/blog/introducing-flows-agent"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "opp-voice",
+      "section": "Opportunities",
+      "headline": "Voice interaction design",
+      "kicker": "Opportunity",
+      "summary": "Gemini 4 Live makes voice viable, but turn-taking and repair patterns are undesigned.",
+      "why_it_matters": "Few designers have shipped voice flows.",
+      "links": [
+        {
+          "label": "Gemini 4 Live",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "opp-agentux",
+      "section": "Opportunities",
+      "headline": "Operator UI for self-hosted agents",
+      "kicker": "Opportunity",
+      "summary": "Enterprises running agents in their own perimeter need approval, audit and permission interfaces.",
+      "why_it_matters": "This is a greenfield design problem with enterprise budgets.",
+      "links": [
+        {
+          "label": "Anthropic blog",
+          "url": "https://claude.com/blog/self-hosted-claude-managed-agents"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "opp-skills",
+      "section": "Opportunities",
+      "headline": "Design skills and rule packs",
+      "kicker": "Opportunity",
+      "summary": "Package your team's design system as agent skills, as taste-skill does for general taste.",
+      "why_it_matters": "Internal design systems that agents can follow are an immediate productivity win.",
+      "links": [
+        {
+          "label": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Compare agent output with and without Taste Skill",
+      "kicker": "25 minutes",
+      "summary": "Run the same UI prompt in your coding agent before and after installing Taste Skill.",
+      "why_it_matters": "You get a direct read on how much design guidance changes output.",
+      "why_label": "Why now",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Pick one screen, such as a settings page, and write a two-sentence prompt."
+        },
+        {
+          "label": "Step 2 (7 min)",
+          "text": "Generate it in your agent with no skill installed and save a screenshot."
+        },
+        {
+          "label": "Step 3 (5 min)",
+          "text": "Run `npx skills add https://github.com/Leonxlnx/taste-skill` and regenerate."
+        },
+        {
+          "label": "Step 4 (8 min)",
+          "text": "Compare spacing, type and hierarchy, then adjust the VARIANCE, MOTION and DENSITY dials and note which change matters most."
+        }
+      ],
+      "links": [
+        {
+          "label": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        },
+        {
+          "label": "Cursor",
+          "url": "https://cursor.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-08"
+    }
+  ],
+  "dont_miss": [
+    "Read the [Gemini 4 Live announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) and plan one voice flow.",
+    "Try [Pillowfort](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/) to study annotate-the-artifact editing.",
+    "Run the Taste Skill experiment with [Taste Skill](https://github.com/Leonxlnx/taste-skill)."
+  ],
+  "footnote": "Sourced from web search results on Dec 8, 2026. Several news sites and social platforms could not be reached, no video was verified, and Figma had no dated announcement this week, so some items are older listings and several figures rest on secondary sources."
+}
