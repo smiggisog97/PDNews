@@ -1,0 +1,698 @@
+{
+  "date": "2026-12-09",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1iySNNVkeK4BoH4rDihcZOA6G0lmXP-9_PV6GjkjPgmc/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic and OpenAI disclose cryptography weaknesses",
+      "summary": "Models found real flaws before release; post-quantum migration is now urgent.",
+      "ref": "joint-crypto"
+    },
+    {
+      "headline": "Dots reaches ChatGPT Plus",
+      "summary": "Always-on assistants hit the $20 tier worldwide.",
+      "ref": "dots-plus"
+    },
+    {
+      "headline": "Claude gets a voice-first Apple Watch app",
+      "summary": "Tool approvals on the wrist set a bar for agent UX.",
+      "ref": "claude-watch"
+    },
+    {
+      "headline": "LLM UI smells goes viral",
+      "summary": "A concrete checklist for the generic AI look.",
+      "ref": "ui-smells"
+    },
+    {
+      "headline": "Agent infrastructure dominates launches",
+      "summary": "Permissions, sandboxes and MCP tooling lead Product Hunt and GitHub.",
+      "ref": "tr-perm"
+    }
+  ],
+  "section_notes": {
+    "Learning Corner": "No video was verified today, so that slot is omitted.",
+    "Social Buzz": "X and Reddit were not reachable."
+  },
+  "entries": [
+    {
+      "id": "joint-crypto",
+      "section": "AI Industry News",
+      "headline": "Anthropic and OpenAI jointly disclose cryptography weaknesses found by unreleased models",
+      "summary": "On Dec 5, [Anthropic](https://www.anthropic.com) and [OpenAI](https://openai.com) said each had separately found weaknesses in some internet-protecting cryptography while testing unreleased models. They say the flaws are in the underlying mathematics, do not affect NIST's post-quantum standards, and are not an immediate public threat. Both reported to the US government, will not publish methods, and are targeting their own post-quantum migrations for the first half of 2027.",
+      "why_it_matters": "It is a rare joint statement from two rivals and a concrete sign that frontier models now find real security bugs before release. Expect post-quantum migration to become a product requirement.",
+      "links": [
+        {
+          "label": "Joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50775641"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Inventory where your product depends on TLS, signing or stored keys, and ask vendors for their post-quantum timeline."
+      },
+      "kicker": "Dec 5"
+    },
+    {
+      "id": "dots-plus",
+      "section": "AI Industry News",
+      "headline": "OpenAI brings Dots to ChatGPT Plus worldwide",
+      "summary": "Dots, [OpenAI](https://openai.com)'s always-on personal assistants, expanded on Dec 2 from higher tiers to the $20 [ChatGPT](https://chatgpt.com) Plus plan, including the EEA, UK and Switzerland. Rollout is gradual and limited to adults. Wallet checkout stays US-only for Plus and Pro. A system card names GPT-6.2 Sol as the main model behind Dots on Plus.",
+      "why_it_matters": "A persistent, proactive assistant is now in the mass-market tier, so users will start expecting software to act without being opened.",
+      "links": [
+        {
+          "label": "Report: OpenAI brings Dots to Plus",
+          "url": "https://testingcatalog.com/openai-brings-dots-to-chatgpt-plus-and-expands-in-europe"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Design for background agents: notifications, approvals, and an activity log users can audit."
+      },
+      "kicker": "Dec 2"
+    },
+    {
+      "id": "claude-watch",
+      "section": "AI Industry News",
+      "headline": "Claude launches a voice-first Apple Watch app",
+      "summary": "[Anthropic](https://www.anthropic.com)'s [Claude](https://claude.ai) app for Apple Watch opened Dec 1. It launches straight into voice mode, lets you switch model, voice and language, runs over Wi-Fi or cellular without a nearby iPhone, and is available on all plans. Claude can ask for permission to use a connected tool, which you approve or decline on the watch.",
+      "why_it_matters": "Wrist-sized approval prompts are a real test of agent UX: the permission request has to be understood in two seconds.",
+      "links": [
+        {
+          "label": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
+        },
+        {
+          "label": "Claude",
+          "url": "https://claude.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Study how a tool-use approval is compressed to one glanceable decision, then apply the same discipline to your phone and desktop prompts."
+      },
+      "kicker": "Dec 1"
+    },
+    {
+      "id": "nsa-crypto",
+      "section": "AI Industry News",
+      "headline": "NSA reportedly weighing limits on AI-assisted cryptography work",
+      "summary": "[Reuters](https://www.reuters.com) reported on Dec 6 that the US NSA is weighing restrictions on AI-powered cryptography work. The item sits just after the joint Anthropic and OpenAI statement.",
+      "why_it_matters": "Regulation of model capability in security-sensitive domains is moving from talk to proposals. Details are thin, so watch for a formal notice.",
+      "links": [
+        {
+          "label": "Reuters report",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        },
+        {
+          "label": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50787397"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "kicker": "Dec 6"
+    },
+    {
+      "id": "ui-smells",
+      "section": "Product Design & UX",
+      "headline": "LLM UI smells and how to avoid them",
+      "summary": "A widely shared gist catalogs the tells of machine-made interfaces: tiny monospace eyebrows, copy that explains the tech stack, pulsing LIVE badges on normal states, purple and aurora gradients, nested cards, emoji bullets, hype copy such as \"Supercharge\", and the second-order cliché of cream backgrounds with editorial serifs and terracotta accents. Its rule: if a choice exists only to show the creator's skill, delete it.",
+      "why_it_matters": "It names the generic look of AI-generated UI and gives concrete fixes. It reached 810 points on Hacker News, so the audience is large.",
+      "links": [
+        {
+          "label": "LLM UI smells gist",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        },
+        {
+          "label": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50783703"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Run your latest screens against the eight smells and cut anything that fails."
+      },
+      "kicker": "Hacker News"
+    },
+    {
+      "id": "notion-notetaker",
+      "section": "Product Design & UX",
+      "headline": "Notion Notetaker turns meetings into context for people and agents",
+      "summary": "[Notion](https://www.notion.so) listed Notion Notetaker on Product Hunt (191 votes in the Dec 7 digest). It converts meeting recordings into structured Notion context that both people and agents can use.",
+      "why_it_matters": "Meeting output is becoming a structured data source for agents, not just a transcript for humans.",
+      "links": [
+        {
+          "label": "Notion Notetaker on Product Hunt",
+          "url": "https://www.producthunt.com/products/notion"
+        },
+        {
+          "label": "Notion",
+          "url": "https://www.notion.so"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Practical value",
+      "kicker": "Dec 7"
+    },
+    {
+      "id": "t-opencli",
+      "section": "New AI Tools",
+      "headline": "OpenCLI",
+      "summary": "Browser automation CLI for AI agents. Turns sites into deterministic commands (170+ built-in adapters) and lets agents operate your logged-in Chrome through DOM snapshots instead of screenshots. Apache-2.0, `npm install -g @jackwener/opencli`.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-09",
+      "audience": "Builders wiring coding agents such as [Cursor](https://cursor.com) to real web apps.",
+      "kicker": "Dec 8"
+    },
+    {
+      "id": "t-unsloth",
+      "section": "New AI Tools",
+      "headline": "Unsloth Studio",
+      "summary": "Local web UI to run and train LLMs and diffusion models, with an OpenAI-compatible API, tool calling and RAG. The Studio UI is AGPL-3.0. Server tools are on by default, so use `--disable-tools` if you expose it.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-09",
+      "audience": "Designers and builders who want private local models.",
+      "kicker": "Dec 8"
+    },
+    {
+      "id": "t-rootkey",
+      "section": "New AI Tools",
+      "headline": "ROOTKey MCP",
+      "summary": "Lets any AI assistant use ROOTKey under scoped, user-approved permissions (80 votes in the Dec 7 digest).",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "ROOTKey MCP",
+          "url": "https://www.producthunt.com/products/rootkey-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-09",
+      "audience": "Teams designing permission models for agents.",
+      "kicker": "Dec 7"
+    },
+    {
+      "id": "t-excalideo",
+      "section": "New AI Tools",
+      "headline": "Excalideo",
+      "summary": "Video editor where humans and AI agents collaborate on edits (71 votes in the Dec 7 digest).",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Excalideo",
+          "url": "https://www.producthunt.com/products/excalideo"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-09",
+      "audience": "Motion designers and video editors exploring agent co-editing.",
+      "kicker": "Dec 7"
+    },
+    {
+      "id": "t-molmo",
+      "section": "New AI Tools",
+      "headline": "Molmo 3",
+      "summary": "Open, compact 4B and 8B vision-language models with 3D spatial grounding from the [Allen Institute for AI](https://allenai.org).",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Molmo 3",
+          "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-09",
+      "audience": "Builders adding screen or image understanding without a hosted API.",
+      "kicker": "Dec 7"
+    },
+    {
+      "id": "t-wispr",
+      "section": "New AI Tools",
+      "headline": "Wispr Flow Canto-2",
+      "summary": "Speech model from [Wispr Flow](https://wisprflow.ai), about ten times larger than Canto-1, per the Product Hunt digest (214 votes).",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Wispr Flow Canto-2",
+          "url": "https://www.producthunt.com/products/wisprflow"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-09",
+      "audience": "Anyone who drafts specs and prompts by voice.",
+      "kicker": "Dec 7"
+    },
+    {
+      "id": "t-personae",
+      "section": "New AI Tools",
+      "headline": "Personae",
+      "summary": "Runs multiple Claude accounts side by side in one interface (71 votes in the Dec 7 digest).",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Personae",
+          "url": "https://www.producthunt.com/products/personae-4"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 5,
+      "date": "2026-12-09",
+      "audience": "People juggling work and personal [Claude](https://claude.ai) accounts.",
+      "kicker": "Dec 7"
+    },
+    {
+      "id": "tr-perm",
+      "section": "Trends to Watch",
+      "headline": "Agent permissions are becoming a product category",
+      "summary": "Product Hunt launches this week skewed to agent infrastructure: [ROOTKey MCP](https://www.producthunt.com/products/rootkey-mcp) for scoped access, sandboxes, and agent testing. Claude's watch approvals and Dots point the same way.",
+      "why_it_matters": "Once agents act on your behalf, the consent UI is the product.",
+      "links": [
+        {
+          "label": "Product Hunt AI digest, Dec 7",
+          "url": "https://github.com/HuggerHustle/ai-radar/issues/418"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why now",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Practice designing scope pickers, approval prompts and audit trails."
+      }
+    },
+    {
+      "id": "tr-mcp-fs",
+      "section": "Trends to Watch",
+      "headline": "MCP tools as a filesystem",
+      "summary": "[OpenAI](https://openai.com) published mcpfs, which exposes MCP servers as a read-only filesystem so agents can use ordinary Unix tools on MCP resources. It is a developer demo, not production ready.",
+      "why_it_matters": "It suggests agents work better with familiar primitives than with bespoke tool schemas.",
+      "links": [
+        {
+          "label": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why now",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read the README to see how tools become shell commands."
+      }
+    },
+    {
+      "id": "tr-memory",
+      "section": "Trends to Watch",
+      "headline": "Agent memory as the next layer",
+      "summary": "\"The bitter lesson for agent memory\" drew 584 points on Hacker News, a sign practitioners are debating how agents should retain context.",
+      "why_it_matters": "Memory design decides whether assistants feel personal or creepy.",
+      "links": [
+        {
+          "label": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        },
+        {
+          "label": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50779419"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why now",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Decide what your product remembers, shows, and lets users edit."
+      }
+    },
+    {
+      "id": "in-watch",
+      "section": "Product Design Inspiration",
+      "headline": "Claude on Apple Watch: one-glance approvals",
+      "summary": "The app opens directly into voice and surfaces tool permission requests as approve or decline.",
+      "why_it_matters": "Few inputs, one decision, no hunting for controls on a tiny screen.",
+      "links": [
+        {
+          "label": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "in-rootkey",
+      "section": "Product Design Inspiration",
+      "headline": "ROOTKey MCP: scoped, user-approved access",
+      "summary": "The pitch is that an assistant gets only the permissions the user grants.",
+      "why_it_matters": "Trust is built by showing exactly what an agent can touch.",
+      "links": [
+        {
+          "label": "ROOTKey MCP",
+          "url": "https://www.producthunt.com/products/rootkey-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "in-excalideo",
+      "section": "Product Design Inspiration",
+      "headline": "Excalideo: shared editing between human and agent",
+      "summary": "A video editor framed around people and AI agents editing together.",
+      "why_it_matters": "Treating the agent as a collaborator on the same timeline avoids a separate chat box.",
+      "links": [
+        {
+          "label": "Excalideo",
+          "url": "https://www.producthunt.com/products/excalideo"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "gh-opencli",
+      "section": "GitHub & Open Source",
+      "headline": "jackwener/OpenCLI",
+      "summary": "About 1,076 stars in the Dec 8 trending digest. Gives agents deterministic CLI access to logged-in sites.",
+      "why_it_matters": "Agents get reliable web actions without screenshot guessing.",
+      "links": [
+        {
+          "label": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's trending"
+    },
+    {
+      "id": "gh-unsloth",
+      "section": "GitHub & Open Source",
+      "headline": "unslothai/unsloth",
+      "summary": "About 961 stars. Local UI for running and training models, with a claimed 2x faster training and 70% less VRAM.",
+      "why_it_matters": "Private local models are practical for more teams.",
+      "links": [
+        {
+          "label": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's trending"
+    },
+    {
+      "id": "gh-mcpfs",
+      "section": "GitHub & Open Source",
+      "headline": "openai/mcpfs",
+      "summary": "3.3k stars. MCP servers mounted as a read-only filesystem (Rust, Apache-2.0). Developer demo.",
+      "why_it_matters": "It comes from OpenAI and reframes how agents use tools.",
+      "links": [
+        {
+          "label": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's trending"
+    },
+    {
+      "id": "gh-ruflo",
+      "section": "GitHub & Open Source",
+      "headline": "ruvnet/ruflo",
+      "summary": "About 463 stars. Agent harness for multi-agent swarms with memory and vector RAG.",
+      "why_it_matters": "Shows the multi-agent orchestration pattern gaining traction.",
+      "links": [
+        {
+          "label": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's trending"
+    },
+    {
+      "id": "gh-decepticon",
+      "section": "GitHub & Open Source",
+      "headline": "BitterSecurity/Decepticon",
+      "summary": "About 1,307 stars. Autonomous red-team agent with 16 specialist agents in a Kali sandbox, Apache-2.0. Use only with written authorization.",
+      "why_it_matters": "A sign of how capable autonomous security agents have become, and why defenders need the same tooling.",
+      "links": [
+        {
+          "label": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's trending"
+    },
+    {
+      "id": "buzz",
+      "section": "Social Buzz",
+      "headline": "What Hacker News and Product Hunt discussed",
+      "summary": "**Hacker News:** the Anthropic and OpenAI [cryptography statement](https://news.ycombinator.com/item?id=50775641) (1,223 points), [LLM UI smells](https://news.ycombinator.com/item?id=50783703) (810), [Intellectual Debt After Generative AI](https://news.ycombinator.com/item?id=50757517) (717), and the [agent memory essay](https://news.ycombinator.com/item?id=50779419) (584). **Product Hunt:** agent infrastructure, Notion Notetaker and Wispr Flow Canto-2. X and Reddit were not checked.",
+      "why_it_matters": "The design crowd is reacting to the sameness of AI-made UI, while builders focus on agent trust and memory.",
+      "links": [
+        {
+          "label": "Hacker News AI digest, Dec 7",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4648"
+        },
+        {
+          "label": "Product Hunt AI digest, Dec 7",
+          "url": "https://github.com/HuggerHustle/ai-radar/issues/418"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "kicker": "Hacker News"
+    },
+    {
+      "id": "lc-art",
+      "section": "Learning Corner",
+      "headline": "Article: LLM UI smells and how to avoid them",
+      "summary": "Eight patterns that mark generic AI interfaces.",
+      "why_it_matters": "It is a ready checklist for design review.",
+      "links": [
+        {
+          "label": "LLM UI smells",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's worth it",
+      "kicker": "Article",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Apply the checklist to one of your own screens."
+      }
+    },
+    {
+      "id": "lc-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: openai/mcpfs",
+      "summary": "MCP servers as a filesystem.",
+      "why_it_matters": "Short Rust codebase and README that explain a useful agent pattern.",
+      "links": [
+        {
+          "label": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's worth it",
+      "kicker": "GitHub"
+    },
+    {
+      "id": "lc-design",
+      "section": "Learning Corner",
+      "headline": "Design resource: Joint statement as a communication model",
+      "summary": "How two companies explain a risky finding with scope, non-impact, and next steps in plain language.",
+      "why_it_matters": "Useful pattern for writing sensitive product notices.",
+      "links": [
+        {
+          "label": "Anthropic and OpenAI statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's worth it",
+      "kicker": "Design"
+    },
+    {
+      "id": "lc-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: voice-first drafting",
+      "summary": "Speak a rough spec into a voice tool such as [Wispr Flow](https://wisprflow.ai), then ask an agent to turn it into a one-page brief.",
+      "why_it_matters": "It cuts the blank-page cost of early product writing.",
+      "links": [
+        {
+          "label": "Wispr Flow",
+          "url": "https://wisprflow.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why it's worth it",
+      "kicker": "Workflow"
+    },
+    {
+      "id": "op-perm",
+      "section": "Opportunities",
+      "headline": "Agent permission and approval UX",
+      "summary": "Agent launches this week all need consent patterns.",
+      "why_it_matters": "Few designers specialize here, so the niche is open.",
+      "links": [
+        {
+          "label": "ROOTKey MCP",
+          "url": "https://www.producthunt.com/products/rootkey-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why now"
+    },
+    {
+      "id": "op-smell",
+      "section": "Opportunities",
+      "headline": "UI quality audits for AI-built products",
+      "summary": "Teams shipping agent-generated UI need a human eye to remove generic tells.",
+      "why_it_matters": "The smells gist gives you a ready framework to sell as a service.",
+      "links": [
+        {
+          "label": "LLM UI smells",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why now"
+    },
+    {
+      "id": "op-voice",
+      "section": "Opportunities",
+      "headline": "Voice and wearable agent flows",
+      "summary": "Claude on the wrist and Dots on Plus create demand for glanceable, voice-led flows.",
+      "why_it_matters": "Few teams have shipped these well yet.",
+      "links": [
+        {
+          "label": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why now"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Audit one screen against the LLM UI smells",
+      "summary": "Take one screen from your product and review it against the eight smells.",
+      "why_it_matters": "You learn which AI-generic habits sneak into your own work.",
+      "links": [
+        {
+          "label": "LLM UI smells",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-09",
+      "why_label": "Why now",
+      "kicker": "25 minutes",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Read the [LLM UI smells gist](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) and pick a screen."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Mark every smell on the screen with a screenshot annotation."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "Redesign the three worst offenders with plain copy and neutral color, then compare before and after."
+        }
+      ]
+    }
+  ],
+  "dont_miss": [
+    "Read the [joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography) and check your post-quantum exposure.",
+    "Audit one screen with the [LLM UI smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) checklist.",
+    "Review how [Claude on Apple Watch](https://www.macrumors.com/2026/12/01/claude-app-apple-watch/) handles tool approvals."
+  ],
+  "footnote": "Sourced from web search results and fetched pages on Dec 9, 2026, including Hacker News and Product Hunt digests on GitHub. X and Reddit were not reachable, Figma and Cursor had no dated announcement this week, no video was verified, and some vote counts come from secondary digests."
+}
