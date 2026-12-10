@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-10",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/14VnDvQNg2DlyNoIntFGIt3dAHG2UJHL8JGDx0GC2UtU/edit",
+  "highlights": [
+    {
+      "headline": "Google's Gemini agent reportedly adds Claude and OpenAI models",
+      "summary": "Model choice becomes an admin setting.",
+      "ref": "gemini-agent"
+    },
+    {
+      "headline": "Claude Managed Agents land on Bedrock",
+      "summary": "Governed agents move into public preview.",
+      "ref": "claude-bedrock"
+    },
+    {
+      "headline": "OpenUI standardizes generative UI",
+      "summary": "Models emit UI from your own components.",
+      "ref": "openui-news"
+    },
+    {
+      "headline": "Chrome DevTools MCP trends",
+      "summary": "Agents can verify UI with real browser data.",
+      "ref": "t-cdt"
+    },
+    {
+      "headline": "OpenWorker shows approval UX for local agents",
+      "summary": "Every tool call logs its approval source.",
+      "ref": "t-ow"
+    }
+  ],
+  "section_notes": {
+    "Learning Corner": "No video was verified today, so that slot is omitted.",
+    "Social Buzz": "X, Reddit and Product Hunt were not reachable."
+  },
+  "entries": [
+    {
+      "id": "gemini-agent",
+      "section": "AI Industry News",
+      "headline": "Google widens its Gemini agent, with Claude models selectable inside it",
+      "kicker": "Dec 9",
+      "summary": "[Google](https://about.google) introduced its universal Gemini agent in October, running each job on the best-fit model across Gemini and [Anthropic](https://www.anthropic.com) Claude, reachable from web, mobile, CLI, Workspace, Microsoft 365 and Slack, with MCP support. Secondary coverage on Dec 9 reports a global rollout, preview \"minis\" with their own email and Drive accounts, Claude Opus 5.5 and Sonnet 5.5 enabled by admins, and [OpenAI](https://openai.com) models due in preview next week. These Dec 9 details come from secondary outlets, not a Google post I could open.",
+      "why_it_matters": "A platform owner is now routing work to rival models. Model choice is becoming an admin setting, not a product bet.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Design agent flows that work across models. Do not hard-code behaviour to one vendor's quirks."
+      },
+      "links": [
+        {
+          "label": "Google Gemini agent (9to5Google)",
+          "url": "https://9to5google.com/2026/10/08/gemini-agent/"
+        },
+        {
+          "label": "Claude routing analysis",
+          "url": "https://fourweekmba.com/ai-googles-gemini-agent-will-route-work-to-anthropics-claude/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "claude-bedrock",
+      "section": "AI Industry News",
+      "headline": "Claude Managed Agents arrive on Amazon Bedrock in public preview",
+      "kicker": "Dec 2",
+      "summary": "On Dec 2 [Anthropic](https://www.anthropic.com) announced Claude Managed Agents for [Amazon Bedrock](https://aws.amazon.com/bedrock/) in public preview, so teams can run agents inside AWS governance controls. A separate post describes running Claude in your own data center on AWS-operated infrastructure.",
+      "why_it_matters": "Governed, hosted agents remove a major enterprise blocker. Expect more agent products to ship with audit and permission UI.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Approval, audit and permission screens are becoming core surfaces, not settings pages."
+      },
+      "links": [
+        {
+          "label": "Anthropic announcements",
+          "url": "https://claude.com/blog/category/announcements"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "openai-voice",
+      "section": "AI Industry News",
+      "headline": "ChatGPT retires Advanced and Standard voice on Dec 11",
+      "kicker": "Dec 11",
+      "summary": "[OpenAI](https://openai.com) release notes say Advanced and Standard voice leave ChatGPT Voice on Dec 11. Recent additions include Tax Checkup (Dec 3) and Composer predictions out of beta for Pro (Dec 4).",
+      "why_it_matters": "Voice is being consolidated into one mode. If your product links to or screenshots the old voice UI, update it this week.",
+      "links": [
+        {
+          "label": "ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "openui-news",
+      "section": "Product Design & UX",
+      "headline": "OpenUI turns generative UI into a streaming, component-bound standard",
+      "kicker": "Trending Dec 9",
+      "summary": "[OpenUI](https://github.com/thesysdev/openui) is an MIT-licensed framework where a model writes a compact language (OpenUI Lang) that renders progressively as real UI from components you register. Renderers cover React, Vue, Svelte, Angular, SwiftUI and Jetpack Compose, and a channels package renders output natively in Slack, Teams, Discord, Telegram and WhatsApp. The README claims up to 67% fewer tokens than JSON.",
+      "why_it_matters": "Designers define the allowed components, so the model cannot invent off-system UI. It is a practical path to AI interfaces that respect a design system.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "OpenUI repo",
+          "url": "https://github.com/thesysdev/openui"
+        },
+        {
+          "label": "Thesys on Product Hunt",
+          "url": "https://www.producthunt.com/products/thesys"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "magic-patterns",
+      "section": "Product Design & UX",
+      "headline": "Magic Patterns Agent 2.0 adds Skills, Connectors and MCP export",
+      "kicker": "Apr 23",
+      "summary": "[Magic Patterns](https://www.magicpatterns.com) launched Agent 2.0 on Apr 23: Skills (instruction files the agent loads on demand), Connectors that pull context from other tools, and MCP 2.0 to hand production-ready code to coding agents. A Design System Agent followed on Jun 10. This is not new today, but it is the clearest template for designer-to-agent handoff.",
+      "why_it_matters": "Skills and MCP handoff mean a design system can be taught to the agent once and reused.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Agent 2.0 announcement",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        },
+        {
+          "label": "Product Hunt launch",
+          "url": "https://www.producthunt.com/posts/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "t-openui",
+      "section": "New AI Tools",
+      "headline": "OpenUI",
+      "kicker": "Trending Dec 9",
+      "summary": "Open generative UI framework that streams model output into your own components across web, mobile and chat apps.",
+      "why_it_matters": "It keeps AI output inside your design system.",
+      "audience": "Product designers and front-end engineers building AI features.",
+      "links": [
+        {
+          "label": "OpenUI",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "t-cdt",
+      "section": "New AI Tools",
+      "headline": "Chrome DevTools MCP",
+      "kicker": "Trending Dec 9",
+      "summary": "[Chrome DevTools](https://developer.chrome.com/docs/devtools) as an MCP server: coding agents record performance traces, inspect network and console, take screenshots, and run bundled skills for LCP, memory leaks and accessibility.",
+      "why_it_matters": "Lets an agent check its own UI work against real browser data.",
+      "audience": "Designers who ship with coding agents and want automated QA.",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "t-ow",
+      "section": "New AI Tools",
+      "headline": "OpenWorker",
+      "kicker": "Trending Dec 9",
+      "summary": "Open-source (MIT) desktop AI coworker from [Andrew Ng](https://github.com/andrewyng) with 25+ connectors, Slack delegation, scheduled tasks, local or cloud models, sandboxing and mandatory approval for dangerous actions. Mac and Windows open beta.",
+      "why_it_matters": "A reference for approval UX and local-first agents.",
+      "audience": "Teams wanting a self-hosted agent, and designers studying approval flows.",
+      "links": [
+        {
+          "label": "OpenWorker",
+          "url": "https://github.com/andrewyng/openworker"
+        }
+      ],
+      "image_url": "https://avatars.githubusercontent.com/u/3710007?v=4?s=400",
+      "tool_rating": 7,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "t-icm",
+      "section": "New AI Tools",
+      "headline": "icm-architect",
+      "kicker": "Trending Dec 7",
+      "summary": "Agent skill that scaffolds or restructures a folder into an ICM workspace so the file structure is the agent architecture. Plain markdown with AGENTS.md as the entry, works with Claude Code, Cursor, Codex and Gemini CLI.",
+      "why_it_matters": "Cheap way to give agents durable, inspectable context.",
+      "audience": "Anyone running repeatable agent workflows.",
+      "links": [
+        {
+          "label": "icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "t-mp",
+      "section": "New AI Tools",
+      "headline": "Magic Patterns",
+      "kicker": "Apr 23",
+      "summary": "AI design agent for going from idea to prototype, with Skills, Connectors and MCP export to coding agents. Used by 1,500+ product teams per its launch post.",
+      "why_it_matters": "Fast prototyping with a design-system-aware agent.",
+      "audience": "Product designers prototyping flows.",
+      "links": [
+        {
+          "label": "Magic Patterns",
+          "url": "https://www.magicpatterns.com"
+        },
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/posts/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "tr-genui",
+      "section": "Trends to Watch",
+      "headline": "Generative UI is getting a standard",
+      "summary": "OpenUI adds a declared component set, streaming rendering and multi-surface output (web, native, chat) in one framework, and it is gaining about 1,200 stars a day.",
+      "why_it_matters": "Interface is becoming something models emit, so the design system is the contract.",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "Learn",
+        "text": "How to expose your components as a constrained vocabulary a model can use."
+      },
+      "links": [
+        {
+          "label": "OpenUI",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "tr-approval",
+      "section": "Trends to Watch",
+      "headline": "Agents ship with approval, audit and sandbox controls",
+      "summary": "OpenWorker logs every tool call with its approval source and always gates dangerous actions. Anthropic's Bedrock preview pitches agents inside governance controls.",
+      "why_it_matters": "Trust UI is a differentiator for agent products.",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Design permission prompts, undo and activity logs as first-class screens."
+      },
+      "links": [
+        {
+          "label": "OpenWorker",
+          "url": "https://github.com/andrewyng/openworker"
+        },
+        {
+          "label": "Anthropic announcements",
+          "url": "https://claude.com/blog/category/announcements"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "tr-multimodel",
+      "section": "Trends to Watch",
+      "headline": "Multi-model routing inside one agent",
+      "summary": "Google's Gemini agent reportedly runs Claude and soon OpenAI models alongside Gemini, per [9to5Google](https://9to5google.com/2026/10/08/gemini-agent/) and secondary reports.",
+      "why_it_matters": "Users will pick outcomes, not models.",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Evaluate your prompts and UI across at least two model families."
+      },
+      "links": [
+        {
+          "label": "Gemini agent",
+          "url": "https://9to5google.com/2026/10/08/gemini-agent/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "in-openui",
+      "section": "Product Design Inspiration",
+      "headline": "OpenUI: streaming UI that stays on system",
+      "summary": "Components appear progressively as the model streams, from your registered library only.",
+      "why_it_matters": "Progress is visible and output cannot break the brand.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "OpenUI",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "in-ow",
+      "section": "Product Design Inspiration",
+      "headline": "OpenWorker: approvals with a paper trail",
+      "summary": "Dangerous actions always require approval and every tool call logs its approval source.",
+      "why_it_matters": "It makes agent autonomy legible and reversible, which builds trust.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "OpenWorker",
+          "url": "https://github.com/andrewyng/openworker"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "in-mp",
+      "section": "Product Design Inspiration",
+      "headline": "Magic Patterns: Skills as loadable instructions",
+      "summary": "The agent loads instruction files on demand instead of one giant prompt.",
+      "why_it_matters": "Designers can encode taste once, and see and edit it as plain files.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Magic Patterns Agent 2.0",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "gh-openui",
+      "section": "GitHub & Open Source",
+      "headline": "thesysdev/openui",
+      "summary": "Generative UI framework with a streaming language, 6 renderers and chat channel output. MIT.",
+      "why_it_matters": "About +1,187 stars in a day.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "gh-cdt",
+      "section": "GitHub & Open Source",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "DevTools for coding agents: traces, network, console, screenshots, a11y skills.",
+      "why_it_matters": "About +398 stars in a day.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "gh-ow",
+      "section": "GitHub & Open Source",
+      "headline": "andrewyng/openworker",
+      "summary": "Local-first AI coworker and agent harness SDK, MIT, with approval controls.",
+      "why_it_matters": "About +247 stars in a day from a high-profile author.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "gh-icm",
+      "section": "GitHub & Open Source",
+      "headline": "RinDig/icm-architect",
+      "summary": "Skill that makes folder structure the agent architecture. MIT.",
+      "why_it_matters": "About +1,709 stars in a day.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "gh-oc",
+      "section": "GitHub & Open Source",
+      "headline": "jackwener/OpenCLI",
+      "summary": "Turns websites into CLIs and drives a logged-in Chrome for agents, with 170+ adapters.",
+      "why_it_matters": "About +575 stars in a day.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "buzz",
+      "section": "Social Buzz",
+      "headline": "OpenAI's mcpfs and agent filesystems",
+      "kicker": "Hacker News",
+      "summary": "Daily digests from Dec 6 and 7 list OpenAI's open-source MCP filesystem toolkit among the top Hacker News tool stories (roughly 117 to 135 points, varying by digest), alongside Chrome DevTools MCP and OpenCLI climbing GitHub.",
+      "why_it_matters": "Agent state and browser access are where builders are focused.",
+      "links": [
+        {
+          "label": "HN AI digest, Dec 7",
+          "url": "https://github.com/duanyytop/agents-radar/issues/4648"
+        },
+        {
+          "label": "AI open source trends, Dec 9",
+          "url": "https://github.com/HuggerHustle/ai-radar/issues/431"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "lc-art",
+      "section": "Learning Corner",
+      "headline": "Magic Patterns Agent 2.0 write-up",
+      "kicker": "Article",
+      "summary": "How Skills, Connectors and MCP export work in a design agent.",
+      "why_it_matters": "It shows a concrete designer-to-agent handoff.",
+      "why_label": "Why it's worth it",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Skills as files."
+      },
+      "links": [
+        {
+          "label": "Launching Magic Patterns Agent 2.0",
+          "url": "https://www.magicpatterns.com/blog/magic-patterns-agent-2-0"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "lc-gh",
+      "section": "Learning Corner",
+      "headline": "ai-engineering-from-scratch",
+      "kicker": "GitHub",
+      "summary": "Hands-on AI engineering curriculum with 82,535 stars.",
+      "why_it_matters": "A structured path if you want to build, not just prompt.",
+      "why_label": "Why it's worth it",
+      "links": [
+        {
+          "label": "rohitg00/ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "lc-design",
+      "section": "Learning Corner",
+      "headline": "LLM UI smells checklist",
+      "kicker": "Design",
+      "summary": "A checklist for the generic AI look in generated interfaces.",
+      "why_it_matters": "Use it as a review rubric for generated screens.",
+      "why_label": "Why it's worth it",
+      "links": [
+        {
+          "label": "LLM UI smells",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "lc-flow",
+      "section": "Learning Corner",
+      "headline": "Workflow: let an agent audit your page with DevTools",
+      "kicker": "Workflow",
+      "summary": "Connect Chrome DevTools MCP to your coding agent and run its LCP and accessibility skills on a page you shipped.",
+      "why_it_matters": "Real measurements replace guesses.",
+      "why_label": "Why it's worth it",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "op-genui",
+      "section": "Opportunities",
+      "headline": "Generative UI design systems",
+      "summary": "Teams adopting OpenUI need component vocabularies and constraints written for models.",
+      "why_it_matters": "Few designers do this yet.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "OpenUI",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "op-trust",
+      "section": "Opportunities",
+      "headline": "Agent approval and audit UX",
+      "summary": "Governed agents on Bedrock and local agents like OpenWorker all need permission, undo and log screens.",
+      "why_it_matters": "Enterprise buyers pay for trust.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "OpenWorker",
+          "url": "https://github.com/andrewyng/openworker"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "op-qa",
+      "section": "Opportunities",
+      "headline": "Agent-driven design QA",
+      "summary": "Pair DevTools MCP skills with a design checklist to automate a11y and performance reviews.",
+      "why_it_matters": "Offer it as a service to small teams.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Run an accessibility and LCP audit with Chrome DevTools MCP",
+      "kicker": "25 minutes",
+      "summary": "Let an agent audit one live page with real browser data.",
+      "why_it_matters": "You see what an agent can verify on its own.",
+      "why_label": "Why now",
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "Add [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) to your coding agent using the README setup."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Ask the agent to trace one page and report LCP and accessibility issues."
+        },
+        {
+          "label": "Step 3 (7 min)",
+          "text": "Fix the top issue and re-run to compare."
+        }
+      ],
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-10"
+    }
+  ],
+  "dont_miss": [
+    "Read how [OpenUI](https://github.com/thesysdev/openui) constrains model output to your components.",
+    "Point [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) at one of your pages.",
+    "Review [OpenWorker](https://github.com/andrewyng/openworker) approval flows before designing agent permissions."
+  ],
+  "footnote": "Sourced from web search results and fetched GitHub pages on Dec 10, 2026. Product Hunt, X, Reddit and several news sites were not reachable, no dated Figma or Cursor announcement was found, no video was verified, and Dec 9 Gemini agent details and star counts come from secondary digests."
+}
