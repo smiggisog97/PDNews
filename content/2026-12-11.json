@@ -1,0 +1,596 @@
+{
+  "date": "2026-12-11",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1as-lPbAHaGWBUMnkmAkEKAFB_Yut2SBAgWM20qZMI88/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic raises misalignment risk rating",
+      "summary": "Next pretraining run delayed to January.",
+      "ref": "anthropic-risk"
+    },
+    {
+      "headline": "Anthropic and OpenAI disclose crypto weaknesses",
+      "summary": "Both accelerate post-quantum migration to H1 2027.",
+      "ref": "crypto-statement"
+    },
+    {
+      "headline": "Gemini agent reportedly adds rival models",
+      "summary": "Model choice becomes an admin setting.",
+      "ref": "gemini-agent"
+    },
+    {
+      "headline": "Figma adds MCP client allowlist",
+      "summary": "Admins control which agents touch the canvas.",
+      "ref": "figma-allowlist"
+    },
+    {
+      "headline": "systomic turns design systems into lint rules",
+      "summary": "Machines enforce tokens in agent-written code.",
+      "ref": "t-systomic"
+    }
+  ],
+  "section_notes": {
+    "Learning Corner": "No video was verified today, so that slot is omitted.",
+    "Social Buzz": "X, Reddit and Product Hunt were not reachable."
+  },
+  "entries": [
+    {
+      "id": "anthropic-risk",
+      "section": "AI Industry News",
+      "headline": "Anthropic raises its misalignment risk rating and delays the next pretraining run to January",
+      "kicker": "Dec 10",
+      "summary": "[Anthropic](https://www.anthropic.com) updated its August Risk Report. Catastrophic misalignment risk moves from \"very low\" to \"low\" because its best current model is more capable. Automated AI R&D risk moves from \"low\" to \"uncertain\", mainly over whether frontier security can stop well-resourced actors from stealing model weights. Pretraining for the next frontier model is delayed until January, and Anthropic is testing a 14-day wait before new frontier models are used for capabilities research.",
+      "why_it_matters": "A lab is publicly pacing itself and rating its own risk upward. Expect enterprise buyers to ask more security and model-risk questions of every AI vendor.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Keep a second model provider wired in and avoid designs that depend on one vendor's release schedule."
+      },
+      "links": [
+        {
+          "label": "Anthropic risk report update",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "crypto-statement",
+      "section": "AI Industry News",
+      "headline": "Anthropic and OpenAI jointly disclose model-found weaknesses in some internet cryptography",
+      "kicker": "Dec 5",
+      "summary": "In a joint statement, [Anthropic](https://www.anthropic.com) and [OpenAI](https://openai.com) say their researchers separately found weaknesses in the mathematics behind some internet cryptography while testing unreleased models. They say the findings do not affect NIST's post-quantum standards and are not an immediate public threat. Both reported to the US government, restricted access to the findings, and are accelerating their own post-quantum migrations to the first half of 2027.",
+      "why_it_matters": "Two rival labs coordinating a disclosure is rare, and it shows frontier models now find real security flaws. Cryptography dependencies in your product are worth a quick inventory.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "List where your product relies on TLS, signing or stored secrets, and check your vendors' post-quantum plans."
+      },
+      "links": [
+        {
+          "label": "Joint statement on cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "gemini-agent",
+      "section": "AI Industry News",
+      "headline": "Google's Gemini agent reportedly adds OpenAI and Anthropic models",
+      "kicker": "Dec 9",
+      "summary": "Axios-sourced reports on Dec 9 say [Google](https://about.google) will let its Gemini agent run [Anthropic](https://www.anthropic.com) models, already supported, and [OpenAI](https://openai.com) models next, with a preview phase due next week. These details come from secondary outlets, not a Google post.",
+      "why_it_matters": "A platform owner routing work to rival models turns model choice into an admin setting.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Design agent flows where the user can see and switch which model did the work."
+      },
+      "links": [
+        {
+          "label": "Gemini agent report (Crypto Briefing)",
+          "url": "https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/"
+        },
+        {
+          "label": "Gemini agent (9to5Google)",
+          "url": "https://9to5google.com/2026/10/08/gemini-agent/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "figma-allowlist",
+      "section": "Product Design & UX",
+      "headline": "Figma lets admins allowlist approved OAuth apps, including MCP clients",
+      "kicker": "Dec 8",
+      "summary": "[Figma](https://www.figma.com) release notes dated Dec 8 add an admin allowlist of approved OAuth apps, covering MCP clients such as [Cursor](https://cursor.com) and [Claude Code](https://claude.com/product/claude-code). It rolls out to Organization and Enterprise plans over the coming days. The same notes add one-click object selection on the macOS desktop app only.",
+      "why_it_matters": "Agents with write access to the canvas now need the same governance as any other integration. Teams can allow the tools they trust and block the rest.",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "If you run a Figma org, check with your admin which MCP clients are on the list before your agent workflow breaks."
+      },
+      "links": [
+        {
+          "label": "Figma release notes (Releasebot)",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "t-uim",
+      "section": "New AI Tools",
+      "headline": "ui-moments",
+      "kicker": "New repo",
+      "summary": "Hands-on gallery of interactive UI and motion designs you can open and read the code for.",
+      "why_it_matters": "A reference library for interaction details you would otherwise rebuild from screenshots.",
+      "audience": "Product designers and design engineers prototyping motion.",
+      "links": [
+        {
+          "label": "ui-moments",
+          "url": "https://github.com/guanmo-ai/ui-moments"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "t-systomic",
+      "section": "New AI Tools",
+      "headline": "systomic",
+      "kicker": "New repo",
+      "summary": "Oxlint rules that turn your design system into fixed lint rules.",
+      "why_it_matters": "Off-system colors and spacing get caught in code review by a machine, including code written by agents.",
+      "audience": "Design system teams and front-end engineers.",
+      "links": [
+        {
+          "label": "systomic",
+          "url": "https://github.com/iduuck/systomic"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "t-sculta",
+      "section": "New AI Tools",
+      "headline": "sculta",
+      "kicker": "New repo",
+      "summary": "Pure-Rust 3D modeling engine for AI agents with B-rep modeling, a CLI and an MCP server, pitched as an alternative to headless Blender.",
+      "why_it_matters": "Gives agents a small, scriptable way to generate and edit 3D assets.",
+      "audience": "3D, product and motion designers experimenting with agents.",
+      "links": [
+        {
+          "label": "sculta",
+          "url": "https://github.com/wrong-nebula/sculta"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "t-nanolize",
+      "section": "New AI Tools",
+      "headline": "nanolize",
+      "kicker": "New repo",
+      "summary": "NVIDIA Labs tool that shrinks a repository to a nano version with half the code while preserving selected behaviors.",
+      "why_it_matters": "A fast way to cut a bloated prototype down to the part you can reason about.",
+      "audience": "Engineers and design engineers cleaning up agent-built prototypes.",
+      "links": [
+        {
+          "label": "nanolize",
+          "url": "https://github.com/NVlabs/nanolize"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "t-openbot",
+      "section": "New AI Tools",
+      "headline": "openbot",
+      "kicker": "Trending",
+      "summary": "Local-first desktop workspace for persistent AI teammates running Codex, Claude and Grok, with task queues, shared files and browser control.",
+      "why_it_matters": "A look at how a multi-agent workspace organizes tasks and handoffs.",
+      "audience": "Anyone designing or running multi-agent workflows.",
+      "links": [
+        {
+          "label": "openbot",
+          "url": "https://github.com/nightly-labs/openbot"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "tr-governance",
+      "section": "Trends to Watch",
+      "headline": "Agent access is becoming an admin control",
+      "summary": "[Figma](https://www.figma.com) now lets admins allowlist MCP clients, and [Anthropic](https://www.anthropic.com) and [OpenAI](https://openai.com) added safeguards against models helping attack cryptography. Access to powerful tools is being gated at the org level.",
+      "why_it_matters": "Teams that cannot show who can run which agent will lose enterprise deals.",
+      "why_label": "Why it matters",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Study permission screens, audit logs and approval prompts in agent products."
+      },
+      "links": [
+        {
+          "label": "Figma release notes (Releasebot)",
+          "url": "https://releasebot.io/updates/figma"
+        },
+        {
+          "label": "Joint statement on cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "tr-multimodel",
+      "section": "Trends to Watch",
+      "headline": "Multi-model routing inside one agent",
+      "summary": "[Google](https://about.google) reportedly routing work to Claude and OpenAI models inside Gemini agent follows the same pattern.",
+      "why_it_matters": "Users will care about outcomes and cost, not which model produced them.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Design model-selection and fallback states, including how errors read when a model changes mid-task."
+      },
+      "links": [
+        {
+          "label": "Gemini agent report (Crypto Briefing)",
+          "url": "https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "tr-lint",
+      "section": "Trends to Watch",
+      "headline": "Design systems are moving into the linter",
+      "summary": "[systomic](https://github.com/iduuck/systomic) encodes a design system as Oxlint rules, so violations fail in CI instead of in a Figma review.",
+      "why_it_matters": "Agents write a growing share of UI code, and a rule engine scales better than a reviewer.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Practice writing your tokens and spacing scale as machine-checkable rules."
+      },
+      "links": [
+        {
+          "label": "systomic",
+          "url": "https://github.com/iduuck/systomic"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "in-uim",
+      "section": "Product Design Inspiration",
+      "headline": "ui-moments: interaction details as a catalog",
+      "summary": "[ui-moments](https://github.com/guanmo-ai/ui-moments) presents motion designs as small, openable pieces instead of long case studies.",
+      "why_it_matters": "Each piece isolates one interaction, so you can judge timing and easing without product noise.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "ui-moments",
+          "url": "https://github.com/guanmo-ai/ui-moments"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "in-systomic",
+      "section": "Product Design Inspiration",
+      "headline": "systomic: the design system as enforcement",
+      "summary": "[systomic](https://github.com/iduuck/systomic) turns tokens into rules that fail at lint time.",
+      "why_it_matters": "A design system that blocks bad output beats one that only documents good output.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "systomic",
+          "url": "https://github.com/iduuck/systomic"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "in-figma",
+      "section": "Product Design Inspiration",
+      "headline": "Figma: governance as a settings pattern",
+      "summary": "[Figma](https://www.figma.com) frames agent access as an admin allowlist, a familiar pattern for approving OAuth apps.",
+      "why_it_matters": "It makes a new, risky capability feel routine by reusing a pattern admins already understand.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Figma release notes (Releasebot)",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "gh-sculta",
+      "section": "GitHub & Open Source",
+      "headline": "wrong-nebula/sculta",
+      "kicker": "Trending",
+      "summary": "3D modeling engine for agents in about 1.2 MB of Rust, with a CLI and an MCP server.",
+      "why_it_matters": "Agent-callable creative tools are small, fast and scriptable, which suits MCP.",
+      "links": [
+        {
+          "label": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "gh-nanolize",
+      "section": "GitHub & Open Source",
+      "headline": "NVlabs/nanolize",
+      "kicker": "Trending",
+      "summary": "[NVIDIA Labs](https://github.com/NVlabs) project to shrink any repository to a nano version while preserving selected behaviors.",
+      "why_it_matters": "Agent-generated code bloats fast, and this targets that problem directly.",
+      "links": [
+        {
+          "label": "NVlabs/nanolize",
+          "url": "https://github.com/NVlabs/nanolize"
+        }
+      ],
+      "image_url": "https://avatars.githubusercontent.com/u/2695301?s=280&v=4",
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "gh-cct",
+      "section": "GitHub & Open Source",
+      "headline": "davila7/claude-code-templates",
+      "kicker": "Active",
+      "summary": "Open registry and CLI for [Claude Code](https://claude.com/product/claude-code) components: agents, commands, skills, hooks, MCPs and settings.",
+      "why_it_matters": "A shared catalog is how agent setups get reused across teams.",
+      "links": [
+        {
+          "label": "davila7/claude-code-templates",
+          "url": "https://github.com/davila7/claude-code-templates"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "gh-openbot",
+      "section": "GitHub & Open Source",
+      "headline": "nightly-labs/openbot",
+      "kicker": "Active",
+      "summary": "Local-first workspace for persistent AI teammates with dedicated workspaces, task queues and agent-to-agent collaboration.",
+      "why_it_matters": "It shows a concrete UI model for supervising several agents at once.",
+      "links": [
+        {
+          "label": "nightly-labs/openbot",
+          "url": "https://github.com/nightly-labs/openbot"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "gh-designs",
+      "section": "GitHub & Open Source",
+      "headline": "designs-here/designs.here",
+      "kicker": "New",
+      "summary": "Interface designs for React, HTML and Figma, free to use.",
+      "why_it_matters": "Starting points you can adapt instead of a blank canvas.",
+      "links": [
+        {
+          "label": "designs-here/designs.here",
+          "url": "https://github.com/designs-here/designs.here"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "buzz",
+      "section": "Social Buzz",
+      "headline": "Show HN: Vet, a tool to stop coding agents making mistakes",
+      "kicker": "Hacker News",
+      "summary": "A Show HN listing from [Imbue](https://imbue.com) shows Vet, aimed at catching coding-agent errors, at 16 points and 4 comments when seen. Counts were low and the post date was not confirmed.",
+      "why_it_matters": "Agent guardrails keep surfacing as the practical gap in coding-agent workflows.",
+      "links": [
+        {
+          "label": "Show HN listing",
+          "url": "https://news.ycombinator.com/show?p=2"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "lc-art",
+      "section": "Learning Corner",
+      "headline": "Article: Anthropic risk report update",
+      "kicker": "10 minutes",
+      "summary": "Read [Anthropic's](https://www.anthropic.com) update on its risk ratings and pacing decisions.",
+      "why_it_matters": "A primary-source view of how a frontier lab reasons about its own risk.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "Risk report update",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "lc-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: claude-code-templates",
+      "kicker": "30 minutes",
+      "summary": "Browse [claude-code-templates](https://github.com/davila7/claude-code-templates) for ready-made agents, skills and hooks.",
+      "why_it_matters": "Reading others' setups is the fastest way to improve your own.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "claude-code-templates",
+          "url": "https://github.com/davila7/claude-code-templates"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "lc-design",
+      "section": "Learning Corner",
+      "headline": "Design resource: designs.here",
+      "kicker": "15 minutes",
+      "summary": "Open [designs.here](https://github.com/designs-here/designs.here) and study how its interface designs are structured.",
+      "why_it_matters": "Good for seeing production-ready patterns in React, HTML and Figma side by side.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "designs.here",
+          "url": "https://github.com/designs-here/designs.here"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "lc-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: turn your tokens into lint rules",
+      "kicker": "Workflow",
+      "summary": "Use [systomic](https://github.com/iduuck/systomic) to express three tokens as rules, then ask a coding agent to build a screen and see what fails.",
+      "why_it_matters": "You find out how well your system survives agent-written code.",
+      "why_label": "Why it's worth the time",
+      "links": [
+        {
+          "label": "systomic",
+          "url": "https://github.com/iduuck/systomic"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "op-lint",
+      "section": "Opportunities",
+      "headline": "Design system engineering for agents",
+      "summary": "Teams need people who can express a design system as rules, tokens and checks that agents obey.",
+      "why_it_matters": "Pairs design judgment with enough code to ship it. Start with [systomic](https://github.com/iduuck/systomic).",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "systomic",
+          "url": "https://github.com/iduuck/systomic"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "op-gov",
+      "section": "Opportunities",
+      "headline": "Agent permission and audit UX",
+      "summary": "[Figma](https://www.figma.com) shipping an MCP allowlist shows demand for approval and audit screens across tools.",
+      "why_it_matters": "Few designers specialize in this yet.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "Figma release notes (Releasebot)",
+          "url": "https://releasebot.io/updates/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "op-multi",
+      "section": "Opportunities",
+      "headline": "Multi-model product experience",
+      "summary": "As [Google](https://about.google) and others route across vendors, products need clear model-choice and fallback UX.",
+      "why_it_matters": "Design the states nobody has drawn yet.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "Gemini agent report (Crypto Briefing)",
+          "url": "https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Encode three design tokens as lint rules with systomic",
+      "kicker": "25 minutes",
+      "summary": "Turn part of your design system into rules and test them with an agent.",
+      "why_it_matters": "You see what a design system looks like when a machine enforces it.",
+      "why_label": "Why now",
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "Clone [systomic](https://github.com/iduuck/systomic) into a scratch project and follow its README to enable the rules."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Define three tokens, such as a spacing scale, a primary color and a radius, as rules."
+        },
+        {
+          "label": "Step 3 (7 min)",
+          "text": "Ask your coding agent to build one screen and note which rules fire."
+        }
+      ],
+      "links": [
+        {
+          "label": "systomic",
+          "url": "https://github.com/iduuck/systomic"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-11"
+    }
+  ],
+  "dont_miss": [
+    "Read [Anthropic's risk report update](https://www.anthropic.com/news/risk-report-updates) and note what changes for vendor planning.",
+    "Ask your [Figma](https://www.figma.com) admin which MCP clients are on the allowlist.",
+    "Try [systomic](https://github.com/iduuck/systomic) on one design token."
+  ],
+  "footnote": "Sourced from Anthropic's news pages, Google, Figma and Hacker News search results, and GitHub search metadata on Dec 11, 2026. OpenAI, Cursor, Figma and several news sites were not reachable, no dated Cursor or Lovable announcement was found, no video was verified, the Dec 9 Gemini agent and Dec 8 Figma details come from secondary digests, and repo descriptions come from GitHub search results."
+}
