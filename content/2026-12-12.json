@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-12",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1WcghZydMINi9_zjyVhJM1uOQJX3gbpG1UuCjibkJUSU/edit",
+  "highlights": [
+    {
+      "headline": "Claude Duet leaves research preview",
+      "summary": "Proactive agent, no waitlist in 150+ countries.",
+      "ref": "claude-duet"
+    },
+    {
+      "headline": "Gemini agent adds rival models",
+      "summary": "Claude now, OpenAI preview week of Dec 14.",
+      "ref": "gemini-multimodel"
+    },
+    {
+      "headline": "Claude Tag generally available in Slack",
+      "summary": "Per-channel permissions, usage billing.",
+      "ref": "claude-tag"
+    },
+    {
+      "headline": "Explore page for shared artifacts",
+      "summary": "Fork a coworker's prototype in plain language.",
+      "ref": "explore-artifacts"
+    },
+    {
+      "headline": "Chrome DevTools MCP trends",
+      "summary": "Agents debug the live browser.",
+      "ref": "t-devtools"
+    }
+  ],
+  "section_notes": {
+    "Learning Corner": "No video was verified today, so that slot is omitted.",
+    "Social Buzz": "X, Reddit, Hacker News and Product Hunt were not reachable. Items come from GitHub trend digests."
+  },
+  "entries": [
+    {
+      "id": "claude-duet",
+      "section": "AI Industry News",
+      "headline": "Claude Duet leaves research preview as a proactive work agent",
+      "kicker": "Dec 10",
+      "summary": "[Anthropic](https://www.anthropic.com) lifted the waitlist on [Claude Duet](https://claude.ai/duet), a standalone agent that checks your email and calendar, picks up tasks without being asked, and prepares drafts for your approval. It runs on Claude Opus 5.5, has its own cloud computer and browser, sends a morning brief with priorities and meeting prep, and connects to more than 15,000 connectors and plugins. Approval prompts for email, calendar and document work dropped by about a third, and you can set standing rules (payments and deletions still need approval). It is not yet available in the EEA, UK or Switzerland.",
+      "why_it_matters": "The assistant model shifts from answering prompts to owning objectives. Watching its browser and taking over at any time is the interaction pattern other agent products will be measured against.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Design the review step, not just the prompt box: approvals, standing rules and takeover are now core UI."
+      },
+      "links": [
+        {
+          "label": "Claude Duet announcement",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "label": "Claude Duet",
+          "url": "https://claude.ai/duet"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "gemini-multimodel",
+      "section": "AI Industry News",
+      "headline": "Google's Gemini enterprise agent will run OpenAI and Anthropic models",
+      "kicker": "Dec 9",
+      "summary": "[Google](https://about.google) is opening its [Gemini](https://gemini.google.com) enterprise agent platform to rival models. Anthropic's Claude Opus 5.5 and Sonnet 5.5 are selectable now, and [OpenAI](https://openai.com) models enter preview the week of Dec 14. Google also launched Gemini \"minis\", specialist coworker agents reachable from Google Chat, Gmail and @mentions in Google Docs comments. Rollout dates differ between reports.",
+      "why_it_matters": "A hyperscaler treating its own model as one option among several makes model choice an admin setting. The product layer, not the model, becomes the differentiator.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Keep prompts, evals and UI free of model-specific assumptions so a swap is a config change."
+      },
+      "links": [
+        {
+          "label": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+          "url": "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "claude-tag",
+      "section": "AI Industry News",
+      "headline": "Claude Tag is generally available in Slack",
+      "kicker": "Dec 8",
+      "summary": "[Anthropic](https://www.anthropic.com) moved Claude Tag to general availability in [Slack](https://slack.com). Teams can @mention Claude or let it monitor a channel to triage and investigate work. Claude starts with no external access, admins choose which channels get each connector, and channel work is billed by usage with no per-seat fee. Carvana reported a 56% drop in alert volume in one channel. Available on Team and Enterprise plans.",
+      "why_it_matters": "Agents are moving into the places teams already talk. Scoped, per-channel permissions are a practical template for safe rollout.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Ship agent permissions as an admin surface from day one, scoped to the place the work happens."
+      },
+      "links": [
+        {
+          "label": "Claude Tag generally available in Slack",
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "async-tools",
+      "section": "AI Industry News",
+      "headline": "Managed Agents gain async tools so Claude keeps working while tools run",
+      "kicker": "Dec 9",
+      "summary": "[Anthropic](https://www.anthropic.com) released async tools in public beta for Claude Managed Agents. Claude and its subagents can continue other work while a tool call is pending, and can still respond to your messages in the meantime. It requires Claude Opus 4.8 or newer and is enabled when you create a session.",
+      "why_it_matters": "Long tool calls stop blocking the whole agent, which makes long-running agents feel responsive instead of frozen.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Design status and progress UI for parallel work, since the agent can now be doing several things at once."
+      },
+      "links": [
+        {
+          "label": "Async tools for Managed Agents",
+          "url": "https://claude.com/resources/articles/async-tools"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/async-tools/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "explore-artifacts",
+      "section": "Product Design & UX",
+      "headline": "Claude adds an Explore page for artifacts coworkers share",
+      "kicker": "Dec 9",
+      "summary": "[Anthropic](https://www.anthropic.com) launched Explore (beta) in [Claude](https://claude.ai). Team and Enterprise users get a page of artifacts their coworkers shared, and \"Make your own\" creates a private copy you can change by describing edits. A public page lets anyone browse featured artifacts without logging in. Creators opt in with \"Show on Explore\", and admins can feature or remove items.",
+      "why_it_matters": "Prototypes, dashboards and calculators become a shared team library that anyone can fork. Copies can include original files and saved data, so check contents before sharing.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Explore artifacts announcement",
+          "url": "https://claude.com/resources/articles/explore-artifacts"
+        },
+        {
+          "label": "Explore",
+          "url": "https://claude.ai/explore"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "cursor-multiplayer",
+      "section": "Product Design & UX",
+      "headline": "Cursor Cloud Agents become multiplayer by default",
+      "kicker": "Dec 7",
+      "summary": "[Cursor](https://cursor.com) updated Cloud Agents so they run in multiplayer mode by default across Slack, Teams, Linear, GitHub and Jira. They no longer pull in personal secrets, files or skills.",
+      "why_it_matters": "Design and engineering can hand work to the same agent from the tools they already use, and the no-personal-secrets default lowers the risk of shared agent runs.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Cursor changelog",
+          "url": "https://cursor.com/changelog"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "t-duet",
+      "section": "New AI Tools",
+      "headline": "Claude Duet",
+      "kicker": "Dec 10",
+      "summary": "A proactive agent app with its own cloud computer and browser. It reads your connected tools, prepares drafts, and sends a daily brief. Apps for iOS, Android, Mac and web.",
+      "why_it_matters": "Best current example of an agent you supervise instead of prompt.",
+      "audience": "Designers and PMs with heavy email and calendar load. Included in Pro, Max, Ultra and Team.",
+      "links": [
+        {
+          "label": "Claude Duet",
+          "url": "https://claude.ai/duet"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "t-openworker",
+      "section": "New AI Tools",
+      "headline": "OpenWorker",
+      "kicker": "Open beta",
+      "summary": "An open-source AI coworker desktop app from [Andrew Ng's team](https://github.com/andrewyng/openworker) with a harness SDK. It connects to GitHub, Slack and email, schedules recurring tasks, requires approvals by default, and logs every tool call. MIT license, local-first.",
+      "why_it_matters": "A governed, local alternative to hosted coworker agents, with model choice including local models.",
+      "audience": "Teams that want an auditable agent they control.",
+      "links": [
+        {
+          "label": "OpenWorker on GitHub",
+          "url": "https://github.com/andrewyng/openworker"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "t-devtools",
+      "section": "New AI Tools",
+      "headline": "Chrome DevTools MCP",
+      "kicker": "Trending",
+      "summary": "The official [Chrome DevTools](https://developer.chrome.com/docs/devtools) server for coding agents. It lets an agent inspect and debug a live Chrome session, as an MCP server or CLI. Apache-2.0.",
+      "why_it_matters": "Lets an agent see the real rendered page, which closes the loop on UI bugs and performance.",
+      "audience": "Design engineers and front-end developers using Claude Code or Cursor.",
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 9,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "t-icm",
+      "section": "New AI Tools",
+      "headline": "icm-architect",
+      "kicker": "Trending",
+      "summary": "An agent skill that turns a process or idea into a workspace where folder structure is the agent's architecture. Follows the open Agent Skills format, so it works with Codex, Gemini CLI, Claude Code and Cursor. MIT license.",
+      "why_it_matters": "A lightweight way to organize agent work without a framework.",
+      "audience": "Anyone building repeatable agent workflows.",
+      "links": [
+        {
+          "label": "icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "t-ctxmode",
+      "section": "New AI Tools",
+      "headline": "Context Mode",
+      "kicker": "Trending",
+      "summary": "A local plugin that keeps large tool output out of an agent's context window. It sandboxes commands, stores full output in local SQLite, and lets the agent search it later. The author's own benchmark reports 99.4% median output kept out of context. Elastic License 2.0.",
+      "why_it_matters": "Cuts context bloat in long coding sessions. Benchmark is self-reported.",
+      "audience": "Heavy users of Claude Code, Codex or Gemini CLI.",
+      "links": [
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "t-copilotkit",
+      "section": "New AI Tools",
+      "headline": "CopilotKit",
+      "kicker": "Trending",
+      "summary": "An open-source frontend stack for agents: chat, generative UI, shared state and human-in-the-loop approvals for React, Angular, Vue and more. Its team created the AG-UI protocol. MIT license.",
+      "why_it_matters": "Ready-made patterns for the agent UI problems designers now face.",
+      "audience": "Designers and engineers building agent interfaces.",
+      "links": [
+        {
+          "label": "CopilotKit",
+          "url": "https://github.com/CopilotKit/CopilotKit"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "tr-proactive",
+      "section": "Trends to Watch",
+      "headline": "Agents that start work without a prompt",
+      "kicker": "Trend",
+      "summary": "Claude Duet and Claude Tag both act on context instead of waiting for a command. Duet sends a morning brief and drafts replies. Tag begins about four in five incident investigations without being tagged.",
+      "why_it_matters": "The interface shifts from input to supervision. Approval design, standing rules and audit trails become the main UX surface.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Study approval flows, permission scoping and undo patterns for agents."
+      },
+      "links": [
+        {
+          "label": "Claude Duet",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "label": "Claude Tag",
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "tr-multimodel",
+      "section": "Trends to Watch",
+      "headline": "Platforms turn model choice into a setting",
+      "kicker": "Trend",
+      "summary": "Google's Gemini enterprise agent will offer Claude and OpenAI models. [CopilotKit](https://github.com/CopilotKit/CopilotKit) and its AG-UI protocol, adopted by Google, Microsoft and AWS, show the same move at the interface layer.",
+      "why_it_matters": "When the model is swappable, the value sits in context, UI and workflow design.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Learn protocols (MCP, AG-UI) rather than one vendor's SDK."
+      },
+      "links": [
+        {
+          "label": "Gemini agent report",
+          "url": "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "tr-context",
+      "section": "Trends to Watch",
+      "headline": "Context compression becomes its own tool category",
+      "kicker": "Trend",
+      "summary": "[Headroom](https://github.com/headroomlabs-ai/headroom) compresses tool output, logs and RAG chunks before they reach the model, and [Context Mode](https://github.com/mksglu/context-mode) sandboxes large output. Both target the same cost and quality problem in long agent sessions.",
+      "why_it_matters": "Long agent runs are limited by context, not just model quality. Cleaner inputs mean cheaper and more reliable agents.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Measure what your agent actually sends to the model before blaming the model."
+      },
+      "links": [
+        {
+          "label": "Headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        },
+        {
+          "label": "Context Mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "in-duet",
+      "section": "Product Design Inspiration",
+      "headline": "Claude Duet: a visible browser you can take over",
+      "summary": "[Claude Duet](https://claude.ai/duet) shows the agent's remote browser live, keeps a Tasks tab of in-progress and past work, and lets you step in at any moment.",
+      "why_it_matters": "Trust comes from visibility and control. You see what the agent does and can interrupt without losing context.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Claude Duet",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "in-explore",
+      "section": "Product Design Inspiration",
+      "headline": "Explore: \"Make your own\" turns inspiration into a private copy",
+      "summary": "[Claude Explore](https://claude.ai/explore) lets you open a coworker's artifact, use it as is, or fork it and describe changes in plain language.",
+      "why_it_matters": "Browsing and remixing sit in one flow, so a finished example is also a starting point.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Explore artifacts",
+          "url": "https://claude.com/resources/articles/explore-artifacts"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "in-tag",
+      "section": "Product Design Inspiration",
+      "headline": "Claude Tag: permissions scoped per channel",
+      "summary": "[Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) starts with zero external access, and admins grant each connector to specific channels. Actions with a member's accounts are logged under that member.",
+      "why_it_matters": "Least-privilege defaults plus clear attribution make an agent safe to invite into a team space.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Claude Tag",
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "gh-openworker",
+      "section": "GitHub & Open Source",
+      "headline": "andrewyng/openworker",
+      "summary": "Open-source AI coworker desktop app and agent harness SDK (MIT). About 23.2k stars at time of reading.",
+      "why_it_matters": "Approval-by-default, full tool-call logs and local model support make it a credible governed agent base.",
+      "links": [
+        {
+          "label": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "gh-devtools",
+      "section": "GitHub & Open Source",
+      "headline": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "Chrome DevTools for coding agents, as MCP server or CLI (Apache-2.0). About 63.4k stars.",
+      "why_it_matters": "First-party browser tooling is the trend: agents debugging real pages instead of guessing from code.",
+      "links": [
+        {
+          "label": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "gh-icm",
+      "section": "GitHub & Open Source",
+      "headline": "RinDig/icm-architect",
+      "summary": "Agent skill that makes folder structure the agent's architecture (MIT). About 11.3k stars, reported at 2,723 in a single day by one trend digest.",
+      "why_it_matters": "Fast adoption shows demand for simple, framework-free agent organization.",
+      "links": [
+        {
+          "label": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "gh-ctx",
+      "section": "GitHub & Open Source",
+      "headline": "mksglu/context-mode",
+      "summary": "Local plugin for 11 coding agents that keeps big tool output out of context (Elastic License 2.0, source-available). About 36.9k stars.",
+      "why_it_matters": "Context bloat is a daily pain for coding agents. Benchmark numbers are the author's own.",
+      "links": [
+        {
+          "label": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "gh-headroom",
+      "section": "GitHub & Open Source",
+      "headline": "headroomlabs-ai/headroom",
+      "summary": "Compression for tool outputs, logs, files and RAG chunks, as library, proxy or MCP server (Apache-2.0). About 81.9k stars. README reports 21 to 57% fewer input tokens in agent scenarios.",
+      "why_it_matters": "Savings are largest on JSON and logs and small on prose, so check fit before adopting.",
+      "links": [
+        {
+          "label": "headroomlabs-ai/headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "buzz",
+      "section": "Social Buzz",
+      "headline": "What the agent community is starring",
+      "kicker": "GitHub trend digest",
+      "summary": "Daily open-source digests ([agents-radar, Dec 11](https://github.com/kouweizhu/agents-radar/issues/1330)) put agent memory, context compression and agent frontends at the top: [mem0](https://github.com/mem0ai/mem0), [headroom](https://github.com/headroomlabs-ai/headroom) and [CopilotKit](https://github.com/CopilotKit/CopilotKit). Star counts in those digests are auto-generated and partly unreliable.",
+      "why_it_matters": "Attention is moving from new models to the plumbing that makes agents cheap, remembered and usable.",
+      "links": [
+        {
+          "label": "agents-radar digest, Dec 11",
+          "url": "https://github.com/kouweizhu/agents-radar/issues/1330"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "lc-art",
+      "section": "Learning Corner",
+      "headline": "Async tools in Claude Managed Agents",
+      "kicker": "Article",
+      "summary": "Short explainer of how agents keep working during long tool calls, with the platform availability caveats.",
+      "why_it_matters": "Understanding parallel agent work helps you design honest progress states.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "How pending tool calls and subagents change what status UI must show."
+      },
+      "links": [
+        {
+          "label": "Async tools",
+          "url": "https://claude.com/resources/articles/async-tools"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/async-tools/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "lc-gh",
+      "section": "Learning Corner",
+      "headline": "CopilotKit and the AG-UI protocol",
+      "kicker": "GitHub project",
+      "summary": "Open-source stack for chat, generative UI, shared state and approvals, plus the event protocol behind it.",
+      "why_it_matters": "A concrete catalogue of agent UI patterns you can read as code.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read how human-in-the-loop approval is modeled as events."
+      },
+      "links": [
+        {
+          "label": "CopilotKit",
+          "url": "https://github.com/CopilotKit/CopilotKit"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "lc-design",
+      "section": "Learning Corner",
+      "headline": "Claude Explore public page",
+      "kicker": "Design resource",
+      "summary": "A browsable gallery of featured artifacts built by describing them to Claude.",
+      "why_it_matters": "A quick look at what prompt-built interfaces look like, and how far they go before needing a designer.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Note which interaction patterns repeat across featured artifacts."
+      },
+      "links": [
+        {
+          "label": "Claude Explore",
+          "url": "https://claude.ai/explore"
+        }
+      ],
+      "image_url": "https://claude.ai/images/claude_ogimage.png",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "lc-flow",
+      "section": "Learning Corner",
+      "headline": "Let an agent debug your live UI",
+      "kicker": "AI workflow",
+      "summary": "Connect [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) to your coding agent and ask it to inspect a page for layout shifts, console errors and slow requests.",
+      "why_it_matters": "Replaces screenshot ping-pong with the agent reading the real page.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write the check as a reusable prompt."
+      },
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "op-approval",
+      "section": "Opportunities",
+      "headline": "Agent approval and oversight UX",
+      "kicker": "Role",
+      "summary": "[Claude Duet](https://claude.ai/duet) and [Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) both depend on approvals, standing rules and audit trails. Few teams have strong patterns yet.",
+      "why_it_matters": "Product designers who can specify these flows are scarce and needed.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "Claude Duet",
+          "url": "https://claude.ai/duet"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "op-multimodel",
+      "section": "Opportunities",
+      "headline": "Model-agnostic product design",
+      "kicker": "Role",
+      "summary": "With [Google's agent](https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html) offering Claude and OpenAI models, products need model pickers, cost cues and consistent behavior across models.",
+      "why_it_matters": "Design systems that survive a model swap are a real differentiator.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "Gemini agent report",
+          "url": "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "op-internal",
+      "section": "Opportunities",
+      "headline": "Internal tool libraries",
+      "kicker": "Role",
+      "summary": "[Explore](https://claude.ai/explore) shows teams sharing prompt-built tools. Someone has to curate, style and govern them.",
+      "why_it_matters": "Design leads can own quality and consistency for team-made tools.",
+      "why_label": "Why now",
+      "links": [
+        {
+          "label": "Explore artifacts",
+          "url": "https://claude.com/resources/articles/explore-artifacts"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Have an agent audit one live page with Chrome DevTools MCP",
+      "kicker": "25 minutes",
+      "summary": "Install [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) in your coding agent and audit one real page of your product.",
+      "why_it_matters": "You learn how much of a UI review an agent can now do from the real browser.",
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "Follow the README to add the MCP server to your coding agent."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Ask it to open one page, list console errors, layout shifts and the three slowest requests."
+        },
+        {
+          "label": "Step 3 (7 min)",
+          "text": "Compare against your own review and note what it missed."
+        }
+      ],
+      "links": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-12"
+    }
+  ],
+  "dont_miss": [
+    "Try [Claude Duet](https://claude.ai/duet)'s morning brief and study its approval and takeover design.",
+    "Plan for model choice as a setting: [Google](https://about.google)'s Gemini agent will host [Claude](https://claude.ai) and [OpenAI](https://openai.com) models.",
+    "Run the 25 minute [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) experiment on one real page."
+  ],
+  "footnote": "Sourced from Anthropic's Claude blog and articles, GitHub repository pages and trend digests, and search-result summaries on Dec 12, 2026. OpenAI, Google, Cursor, Hacker News, X, Reddit and Product Hunt pages were not directly reachable, so the Gemini agent and Cursor details come from secondary reports and search snippets, no video was verified, and repo star counts are as read on the page and may have changed."
+}
