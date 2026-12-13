@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-13",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1-c_93-A7LtA15RIOnzAaouU7mC8yol_yJkxLpuoEBD4/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic raises misalignment risk rating",
+      "summary": "Slows its next pretraining run to January.",
+      "ref": "risk-update"
+    },
+    {
+      "headline": "Anthropic and OpenAI report crypto weaknesses",
+      "summary": "Both move to post-quantum by H1 2027.",
+      "ref": "crypto-statement"
+    },
+    {
+      "headline": "Security checklist for the agent era",
+      "summary": "Patch in 24 hours, passkeys, read-only logs.",
+      "ref": "defenders"
+    },
+    {
+      "headline": "Multi-agent coordination tested",
+      "summary": "Simple ownership rules lift completion from 20% to 92%+.",
+      "ref": "multi-agent-gov"
+    },
+    {
+      "headline": "Skills trend on GitHub",
+      "summary": "Ponytail and security-audit-skill gain thousands of stars a day.",
+      "ref": "tr-skills"
+    }
+  ],
+  "section_notes": {
+    "AI Industry News": "Yesterday's Claude Duet, Claude Tag, Explore and async tools stories are not repeated.",
+    "Product Design & UX": "Figma, Cursor, Framer and other design-tool sites were not reachable today, so no updates from them are included.",
+    "Social Buzz": "X, Reddit, Hacker News and Product Hunt were not reachable. Items come from GitHub trending.",
+    "Learning Corner": "No video was verified today, so that slot is omitted."
+  },
+  "entries": [
+    {
+      "id": "risk-update",
+      "section": "AI Industry News",
+      "headline": "Anthropic raises its misalignment risk rating and delays its next pretraining run",
+      "kicker": "Dec 10",
+      "summary": "[Anthropic](https://www.anthropic.com) updated its August Risk Report. It now rates catastrophic risk from misalignment as \"low\" (up from \"very low\"), because its best model is more capable and harder to assess. Risk from automated AI research moved from \"low\" to \"uncertain\", largely because no frontier developer's security can yet fully protect model weights from top-tier threat actors. Pretraining of the next frontier model is delayed until January, and a two-week wait before new models are used for capabilities research is being tested.",
+      "why_it_matters": "A lab is publishing a worse number and slowing down, in public. Expect enterprise buyers to start asking every vendor for the same kind of disclosure.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "If your product embeds frontier models, keep a short written risk and fallback note ready for customer reviews."
+      },
+      "links": [
+        {
+          "label": "Risk report updates",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "crypto-statement",
+      "section": "AI Industry News",
+      "headline": "Anthropic and OpenAI report cryptography weaknesses found during model testing",
+      "kicker": "Dec 5",
+      "summary": "Researchers at [Anthropic](https://www.anthropic.com) and [OpenAI](https://openai.com) separately found weaknesses in some underlying cryptographic mathematics while testing unreleased models. The companies say the flaws are old, do not affect NIST's post-quantum standards, and are not an immediate threat. Both told the US government, and both are moving their own systems to post-quantum cryptography by the first half of 2027.",
+      "why_it_matters": "Frontier models are now finding problems in foundations, not just app bugs. The practical signal for product teams is the 2027 post-quantum timeline.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Inventory where your product stores long-lived encrypted data and ask vendors for their post-quantum plan."
+      },
+      "links": [
+        {
+          "label": "Joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "defenders",
+      "section": "AI Industry News",
+      "headline": "Anthropic's security guide: patch in 24 hours, passkeys, read-only logs for agents",
+      "kicker": "Dec 11",
+      "summary": "A new [Claude](https://claude.com) article from Anthropic's security team argues defenders hold the long-term edge. Its first steps: remove forgotten internet-facing systems, patch exposed systems within 24 hours with tested rollback, require phishing-resistant authentication such as passkeys, audit third-party app permissions, and centralize tamper-resistant logs that agents review read-only while treating log contents as untrusted input.",
+      "why_it_matters": "This is a concrete checklist, and the last item matters for agent products: anything an agent reads can carry instructions.",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Passkeys and tight help-desk recovery are UX work. Design recovery flows that are safe, not just easy."
+      },
+      "links": [
+        {
+          "label": "Giving defenders the advantage",
+          "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "multi-agent-gov",
+      "section": "AI Industry News",
+      "headline": "Anthropic tests how groups of agents fail together, and what fixes it",
+      "kicker": "Dec 9",
+      "summary": "[Anthropic](https://www.anthropic.com) studied five classic collective failures in multi-agent systems, four seen internally. Agents hit a shared GitHub rate limit in 23 of 24 hours on one day. In a food-pantry simulation, simple conventions such as first-claim or assigned-owner raised exactly-once task completion from 20% to at least 92%. Money charges and peer sanctions mostly failed. Prescriptive rules worked best.",
+      "why_it_matters": "Teams running several agents on one backlog will hit duplicate work and rule bloat. The fix is boring ownership rules, not clever incentives.",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Give every agent task a single named owner and a cap on how many rules the agents may write for themselves."
+      },
+      "links": [
+        {
+          "label": "Multi-agent governance",
+          "url": "https://www.anthropic.com/research/multi-agent-governance"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "purview",
+      "section": "Product Design & UX",
+      "headline": "Claude Enterprise now respects Microsoft Purview sensitivity labels",
+      "kicker": "Dec 9",
+      "summary": "[Claude](https://claude.com) Enterprise supports [Microsoft](https://www.microsoft.com) Purview sensitivity labels, so label-based data rules carry into Claude work.",
+      "why_it_matters": "Governance is becoming a visible part of the interface. Label state shown next to content is a design problem, not only an admin setting.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "Purview labels in Claude Enterprise",
+          "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "openbot-handoff",
+      "section": "Product Design & UX",
+      "headline": "OpenBot hands control to a person at login and 2FA prompts",
+      "kicker": "GitHub",
+      "summary": "[OpenBot](https://github.com/CopilotKit/OpenBot) from [CopilotKit](https://www.copilotkit.ai) gives each person a computer with a browser. Bots browse and run commands, and pause to hand control to a human when they hit a login or 2FA prompt. Tool permissions use Cedar policies, with approvals and an audit trail.",
+      "why_it_matters": "Handoff at the exact moment an agent cannot proceed is the pattern to copy. It keeps secrets with the person and keeps the agent useful.",
+      "why_label": "Practical value",
+      "links": [
+        {
+          "label": "OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        },
+        {
+          "label": "CopilotKit",
+          "url": "https://www.copilotkit.ai"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "t-openbot",
+      "section": "New AI Tools",
+      "headline": "OpenBot",
+      "summary": "Self-hostable workspace for AI coworkers. Works with [OpenAI](https://openai.com), [Claude](https://claude.ai), [Gemini](https://gemini.google.com) or open models, any agent that speaks the [AG-UI](https://github.com/ag-ui-protocol/ag-ui) protocol, [MCP](https://modelcontextprotocol.io) servers, scheduled routines, SSO and audit trail. MIT template, 15.6k stars.",
+      "why_it_matters": "A full agent workspace you can fork and white-label.",
+      "audience": "Teams prototyping an internal agent workspace. Memory and governance component needs a separate license for Kubernetes.",
+      "links": [
+        {
+          "label": "OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "t-ponytail",
+      "section": "New AI Tools",
+      "headline": "Ponytail",
+      "summary": "A skill that makes a coding agent write less code: it checks whether code is needed, whether the codebase already has it, then builds the minimal version. Never cuts validation, security or accessibility. Install in [Claude Code](https://claude.com/product/claude-code) with `/plugin marketplace add DietrichGebert/ponytail`. The author's own benchmark claims 53% less code (unverified).",
+      "why_it_matters": "Smaller diffs are easier to review, which is the real bottleneck.",
+      "audience": "Anyone shipping with a coding agent. MIT.",
+      "links": [
+        {
+          "label": "Ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://claude.com/product/claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "t-secaudit",
+      "section": "New AI Tools",
+      "headline": "security-audit-skill",
+      "summary": "[Cloudflare](https://www.cloudflare.com)'s agent skill for auditing a codebase, reviewing each change in CI, or running a six-phase workflow where isolated agents try to reproduce findings in a sandbox. Findings are leads, not proof. Works with [Claude Code](https://claude.com/product/claude-code), [Codex](https://openai.com/codex) and [OpenCode](https://opencode.ai).",
+      "why_it_matters": "A ready security pass for prototypes before they reach users.",
+      "audience": "Designers who ship vibe-coded prototypes. Needs Node.js 18+ and git. MIT.",
+      "links": [
+        {
+          "label": "security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        },
+        {
+          "label": "Cloudflare",
+          "url": "https://www.cloudflare.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "t-weave",
+      "section": "New AI Tools",
+      "headline": "Weave Router",
+      "summary": "A proxy that picks a model per request across [Anthropic](https://www.anthropic.com), [OpenAI](https://openai.com) and [Gemini](https://gemini.google.com) APIs. Claims routing under 50ms and 40 to 70% cost cuts (project claims). Self-host with [Docker](https://www.docker.com) and [Postgres](https://www.postgresql.org). Apache-2.0.",
+      "why_it_matters": "Model choice becomes infrastructure rather than a product decision.",
+      "audience": "Teams with a growing model bill.",
+      "links": [
+        {
+          "label": "Weave Router",
+          "url": "https://github.com/weave-os/router"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "t-langbot",
+      "section": "New AI Tools",
+      "headline": "LangBot",
+      "summary": "Platform that puts AI agents into chat apps: [Discord](https://discord.com), [Telegram](https://telegram.org), [Slack](https://slack.com), [LINE](https://line.me), [WeChat](https://www.wechat.com) and more. Visual workflow canvas, knowledge bases, [MCP](https://modelcontextprotocol.io) and a plugin marketplace. 24k stars, Apache-2.0.",
+      "why_it_matters": "Fast way to test an agent where users already are.",
+      "audience": "Community and support teams.",
+      "links": [
+        {
+          "label": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "t-hermes",
+      "section": "New AI Tools",
+      "headline": "Hermes Agent",
+      "summary": "[Nous Research](https://nousresearch.com)'s self-improving agent. Creates skills from experience, searches past sessions, runs from one gateway across [Telegram](https://telegram.org), [Discord](https://discord.com), [Slack](https://slack.com), [WhatsApp](https://www.whatsapp.com) and [Signal](https://signal.org), with a built-in cron scheduler. MIT.",
+      "why_it_matters": "A reference for agents with memory and schedules.",
+      "audience": "Builders exploring always-on personal agents.",
+      "links": [
+        {
+          "label": "Hermes Agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "label": "Nous Research",
+          "url": "https://nousresearch.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "tr-governance",
+      "section": "Trends to Watch",
+      "headline": "Multi-agent systems need rules, not incentives",
+      "summary": "Anthropic's tests show ownership conventions beat payments and sanctions.",
+      "why_it_matters": "As teams run several agents together, coordination becomes a product surface.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Task ownership, claim rules and caps on self-written rules."
+      },
+      "links": [
+        {
+          "label": "Multi-agent governance",
+          "url": "https://www.anthropic.com/research/multi-agent-governance"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "tr-routing",
+      "section": "Trends to Watch",
+      "headline": "Model routing moves into infrastructure",
+      "summary": "[Weave Router](https://github.com/weave-os/router) and [Google](https://about.google)'s Gemini agent plans from yesterday point the same way: the model is a setting chosen per request.",
+      "why_it_matters": "Design for outputs that vary by model.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Evaluation sets that work across models."
+      },
+      "links": [
+        {
+          "label": "Weave Router",
+          "url": "https://github.com/weave-os/router"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "tr-skills",
+      "section": "Trends to Watch",
+      "headline": "Skills are the new distribution unit",
+      "summary": "[Ponytail](https://github.com/DietrichGebert/ponytail) and [security-audit-skill](https://github.com/cloudflare/security-audit-skill) ship as installable skills, not apps. Both trend on GitHub with thousands of new stars a day.",
+      "why_it_matters": "Expertise packaged as a skill file reaches every coding agent.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Writing a SKILL.md for your design system rules."
+      },
+      "links": [
+        {
+          "label": "Ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        },
+        {
+          "label": "security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "in-handoff",
+      "section": "Product Design Inspiration",
+      "headline": "OpenBot: the agent stops where only you can proceed",
+      "summary": "At login and 2FA prompts, the bot pauses and gives the person the browser.",
+      "why_it_matters": "It is honest about what an agent should never hold, and it is a clear moment to design.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "in-dial",
+      "section": "Product Design Inspiration",
+      "headline": "Ponytail: one intensity dial",
+      "summary": "`/ponytail` offers lite, full, ultra or off, so users pick how aggressive the agent is.",
+      "why_it_matters": "A single named dial is easier to understand than a settings page.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "Ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "in-leads",
+      "section": "Product Design Inspiration",
+      "headline": "security-audit-skill: findings labeled as leads",
+      "summary": "The README tells users that model findings are leads to confirm, not proof. A separate phase tries to reproduce them in a sandbox.",
+      "why_it_matters": "Stating confidence in the interface builds trust better than a confident wrong answer.",
+      "why_label": "Why it works",
+      "links": [
+        {
+          "label": "security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "gh-gpui",
+      "section": "GitHub & Open Source",
+      "headline": "zed-industries/gpui",
+      "kicker": "Rust",
+      "summary": "[Zed](https://zed.dev)'s GPU-accelerated [Rust](https://www.rust-lang.org) UI framework. 649 stars today, about 6.1k total. Targets 120fps on macOS, Windows, Linux and web, with flexbox layout and a utility-style styling API. Pre-1.0. Apache-2.0.",
+      "why_it_matters": "Trending as teams look for native, fast UI beyond [Electron](https://www.electronjs.org).",
+      "links": [
+        {
+          "label": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui"
+        },
+        {
+          "label": "Zed",
+          "url": "https://zed.dev"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "gh-worldmonitor",
+      "section": "GitHub & Open Source",
+      "headline": "koala73/worldmonitor",
+      "kicker": "TypeScript",
+      "summary": "Open-source global intelligence dashboard, REST API and MCP server: news feeds, 3D globe, country risk scores, local AI via [Ollama](https://ollama.com). About 93.6k stars, 607 today. AGPL-3.0.",
+      "why_it_matters": "A strong example of a dashboard that is also an MCP server for agents ([MCP](https://modelcontextprotocol.io)).",
+      "links": [
+        {
+          "label": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "gh-ponytail",
+      "section": "GitHub & Open Source",
+      "headline": "DietrichGebert/ponytail",
+      "kicker": "Skill",
+      "summary": "Agent skill for writing less code, installable in [Claude Code](https://claude.com/product/claude-code) and [Codex](https://openai.com/codex). 1,109 stars today, about 210.7k total. MIT.",
+      "why_it_matters": "Rides the review-cost problem of agent-written code.",
+      "links": [
+        {
+          "label": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "gh-hermes",
+      "section": "GitHub & Open Source",
+      "headline": "NousResearch/hermes-agent",
+      "kicker": "Agent",
+      "summary": "Self-improving agent from [Nous Research](https://nousresearch.com) with memory, cron and multi-platform gateway. About 271k stars, 62.2k forks. MIT.",
+      "why_it_matters": "Shows demand for agents that improve with use.",
+      "links": [
+        {
+          "label": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "gh-ctx",
+      "section": "GitHub & Open Source",
+      "headline": "mksglu/context-mode",
+      "kicker": "Plugin",
+      "summary": "Local plugin that keeps tool output out of the agent's context window, using a sandbox and [SQLite](https://sqlite.org) search. Top of GitHub trending today with 1,274 new stars.",
+      "why_it_matters": "Context cost is the new performance problem for agent products.",
+      "links": [
+        {
+          "label": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "buzz",
+      "section": "Social Buzz",
+      "headline": "What GitHub is starring today",
+      "kicker": "GitHub",
+      "summary": "Ponytail (1,109 new stars), security-audit-skill (1,416) and context-mode (1,274) lead the day. [security-audit-skill](https://github.com/cloudflare/security-audit-skill) sits at about 86.4k stars total. All three are skills or plugins for coding agents.",
+      "why_it_matters": "Developers are voting for tools that make agents cheaper, smaller and safer, not more autonomous.",
+      "links": [
+        {
+          "label": "GitHub Trending",
+          "url": "https://github.com/trending"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "lc-art",
+      "section": "Learning Corner",
+      "headline": "Giving defenders the advantage in the AI transition",
+      "kicker": "Article",
+      "summary": "Anthropic's practical security checklist.",
+      "why_it_matters": "Fifteen minutes gives you a checklist for any product that agents touch.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Why agent-read logs must be treated as untrusted input."
+      },
+      "links": [
+        {
+          "label": "Article",
+          "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "lc-gh",
+      "section": "Learning Corner",
+      "headline": "CopilotKit/OpenBot",
+      "kicker": "GitHub project",
+      "summary": "Read how it combines [AG-UI](https://github.com/ag-ui-protocol/ag-ui) agents, human handoff and Cedar permissions.",
+      "why_it_matters": "Best open example of agent workspace UX plus governance.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "The AG-UI protocol and approval flows."
+      },
+      "links": [
+        {
+          "label": "OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "lc-design",
+      "section": "Learning Corner",
+      "headline": "GPUI examples",
+      "kicker": "Design resource",
+      "summary": "The official examples cover layout, text input, virtualized lists, menus and accessibility.",
+      "why_it_matters": "Seeing utility-style styling in Rust shows how design tokens map to native code.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "How layout and hover states are expressed as code."
+      },
+      "links": [
+        {
+          "label": "GPUI",
+          "url": "https://github.com/zed-industries/gpui"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "lc-flow",
+      "section": "Learning Corner",
+      "headline": "Run a security audit skill on your prototype",
+      "kicker": "AI workflow",
+      "summary": "Install [security-audit-skill](https://github.com/cloudflare/security-audit-skill) in your coding agent and audit a side project.",
+      "why_it_matters": "Quick way to learn what vibe-coded prototypes leak.",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Reading model findings as leads, not proof."
+      },
+      "links": [
+        {
+          "label": "security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "op-handoff",
+      "section": "Opportunities",
+      "headline": "Agent handoff and approval design",
+      "summary": "Products like [OpenBot](https://github.com/CopilotKit/OpenBot) and [Claude Duet](https://claude.ai/duet) need specialists who design pauses, approvals and takeovers.",
+      "why_it_matters": "Few designers have shipped these flows.",
+      "links": [
+        {
+          "label": "OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "op-skills",
+      "section": "Opportunities",
+      "headline": "Design-system skills",
+      "summary": "Package your system's rules as a SKILL.md so coding agents follow them, the way [Ponytail](https://github.com/DietrichGebert/ponytail) packages code discipline.",
+      "why_it_matters": "Teams will pay for agent-ready design systems.",
+      "links": [
+        {
+          "label": "Ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "op-trust",
+      "section": "Opportunities",
+      "headline": "Confidence and trust UI",
+      "summary": "[Anthropic](https://www.anthropic.com)'s risk updates and agent audit tools show demand for honest uncertainty in the interface.",
+      "why_it_matters": "Specialized UX for uncertainty is scarce.",
+      "links": [
+        {
+          "label": "Risk report updates",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "experiment",
+      "section": "Today's Experiment",
+      "headline": "Audit one prototype with security-audit-skill",
+      "kicker": "25 minutes",
+      "summary": "Install [security-audit-skill](https://github.com/cloudflare/security-audit-skill) and audit a small prototype you built.",
+      "why_it_matters": "You learn what an agent finds in code you wrote, and how it labels confidence.",
+      "steps": [
+        {
+          "label": "Step 1 (8 min)",
+          "text": "Clone the repo and copy skills/security-audit into your agent's skills directory."
+        },
+        {
+          "label": "Step 2 (12 min)",
+          "text": "Run an audit on one small project and read the findings."
+        },
+        {
+          "label": "Step 3 (5 min)",
+          "text": "Mark each finding real, false or unclear. Count them."
+        }
+      ],
+      "links": [
+        {
+          "label": "security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-13"
+    }
+  ],
+  "dont_miss": [
+    "Read Anthropic's [security checklist](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition) and apply the passkey and log items to your product.",
+    "Study how [OpenBot](https://github.com/CopilotKit/OpenBot) hands control to a person at login and 2FA.",
+    "Run the 25 minute [security-audit-skill](https://github.com/cloudflare/security-audit-skill) experiment on one prototype."
+  ],
+  "footnote": "Sourced from Anthropic and Claude blog pages and GitHub repository pages and trending on Dec 13, 2026. OpenAI, Google, Figma, Cursor, Hacker News, X, Reddit and Product Hunt were not reachable, so coverage of them is limited. Star counts are as read on the page, benchmark and cost claims are the projects' own, and no video was verified."
+}
