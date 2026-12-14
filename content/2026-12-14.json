@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-14",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/10rdxnAJQbUSLno-AqwbH2Yvt0utCMqm2flFzn5QFSvA/edit",
+  "highlights": [
+    {
+      "headline": "Kaplan: loss is a weak pacing metric",
+      "summary": "Anthropic proposes multi-metric limits.",
+      "ref": "pacing"
+    },
+    {
+      "headline": "Nine companies back post-quantum migration",
+      "summary": "Joint statement from Amazon, Apple, Google, Microsoft, OpenAI and others.",
+      "ref": "pq-statement"
+    },
+    {
+      "headline": "llmfit tops GitHub trending",
+      "summary": "Finds which models run on your hardware.",
+      "ref": "g-llmfit"
+    },
+    {
+      "headline": "Shannon: proof before report",
+      "summary": "AI pentester that discards unproven findings.",
+      "ref": "g-shannon"
+    },
+    {
+      "headline": "Libredesk shows AI plus human escalation",
+      "summary": "Open-source support desk with assistant and copilot.",
+      "ref": "libredesk-ux"
+    }
+  ],
+  "section_notes": {
+    "AI Industry News": "Yesterday's Anthropic risk report, crypto statement and Gemini agent stories are not repeated.",
+    "Product Design & UX": "Figma, Cursor, Framer and other design-tool sites were not reachable today, so no updates from them are included.",
+    "New AI Tools": "Context Mode, Hermes Agent and other tools covered in recent briefs are not repeated.",
+    "Social Buzz": "X, Reddit, Hacker News and Product Hunt were not reachable. Items come from GitHub trending.",
+    "Learning Corner": "No video was verified today, so that slot is omitted."
+  },
+  "entries": [
+    {
+      "id": "pacing",
+      "section": "AI Industry News",
+      "headline": "Anthropic's Kaplan argues pretraining loss is a weak pacing metric for frontier AI",
+      "summary": "Jared Kaplan of [Anthropic](https://www.anthropic.com) responded to a proposal to pace frontier development by pretraining loss. He notes GPT-4o, o1 and o3 had nearly identical loss (about 0.90) but scored 127, 142.5 and 149 on AECI, because reinforcement learning gains do not show up in loss. A loss cap, he warns, would push labs toward RL, which he calls a more dangerous path. He proposes several metrics instead: an overall capability index, internal tests for whether models can evade monitors, and how much AI speeds up AI research.",
+      "why_it_matters": "The two leading labs are debating what a development limit should measure. Whatever metric wins will shape release cadence and what enterprise buyers ask vendors to disclose.",
+      "links": [
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "Dec 4",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Plan for release pacing to become less predictable. Keep model choice behind a setting so a slowdown at one lab does not stall your roadmap."
+      }
+    },
+    {
+      "id": "pq-statement",
+      "section": "AI Industry News",
+      "headline": "Nine major companies back the move to post-quantum cryptography",
+      "summary": "[Amazon](https://www.amazon.com), [Anthropic](https://www.anthropic.com), [Apple](https://www.apple.com), [Cloudflare](https://www.cloudflare.com), [Google](https://www.google.com), [Meta](https://www.meta.com), [Microsoft](https://www.microsoft.com), [OpenAI](https://openai.com) and [Oracle](https://www.oracle.com) issued a joint statement on Dec 2. They endorse recent US government guidance to adopt the NIST-standardized post-quantum algorithms and urge organizations to accelerate the migration.",
+      "why_it_matters": "Rivals signing one statement signals this is a near-term procurement requirement, not a research topic. It pairs with last week's report of model-found cryptography weaknesses.",
+      "links": [
+        {
+          "label": "Joint statement on post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "Dec 2",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Expect security questionnaires to add post-quantum lines. Know where your product keeps long-lived encrypted user data."
+      }
+    },
+    {
+      "id": "libredesk-ux",
+      "section": "Product Design & UX",
+      "headline": "Libredesk pairs an AI assistant with agent copilot and human escalation",
+      "summary": "[Libredesk](https://github.com/abhinavxd/libredesk) is an open-source support desk (email, live chat, WhatsApp) that ships as a single binary. Its AI assistant answers chat questions from the knowledge base and escalates to a human agent. A separate agent copilot drafts replies, summarizes conversations and finds answers. The UI is built with Vue 3 and [shadcn](https://ui.shadcn.com) components.",
+      "why_it_matters": "Two AI roles with different jobs (answer customers, assist staff) and an explicit escalation path is a reusable support pattern.",
+      "links": [
+        {
+          "label": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "why_label": "Practical value",
+      "kicker": "GitHub trending",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Design the escalation moment first: what context the human sees when the assistant hands off."
+      }
+    },
+    {
+      "id": "t-llmfit",
+      "section": "New AI Tools",
+      "headline": "llmfit",
+      "summary": "A terminal tool that detects your CPU, RAM and GPU, then scores hundreds of open models on fit, speed, quality and context. Supports GGUF, AWQ, GPTQ and EXL2, works with [Ollama](https://ollama.com), llama.cpp, MLX and LM Studio, and includes a TUI, web dashboard and REST API.",
+      "why_it_matters": "Stops the trial-and-error of downloading models that will not run on your machine.",
+      "links": [
+        {
+          "label": "llmfit on GitHub",
+          "url": "https://github.com/AlexsJones/llmfit"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-14",
+      "audience": "Designers and developers prototyping with local models",
+      "kicker": "Rust, MIT"
+    },
+    {
+      "id": "t-shannon",
+      "section": "New AI Tools",
+      "headline": "Shannon",
+      "summary": "An open-source AI pentester for web apps and APIs. It reads your source, maps attack paths, then attempts real exploits against a running app and reports only what it can prove. Outputs PDF, Markdown, JSON and SARIF. Runs in an ephemeral [Docker](https://www.docker.com) container, bring your own model key.",
+      "why_it_matters": "Proof-gated findings cut the false positives that make scanners easy to ignore. Run it only on systems you own or have written permission to test, and never on production.",
+      "links": [
+        {
+          "label": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-14",
+      "audience": "Teams shipping prototypes or internal tools that need a security pass",
+      "kicker": "AGPL-3.0"
+    },
+    {
+      "id": "t-libredesk",
+      "section": "New AI Tools",
+      "headline": "Libredesk",
+      "summary": "Self-hosted customer support desk in one Go binary with shared inbox, live chat widget, help center, SLA tracking, automations, an AI assistant and an agent copilot. Positioned as a lighter alternative to [Intercom](https://www.intercom.com), [Zendesk](https://www.zendesk.com) and [Chatwoot](https://www.chatwoot.com).",
+      "why_it_matters": "Useful as a reference implementation or a self-hosted option for small teams.",
+      "links": [
+        {
+          "label": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-14",
+      "audience": "Small product teams that want to own their support stack",
+      "kicker": "AGPL-3.0"
+    },
+    {
+      "id": "t-praisonai",
+      "section": "New AI Tools",
+      "headline": "PraisonAI",
+      "summary": "A Python agent framework that runs agents on your own machine, including fully offline with a local [Ollama](https://ollama.com) model and no API key. Also ships a terminal coding agent, MCP integration, chat bots for Telegram, Discord, Slack and WhatsApp, and a web dashboard.",
+      "why_it_matters": "A practical path to agent prototypes when data cannot leave the building.",
+      "links": [
+        {
+          "label": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-14",
+      "audience": "Developers and design engineers building private agent prototypes",
+      "kicker": "MIT"
+    },
+    {
+      "id": "tr-pacing",
+      "section": "Trends to Watch",
+      "headline": "Capability pacing is moving to multi-metric measurement",
+      "summary": "Kaplan's response to a loss-based limit argues for several signals: a capability index, monitor-evasion tests and AI-research speedup. Labs are now publishing the measurements, not just the models.",
+      "why_it_matters": "Disclosure formats are being set now, and your customers' security reviews will copy them.",
+      "links": [
+        {
+          "label": "Anthropic research",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read the post and note which metrics are measurable by outsiders."
+      }
+    },
+    {
+      "id": "tr-local",
+      "section": "Trends to Watch",
+      "headline": "Local and offline agents are getting practical tooling",
+      "summary": "[PraisonAI](https://github.com/MervinPraison/PraisonAI) runs offline against a local model, and [llmfit](https://github.com/AlexsJones/llmfit) tells you which model your hardware can actually run. Both appear on GitHub trending today.",
+      "why_it_matters": "Regulated and privacy-sensitive teams can prototype agents without sending data out.",
+      "links": [
+        {
+          "label": "llmfit",
+          "url": "https://github.com/AlexsJones/llmfit"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Learn how quantization trades quality for memory so you can size a model before you build on it."
+      }
+    },
+    {
+      "id": "tr-proof",
+      "section": "Trends to Watch",
+      "headline": "Agent output gated by proof",
+      "summary": "Shannon's rule is \"No exploit, no report\": candidate findings that cannot be demonstrated are discarded before reporting.",
+      "why_it_matters": "Agents that verify before they claim are easier to trust than agents that list possibilities.",
+      "links": [
+        {
+          "label": "Shannon README",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Add a validation step to any agent workflow you design, and show users what was verified."
+      }
+    },
+    {
+      "id": "in-shannon",
+      "section": "Product Design Inspiration",
+      "headline": "Shannon: only report what was proven",
+      "summary": "Each candidate finding goes through a validation stage and is dropped if it cannot be demonstrated. The report carries only confirmed issues.",
+      "why_it_matters": "Trust comes from a visible filter. Users see fewer items and believe each one.",
+      "links": [
+        {
+          "label": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "in-llmfit",
+      "section": "Product Design Inspiration",
+      "headline": "llmfit: one tool, three surfaces",
+      "summary": "The same scoring engine appears as a terminal UI, a classic CLI with JSON output and a web dashboard with a REST API.",
+      "why_it_matters": "Power users script it, newcomers browse it, and both see identical numbers.",
+      "links": [
+        {
+          "label": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "in-libre",
+      "section": "Product Design Inspiration",
+      "headline": "Libredesk: assistant answers, human takes over",
+      "summary": "The AI assistant answers from the knowledge base and escalates to an agent when it cannot. The copilot stays on the staff side.",
+      "why_it_matters": "Customers get fast answers and a clear route to a person.",
+      "links": [
+        {
+          "label": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "g-llmfit",
+      "section": "GitHub & Open Source",
+      "headline": "AlexsJones/llmfit",
+      "summary": "Finds which of hundreds of models run on your hardware. About 40k stars, MIT. Install with `brew install AlexsJones/llmfit/llmfit` or `uv tool install -U llmfit`.",
+      "why_it_matters": "It answers the first question every local-model project hits.",
+      "links": [
+        {
+          "label": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "1,000+ stars today"
+    },
+    {
+      "id": "g-shannon",
+      "section": "GitHub & Open Source",
+      "headline": "KeygraphHQ/shannon",
+      "summary": "AI pentester that proves exploits against your running app. About 53k stars, AGPL-3.0.",
+      "why_it_matters": "Proof-gated reporting and CI support make it usable beyond one-off scans.",
+      "links": [
+        {
+          "label": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "g-libredesk",
+      "section": "GitHub & Open Source",
+      "headline": "abhinavxd/libredesk",
+      "summary": "Self-hosted support desk in one binary (Go, Vue 3, Postgres). About 4.3k stars, AGPL-3.0.",
+      "why_it_matters": "A complete, readable open-source product to study.",
+      "links": [
+        {
+          "label": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "g-praison",
+      "section": "GitHub & Open Source",
+      "headline": "MervinPraison/PraisonAI",
+      "summary": "Agent framework built to run offline for regulated teams. About 10k stars, MIT.",
+      "why_it_matters": "Local-first agents with MCP support and chat-platform bots.",
+      "links": [
+        {
+          "label": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "social",
+      "section": "Social Buzz",
+      "headline": "What GitHub is starring today",
+      "summary": "X, Reddit, Hacker News and Product Hunt were not reachable today. Signal comes from GitHub trending: [llmfit](https://github.com/AlexsJones/llmfit) (local model sizing) and [Context Mode](https://github.com/mksglu/context-mode) (keeps tool output out of the agent's context) lead the agent-tooling pack.",
+      "why_it_matters": "Stars are following practical agent plumbing over new agent frameworks.",
+      "links": [
+        {
+          "label": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "GitHub"
+    },
+    {
+      "id": "l-article",
+      "section": "Learning Corner",
+      "headline": "Article: Measuring model capabilities for pacing the frontier",
+      "summary": "Kaplan's post lays out why loss is a poor limit and what to measure instead.",
+      "why_it_matters": "Short and concrete, with real numbers.",
+      "links": [
+        {
+          "label": "Anthropic research",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "Article",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Note how the metric choice changes which behavior labs are pushed toward."
+      }
+    },
+    {
+      "id": "l-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: Shannon",
+      "summary": "Read the README pipeline: recon, analysis, reconciliation, exploitation, validation, reporting.",
+      "why_it_matters": "A clear model of an agent pipeline with a verification stage.",
+      "links": [
+        {
+          "label": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "Repo"
+    },
+    {
+      "id": "l-design",
+      "section": "Learning Corner",
+      "headline": "Design resource: shadcn/ui",
+      "summary": "The component system behind Libredesk's interface. Study how it composes primitives.",
+      "why_it_matters": "Common base for AI-generated UI, so knowing it helps you direct agents.",
+      "links": [
+        {
+          "label": "shadcn/ui",
+          "url": "https://ui.shadcn.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "Design system"
+    },
+    {
+      "id": "l-wf",
+      "section": "Learning Corner",
+      "headline": "AI workflow: size the model before you build",
+      "summary": "Run llmfit, pick the top model for your hardware, then point PraisonAI at it through Ollama.",
+      "why_it_matters": "Avoids building a prototype on a model your machine cannot run.",
+      "links": [
+        {
+          "label": "llmfit",
+          "url": "https://github.com/AlexsJones/llmfit"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "Workflow"
+    },
+    {
+      "id": "o-esc",
+      "section": "Opportunities",
+      "headline": "Human handoff design for AI support",
+      "summary": "Libredesk-style assistants need clear escalation moments and context transfer.",
+      "why_it_matters": "Few teams design this well.",
+      "links": [
+        {
+          "label": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "o-verify",
+      "section": "Opportunities",
+      "headline": "Verification UX for agent findings",
+      "summary": "Showing what an agent proved versus what it only suspects is open design territory.",
+      "why_it_matters": "Pairs design with security and QA teams.",
+      "links": [
+        {
+          "label": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "o-local",
+      "section": "Opportunities",
+      "headline": "Private, on-device prototypes",
+      "summary": "Offline agent stacks let you prototype for regulated clients.",
+      "why_it_matters": "Opens work where cloud models are not allowed.",
+      "links": [
+        {
+          "label": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "exp",
+      "section": "Today's Experiment",
+      "headline": "Size a local model, then run an offline agent",
+      "summary": "Install llmfit, then run one agent offline against the model it recommends. Under 30 minutes.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit"
+        },
+        {
+          "label": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI"
+        },
+        {
+          "label": "Ollama",
+          "url": "https://ollama.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-14",
+      "kicker": "25 minutes",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Install llmfit with `uv tool install -U llmfit` and run `llmfit recommend --json` to see top models for your machine."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Install [Ollama](https://ollama.com) and pull the top recommended model."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "Run `pip install praisonaiagents` and give an agent a small task against the local model. Note the latency and quality gap versus your usual cloud model."
+        }
+      ]
+    }
+  ],
+  "dont_miss": [
+    "Read Kaplan's pacing post to see how limits on frontier models may be measured.",
+    "Run llmfit today and size your first local model.",
+    "Review Libredesk's assistant-to-human handoff for your own AI flows."
+  ],
+  "footnote": "Sourced from Anthropic's news and research pages and GitHub trending and repository READMEs on Dec 14, 2026. X, Reddit, Hacker News, Product Hunt, OpenAI, Google and design-tool sites were not reachable, so those categories are thin or omitted."
+}
