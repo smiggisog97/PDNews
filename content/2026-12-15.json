@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-15",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/153FQ6xkqtbe434lB5-SHLMTMk_hqjMV4Zzcjf_Ed4R4/edit",
+  "highlights": [
+    {
+      "headline": "HyperFrames renders video from HTML",
+      "summary": "HeyGen's open-source framework gained about 1,500 stars in a day.",
+      "ref": "hyperframes"
+    },
+    {
+      "headline": "Shannon only reports proven exploits",
+      "summary": "An autonomous pentester for web apps and APIs.",
+      "ref": "shannon"
+    },
+    {
+      "headline": "Free Claude Code routes agents across providers",
+      "summary": "A local proxy covering 61 listed providers.",
+      "ref": "fcc"
+    },
+    {
+      "headline": "OpenAI moves Codex skills toward plugins",
+      "summary": "The openai/skills catalog is now deprecated.",
+      "ref": "ind-skills"
+    },
+    {
+      "headline": "Gemini agent keeps adding rival models",
+      "summary": "Reported OpenAI preview next week.",
+      "ref": "ind-gemini"
+    }
+  ],
+  "section_notes": {
+    "Product Design & UX": "Figma, Cursor, Framer and other design-tool sites were not reachable today, so no updates from them are included.",
+    "AI Industry News": "Yesterday's Anthropic risk report and crypto statement stories are not repeated beyond the Learning Corner link.",
+    "Social Buzz": "X, Reddit, Hacker News and Product Hunt were not reachable. The item comes from GitHub trending.",
+    "Learning Corner": "No video or design resource was verified today, so those slots are omitted.",
+    "New AI Tools": "Context Mode, llmfit, Hermes Agent and Libredesk were covered in recent briefs and are not repeated."
+  },
+  "entries": [
+    {
+      "id": "hyperframes",
+      "section": "New AI Tools",
+      "headline": "HyperFrames",
+      "summary": "An open-source framework from [HeyGen](https://www.heygen.com) that renders video from plain HTML, CSS and JavaScript. You write a composition with data attributes for timing, preview it in the browser, and render to MP4 through headless Chrome and [FFmpeg](https://ffmpeg.org). Animation can run on [GSAP](https://gsap.com), CSS or WAAPI. It ships agent skills for [Claude Code](https://www.anthropic.com/claude-code) and [Codex](https://openai.com/codex).",
+      "why_it_matters": "Deterministic output means the same input gives the same video, so motion work can live in git and CI.",
+      "links": [
+        {
+          "label": "HyperFrames on GitHub",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-15",
+      "audience": "Designers and developers who make product videos, launch clips or motion explainers",
+      "kicker": "Apache 2.0, TypeScript"
+    },
+    {
+      "id": "shannon",
+      "section": "New AI Tools",
+      "headline": "Shannon",
+      "summary": "An autonomous AI pentester for web apps and APIs from [Keygraph](https://github.com/KeygraphHQ). It reads your source, attacks the running app, and reports only vulnerabilities it can prove (\"No exploit, no report\"). Reports export as PDF, Markdown, JSON and SARIF. Each scan runs in an ephemeral [Docker](https://www.docker.com) container and takes roughly 1 to 1.5 hours.",
+      "why_it_matters": "Proof-only reporting cuts false positives, which is the usual reason teams ignore automated scanners. Run it only on systems you own and not on production.",
+      "links": [
+        {
+          "label": "Shannon on GitHub",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": "https://avatars.githubusercontent.com/u/182008209?s=280&v=4",
+      "tool_rating": 7,
+      "date": "2026-12-15",
+      "audience": "Teams shipping AI-built apps who want an exploit-verified security pass before launch",
+      "kicker": "AGPL-3.0"
+    },
+    {
+      "id": "fcc",
+      "section": "New AI Tools",
+      "headline": "Free Claude Code",
+      "summary": "An independent, open-source local proxy that lets coding agents such as [Claude Code](https://www.anthropic.com/claude-code) and [Codex](https://openai.com/codex) use models from 61 listed providers. It speaks four API formats, has an admin UI with an ordered fallback list, and is not affiliated with [Anthropic](https://www.anthropic.com).",
+      "why_it_matters": "Useful for comparing models inside the same agent workflow. Free tiers and provider terms change, and a fallback request can consume usage from more than one provider.",
+      "links": [
+        {
+          "label": "free-claude-code on GitHub",
+          "url": "https://github.com/Alishahryar1/free-claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-15",
+      "audience": "Developers who want to test agent workflows across several model providers",
+      "kicker": "AGPL-3.0"
+    },
+    {
+      "id": "ind-skills",
+      "section": "AI Industry News",
+      "headline": "OpenAI deprecates its Codex skills catalog in favor of plugins",
+      "summary": "The [openai/skills](https://github.com/openai/skills) repository, a public catalog of agent skills for [Codex](https://openai.com/codex) with about 29.9k stars, now carries a deprecation notice. It points to the [OpenAI plugins repository](https://github.com/openai/plugins) for current skill and plugin examples. Skills stay folders of instructions, scripts and resources in three tiers: system, curated and experimental.",
+      "why_it_matters": "Skill packaging is still moving. Treat skills as portable folders of instructions and expect the distribution layer to keep changing.",
+      "links": [
+        {
+          "label": "openai/skills",
+          "url": "https://github.com/openai/skills"
+        },
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Keep your own skills as plain folders with a README, so they survive a change of catalog or host."
+      },
+      "kicker": "Dec 15"
+    },
+    {
+      "id": "ind-gemini",
+      "section": "AI Industry News",
+      "headline": "Gemini agent keeps adding rival models",
+      "summary": "Follow-up to the [Google](https://gemini.google.com) Gemini agent for Workspace launch. Per [VentureBeat](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees), administrators can opt in to Anthropic and OpenAI models alongside Google's own, with OpenAI models reported as arriving in preview next week. Details come from secondary coverage, so check Google's admin docs before planning around it.",
+      "why_it_matters": "A suite vendor routing to competitor models makes model choice a setting, not a platform bet.",
+      "links": [
+        {
+          "label": "VentureBeat on the Gemini agent",
+          "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Design agent surfaces that show which model answered and let people switch, since the model underneath will vary."
+      },
+      "kicker": "Dec 9 to 10"
+    },
+    {
+      "id": "tr-skills",
+      "section": "Trends to Watch",
+      "headline": "Agent skills are becoming portable packages",
+      "summary": "Skills ship as folders with instructions, scripts and resources, and [OpenAI](https://github.com/openai/plugins) is already moving its own catalog into plugins. [HyperFrames](https://github.com/heygen-com/hyperframes) ships skills for coding agents the same way.",
+      "why_it_matters": "Whoever writes the clearest instruction folder gets the most reuse across agents.",
+      "links": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        },
+        {
+          "label": "HyperFrames",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write one skill for a task you repeat weekly and run it in two different agents."
+      }
+    },
+    {
+      "id": "tr-models",
+      "section": "Trends to Watch",
+      "headline": "Model choice is turning into a setting",
+      "summary": "[Free Claude Code](https://github.com/Alishahryar1/free-claude-code) routes one agent to many providers, and Google's Gemini agent offers rival models, per [VentureBeat](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees).",
+      "why_it_matters": "Interfaces that assume one model will age badly. Build for swappable models and visible model state.",
+      "links": [
+        {
+          "label": "free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code"
+        },
+        {
+          "label": "VentureBeat",
+          "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "tr-verify",
+      "section": "Trends to Watch",
+      "headline": "Agents that prove their output",
+      "summary": "[Shannon](https://github.com/KeygraphHQ/shannon) drops any finding it cannot exploit, and [HyperFrames](https://github.com/heygen-com/hyperframes) renders deterministically so output can be diffed. Verifiable output is how agent work gets trusted.",
+      "why_it_matters": "Design review flows around evidence, not only generated results.",
+      "links": [
+        {
+          "label": "Shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        },
+        {
+          "label": "HyperFrames",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "i-hf",
+      "section": "Product Design Inspiration",
+      "headline": "HyperFrames: motion as a document",
+      "summary": "[HyperFrames](https://github.com/heygen-com/hyperframes) defines video as HTML with timing in data attributes and no proprietary timeline format. Open `index.html` in a browser and you are previewing.",
+      "why_it_matters": "Designers and agents already speak HTML, so the file is the shared interface.",
+      "links": [
+        {
+          "label": "HyperFrames",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "i-sh",
+      "section": "Product Design Inspiration",
+      "headline": "Shannon: reports that only contain proof",
+      "summary": "[Shannon](https://github.com/KeygraphHQ/shannon) states its rule in the product: no exploit, no report. Each finding comes with the attack that proved it, in formats such as SARIF that drop into CI.",
+      "why_it_matters": "A simple, strict promise builds trust faster than a confidence score.",
+      "links": [
+        {
+          "label": "Shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "i-fcc",
+      "section": "Product Design Inspiration",
+      "headline": "Free Claude Code: fallback lists you can read",
+      "summary": "[Free Claude Code](https://github.com/Alishahryar1/free-claude-code) has an admin UI where you choose a model and set an ordered fallback list, and it warns that a failed request may touch more than one provider.",
+      "why_it_matters": "It exposes routing as an editable list and states the cost of failure up front.",
+      "links": [
+        {
+          "label": "free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "g-hf",
+      "section": "GitHub & Open Source",
+      "headline": "heygen-com/hyperframes",
+      "summary": "Open-source AI video editor that renders HTML to MP4 (Apache 2.0). Trending at about 1,500 stars in a day.",
+      "why_it_matters": "Agent-friendly CLI, deterministic renders and an installable block catalog (`npx hyperframes add`).",
+      "links": [
+        {
+          "label": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "1,514 stars today"
+    },
+    {
+      "id": "g-sh",
+      "section": "GitHub & Open Source",
+      "headline": "KeygraphHQ/shannon",
+      "summary": "Autonomous pentester that attacks the running app and reports only proven findings. About 670 stars in a day.",
+      "why_it_matters": "Official GitHub Action and GitLab CI integrations with severity-based gating, and bring-your-own model keys.",
+      "links": [
+        {
+          "label": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "673 stars today"
+    },
+    {
+      "id": "g-fcc",
+      "section": "GitHub & Open Source",
+      "headline": "Alishahryar1/free-claude-code",
+      "summary": "Local proxy that lets Claude Code, Codex and other coding agents use many model providers. About 500 stars in a day.",
+      "why_it_matters": "Solves the model lock-in problem for terminal agents, with fallbacks and phone access.",
+      "links": [
+        {
+          "label": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "496 stars today"
+    },
+    {
+      "id": "g-sk",
+      "section": "GitHub & Open Source",
+      "headline": "openai/skills",
+      "summary": "Catalog of agent skills for Codex, now marked deprecated in favor of openai/plugins.",
+      "why_it_matters": "A large reference set of real skill folders, useful to study even as the catalog moves.",
+      "links": [
+        {
+          "label": "openai/skills",
+          "url": "https://github.com/openai/skills"
+        },
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "29.9k stars"
+    },
+    {
+      "id": "s-gh",
+      "section": "Social Buzz",
+      "headline": "GitHub trending as the day's signal",
+      "summary": "X, Reddit, Hacker News and Product Hunt were not reachable today. The strongest public signal came from GitHub trending: [HyperFrames](https://github.com/heygen-com/hyperframes) and [Shannon](https://github.com/KeygraphHQ/shannon) both gained several hundred stars or more in a day.",
+      "why_it_matters": "Developer attention is on agent-ready media tooling and verified security testing.",
+      "links": [
+        {
+          "label": "GitHub trending",
+          "url": "https://github.com/trending"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "l-article",
+      "section": "Learning Corner",
+      "headline": "Article: Updating the alignment and AI R&D risk assessments",
+      "summary": "[Anthropic](https://www.anthropic.com/news/risk-report-updates) revises two catastrophic-risk ratings from its August report, citing harder-to-assess newer models, and delays pretraining of its next frontier model until January.",
+      "why_it_matters": "A rare concrete look at how a lab turns risk ratings into schedule changes.",
+      "links": [
+        {
+          "label": "Anthropic risk report update",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "Article",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Note how a risk rating maps to a specific operational change."
+      }
+    },
+    {
+      "id": "l-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: Shannon",
+      "summary": "Read the [Shannon](https://github.com/KeygraphHQ/shannon) README for a clear model of an agent pipeline: analysis, reconciliation, exploitation, validation, reporting.",
+      "why_it_matters": "It is a compact example of staged agent design with a verification gate.",
+      "links": [
+        {
+          "label": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "GitHub",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Sketch the same five stages for an agent you plan to build."
+      }
+    },
+    {
+      "id": "l-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: HTML to video with an agent",
+      "summary": "Give [Claude Code](https://www.anthropic.com/claude-code) a short brief and the [HyperFrames](https://github.com/heygen-com/hyperframes) skills, then iterate on `index.html` while previewing in the browser.",
+      "why_it_matters": "It turns motion design into a text-diff loop you can review.",
+      "links": [
+        {
+          "label": "HyperFrames",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "Workflow",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Keep compositions small and render often to catch timing errors."
+      }
+    },
+    {
+      "id": "o-motion",
+      "section": "Opportunities",
+      "headline": "Agent-authored motion systems",
+      "summary": "Teams will want branded, reusable video blocks that agents can assemble from tools like [HyperFrames](https://github.com/heygen-com/hyperframes).",
+      "why_it_matters": "Few designers specify motion in a way an agent can follow.",
+      "links": [
+        {
+          "label": "HyperFrames",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "o-trust",
+      "section": "Opportunities",
+      "headline": "Evidence-first review UI for agent output",
+      "summary": "Tools like [Shannon](https://github.com/KeygraphHQ/shannon) produce proof-backed findings that still need triage views for non-security teammates.",
+      "why_it_matters": "Designing the triage and sign-off flow is open ground.",
+      "links": [
+        {
+          "label": "Shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "o-routing",
+      "section": "Opportunities",
+      "headline": "Model-routing controls people understand",
+      "summary": "Fallback lists and provider routing, as in [Free Claude Code](https://github.com/Alishahryar1/free-claude-code), are still raw config screens.",
+      "why_it_matters": "A clear model-choice and cost-visibility UI is a real product gap.",
+      "links": [
+        {
+          "label": "free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "exp",
+      "section": "Today's Experiment",
+      "headline": "Render a 5-second title card from HTML",
+      "summary": "Make a short branded title card with [HyperFrames](https://github.com/heygen-com/hyperframes). Under 30 minutes.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "HyperFrames",
+          "url": "https://github.com/heygen-com/hyperframes"
+        },
+        {
+          "label": "Node.js",
+          "url": "https://nodejs.org"
+        },
+        {
+          "label": "FFmpeg",
+          "url": "https://ffmpeg.org"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-15",
+      "kicker": "25 minutes",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Install [Node.js](https://nodejs.org) 22.19 or newer and [FFmpeg](https://ffmpeg.org), then run `npx hyperframes init my-video`."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Run `npx hyperframes preview` and edit `index.html` to show your product name with a simple fade-in."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "Run `npx hyperframes render` to get an MP4. Note what a coding agent would need to know to edit it."
+        }
+      ]
+    }
+  ],
+  "dont_miss": [
+    "Try HyperFrames: render one short HTML title card today.",
+    "Read the Shannon README for a verification-gated agent pipeline.",
+    "Check how your own agent skills would survive a catalog change, given OpenAI's move to plugins."
+  ],
+  "footnote": "Sourced from GitHub trending and repository READMEs and Anthropic's news pages on Dec 15, 2026, plus search coverage of Google's Gemini agent. X, Reddit, Hacker News, Product Hunt, OpenAI, Google and design-tool sites were not reachable, so those categories are thin or omitted."
+}
