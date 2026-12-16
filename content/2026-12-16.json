@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-16",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1PnoZINP2EizNzLW2DZYrF2kKgtQuIY9qo9KT4xh9Av0/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic proposes embedded evaluators for frontier labs",
+      "summary": "Seven principles for laws placing independent evaluators inside AI companies.",
+      "ref": "ind-evaluators"
+    },
+    {
+      "headline": "Claude used as back office in a Russian recruitment network",
+      "summary": "Anthropic banned the accounts and published indicators.",
+      "ref": "ind-recruit"
+    },
+    {
+      "headline": "OpenAI's Codex plugin repo includes seven Figma skills",
+      "summary": "Design-to-code and code-to-canvas as packaged agent skills.",
+      "ref": "ux-figma-codex"
+    },
+    {
+      "headline": "Skills collections dominate GitHub trending",
+      "summary": "Superpowers and Matt Pocock's skills lead developer attention.",
+      "ref": "tr-skills"
+    },
+    {
+      "headline": "Autonomous red team agent Decepticon gains 1,685 stars",
+      "summary": "16 specialist agents in a sandbox with scoped targets.",
+      "ref": "t-decepticon"
+    }
+  ],
+  "section_notes": {
+    "AI Industry News": "OpenAI, Google and most news sites were not reachable today, so this covers Anthropic's announcements only.",
+    "Product Design & UX": "Figma, Cursor, Framer and other design-tool sites were not reachable, so no first-party updates from them are included.",
+    "New AI Tools": "The tools below are trending repos, not confirmed launches in the past 48 hours. Only four were verified today.",
+    "Social Buzz": "X, Reddit, Hacker News and Product Hunt were not reachable. The item comes from GitHub trending.",
+    "Learning Corner": "No video or design resource was verified today, so those slots are omitted."
+  },
+  "entries": [
+    {
+      "id": "ind-evaluators",
+      "section": "AI Industry News",
+      "headline": "Anthropic proposes seven principles for embedding independent evaluators in AI labs",
+      "summary": "[Anthropic](https://www.anthropic.com) published policy principles for laws that would place independent evaluators inside frontier AI companies. Evaluators would cover defined catastrophic risks (loss of control, automated AI R&D, biological weapons, offensive cyber, model weight security), get roughly internal-level access, publish neutral reports, and stay independent of the developers they assess. Governments, not evaluators, would act on findings. The draft builds on early work embedding evaluators from [METR](https://metr.org), and Anthropic suggests scoping it to models trained with more than 10^25 FLOPs.",
+      "why_it_matters": "Safety review is moving from voluntary reports toward an auditable process with defined access and publication rules. Any team shipping on frontier models should expect compliance questions to follow.",
+      "links": [
+        {
+          "label": "Policy principles for embedding independent evaluators",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        },
+        {
+          "label": "METR",
+          "url": "https://metr.org"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "takeaway": {
+        "label": "For builders",
+        "text": "If you sell AI features into regulated markets, start logging model versions and safety decisions now. Evaluator access rules will reward teams that already can show them."
+      },
+      "kicker": "Dec 15"
+    },
+    {
+      "id": "ind-recruit",
+      "section": "AI Industry News",
+      "headline": "Anthropic disrupts a Russian recruitment operation that used Claude as its back office",
+      "summary": "[Anthropic](https://www.anthropic.com) banned accounts tied to a network recruiting foreign job seekers into one-year contracts with the Russian military. The operation, fronted by a Moscow company, used [Claude](https://claude.ai) to build a recruitment CRM, draft scripts in English, French and Spanish, build a tracking app, and plan travel routes. Claude refused to falsify bank statements and similar documents. About 190 people entered the pipeline in September 2026 and at least 15 reached Russia. [OpenAI](https://openai.com) and [Meta](https://www.meta.com) disrupted other parts of the network. Anthropic published indicators of compromise and a YARA rule.",
+      "why_it_matters": "Each request looked routine alone. The abuse showed only when activity was viewed as a whole, which is why detection is shifting from single prompts to account-level behavior.",
+      "links": [
+        {
+          "label": "Disrupting the use of Claude in a deceptive recruitment operation",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        },
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com"
+        },
+        {
+          "label": "Meta",
+          "url": "https://www.meta.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Products with agents behind sign-up flows need friction that targets patterns, not single actions. Design abuse review and appeal paths as real screens, not afterthoughts."
+      },
+      "kicker": "Dec 15"
+    },
+    {
+      "id": "ux-figma-codex",
+      "section": "Product Design & UX",
+      "headline": "OpenAI's Codex plugin repo ships seven Figma skills",
+      "summary": "The [openai/plugins](https://github.com/openai/plugins) repository, a curated set of [Codex](https://openai.com/codex) plugin examples, includes a [Figma](https://www.figma.com) plugin with seven skills: implement design, Code Connect, design system rules, create new file, generate design, generate library, and a general use skill. It works through the connected Figma tools and expects Figma URLs with node IDs. The repo also lists plugins for [Notion](https://www.notion.com), [Expo](https://expo.dev), [Netlify](https://www.netlify.com) and [Remotion](https://www.remotion.dev).",
+      "why_it_matters": "Design-to-code and code-to-canvas now ship as packaged agent skills with a manifest, not as one-off prompts. That makes the workflow shareable across a team.",
+      "links": [
+        {
+          "label": "openai/plugins Figma plugin",
+          "url": "https://github.com/openai/plugins/tree/main/plugins/figma"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "why_label": "Practical value",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Check that your Figma components are published with Code Connect mappings. The skills only work as well as the design system behind them."
+      },
+      "kicker": "GitHub"
+    },
+    {
+      "id": "t-superpowers",
+      "section": "New AI Tools",
+      "headline": "Superpowers",
+      "summary": "An open-source skills framework for coding agents from Jesse Vincent and the team at Prime Radiant. It makes the agent brainstorm and clarify first, present a design in readable chunks, write a plan with exact file paths, then execute with subagents and test-driven development. Installs in [Claude Code](https://www.anthropic.com/claude-code) with `/plugin install superpowers@claude-plugins-official` and has setup steps for [Cursor](https://cursor.com), [Codex](https://openai.com/codex) and others. MIT licensed.",
+      "why_it_matters": "Skills trigger automatically, so you get a disciplined spec-plan-build loop without learning commands.",
+      "links": [
+        {
+          "label": "Superpowers on GitHub",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-16",
+      "audience": "Designers and developers who vibe code and want fewer half-built features",
+      "kicker": "MIT, Shell"
+    },
+    {
+      "id": "t-skills",
+      "section": "New AI Tools",
+      "headline": "Matt Pocock's skills",
+      "summary": "A set of small, composable agent skills from Matt Pocock, pulled from his own setup. Engineering skills include `grill-with-docs`, `tdd`, `diagnosing-bugs`, `to-spec` and `code-review`. Productivity skills include `grill-me` and `handoff`. Install in [Claude Code](https://www.anthropic.com/claude-code) with `claude plugin install mattpocock-skills@claude-plugins-official`, or with `npx skills@latest add mattpocock/skills` elsewhere.",
+      "why_it_matters": "Short, readable skills are easy to fork and edit, which suits teams that want their own conventions.",
+      "links": [
+        {
+          "label": "mattpocock/skills on GitHub",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-16",
+      "audience": "Anyone using a coding agent daily who wants reusable review and spec habits",
+      "kicker": "MIT, Shell"
+    },
+    {
+      "id": "t-figma-plugin",
+      "section": "New AI Tools",
+      "headline": "Figma plugin for Codex",
+      "summary": "The Figma skill bundle inside [openai/plugins](https://github.com/openai/plugins). It turns [Figma](https://www.figma.com) frames into production UI code, creates Code Connect templates, writes design system rules for a project, and creates or updates screens and libraries in Figma.",
+      "why_it_matters": "Closes the loop in both directions: Figma to code and code back to canvas.",
+      "links": [
+        {
+          "label": "Figma plugin source",
+          "url": "https://github.com/openai/plugins/tree/main/plugins/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-16",
+      "audience": "Product designers and front-end developers who use [Codex](https://openai.com/codex)",
+      "kicker": "GitHub"
+    },
+    {
+      "id": "t-decepticon",
+      "section": "New AI Tools",
+      "headline": "Decepticon",
+      "summary": "An open-source autonomous red team agent from BitterSecurity. It runs 16 specialist agents across the kill chain in a Linux sandbox, and can be driven from [Claude Code](https://www.anthropic.com/claude-code) or [Codex](https://openai.com/codex) through an MCP server. It reports 102 of 104 on a public validation benchmark. Apache 2.0, requires [Docker](https://www.docker.com). Use only on systems you have written authorization to test.",
+      "why_it_matters": "A concrete example of a multi-agent pipeline with scoped targets and rules of engagement set up front.",
+      "links": [
+        {
+          "label": "Decepticon on GitHub",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-16",
+      "audience": "Security teams running authorized red team work",
+      "kicker": "Apache 2.0, Python"
+    },
+    {
+      "id": "tr-skills",
+      "section": "Trends to Watch",
+      "headline": "Skills and plugins are the unit of agent work",
+      "summary": "Superpowers, Matt Pocock's skills and the openai/plugins repo all package agent behavior as folders of markdown plus a manifest. Three of the top repos on GitHub trending today are skills collections.",
+      "why_it_matters": "Your team's design review, spec and QA habits can be written once and run in any agent.",
+      "links": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        },
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Write one skill that encodes your design critique checklist."
+      }
+    },
+    {
+      "id": "tr-oversight",
+      "section": "Trends to Watch",
+      "headline": "Independent evaluation is becoming policy",
+      "summary": "[Anthropic](https://www.anthropic.com) is arguing for laws that put outside evaluators inside labs, and for published, unedited findings.",
+      "why_it_matters": "Expect procurement and legal teams to ask which evaluations your model vendor has passed.",
+      "links": [
+        {
+          "label": "Anthropic policy principles",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Skim the seven principles so you know the vocabulary."
+      }
+    },
+    {
+      "id": "tr-behavior",
+      "section": "Trends to Watch",
+      "headline": "Abuse detection is moving to behavior across accounts",
+      "summary": "The Russian recruitment case was caught by viewing many ordinary requests together.",
+      "why_it_matters": "Agent products need telemetry and review designed around sessions and accounts, not single messages.",
+      "links": [
+        {
+          "label": "Anthropic case study",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Map where your product could be misused as a back office."
+      }
+    },
+    {
+      "id": "i-super",
+      "section": "Product Design Inspiration",
+      "headline": "Superpowers: design shown in chunks you can approve",
+      "summary": "Before any code, the agent asks questions and presents the design in short sections for sign-off.",
+      "why_it_matters": "Approval happens at small, reviewable steps, so the user stays in control without reading a wall of text.",
+      "links": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "i-grill",
+      "section": "Product Design Inspiration",
+      "headline": "grill-me: the agent interviews you",
+      "summary": "[Matt Pocock's](https://github.com/mattpocock/skills) `grill-me` and `grill-with-docs` skills flip the usual prompt flow. The agent asks the questions and builds a shared glossary.",
+      "why_it_matters": "It surfaces missing requirements early, which is the same job a good design intake form does.",
+      "links": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "i-manifest",
+      "section": "Product Design Inspiration",
+      "headline": "openai/plugins: one folder, one manifest",
+      "summary": "Each plugin lives in its own folder with a `plugin.json`, optional skills, MCP config and assets.",
+      "why_it_matters": "A predictable structure lets people add a plugin by copying a folder. Constraint makes contribution easy.",
+      "links": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "g-super",
+      "section": "GitHub & Open Source",
+      "headline": "obra/superpowers",
+      "summary": "An agentic skills framework and software development methodology, about 338k stars and 588 stars gained today. Supports many coding agents.",
+      "why_it_matters": "It gives coding agents a repeatable process: brainstorm, plan, test first, review.",
+      "links": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "MIT"
+    },
+    {
+      "id": "g-pocock",
+      "section": "GitHub & Open Source",
+      "headline": "mattpocock/skills",
+      "summary": "Engineering and productivity skills from the author's own agent setup, about 348k stars and 953 gained today.",
+      "why_it_matters": "Small composable skills that work with any model.",
+      "links": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "MIT"
+    },
+    {
+      "id": "g-decep",
+      "section": "GitHub & Open Source",
+      "headline": "BitterSecurity/Decepticon",
+      "summary": "Autonomous red team agent, about 16.3k stars and 1,685 gained today. Its Rust port and desktop app are in progress.",
+      "why_it_matters": "Shows how far scoped multi-agent systems can go, and where the risk lies.",
+      "links": [
+        {
+          "label": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "Apache 2.0"
+    },
+    {
+      "id": "g-plug",
+      "section": "GitHub & Open Source",
+      "headline": "openai/plugins",
+      "summary": "OpenAI's curated Codex plugin examples with a Figma plugin among them, about 9.3k stars.",
+      "why_it_matters": "The reference for how a skill plus app plus MCP bundle is laid out.",
+      "links": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "s-gh",
+      "section": "Social Buzz",
+      "headline": "GitHub trending: skills dominate",
+      "summary": "X, Reddit, Hacker News and Product Hunt were not reachable today. On [GitHub](https://github.com/trending) trending, [obra/superpowers](https://github.com/obra/superpowers), [mattpocock/skills](https://github.com/mattpocock/skills) and [openai/plugins](https://github.com/openai/plugins) all appear.",
+      "why_it_matters": "Developer attention is on process and packaging for agents, not new models.",
+      "links": [
+        {
+          "label": "GitHub trending",
+          "url": "https://github.com/trending"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "GitHub"
+    },
+    {
+      "id": "l-article",
+      "section": "Learning Corner",
+      "headline": "Article: Policy principles for embedding independent evaluators",
+      "summary": "Anthropic's seven principles for evaluator laws.",
+      "why_it_matters": "Short, concrete and readable in 10 minutes. Useful context for any AI-facing product decision.",
+      "links": [
+        {
+          "label": "Read the article",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "10 minutes",
+      "takeaway": {
+        "label": "Learn",
+        "text": "The access, publication and independence principles."
+      }
+    },
+    {
+      "id": "l-gh",
+      "section": "Learning Corner",
+      "headline": "GitHub project: Superpowers",
+      "summary": "Read the README and one skill file.",
+      "why_it_matters": "Shows how a methodology becomes a set of prompts an agent follows.",
+      "links": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "GitHub",
+      "takeaway": {
+        "label": "Learn",
+        "text": "How skill triggering and subagent review work."
+      }
+    },
+    {
+      "id": "l-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: grill-me before you spec",
+      "summary": "Install Matt Pocock's skills, run `/grill-me` on a feature idea, then turn the answers into a one-page spec.",
+      "why_it_matters": "A cheap way to find gaps before design work starts.",
+      "links": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "AI workflow"
+    },
+    {
+      "id": "o-skills",
+      "section": "Opportunities",
+      "headline": "Design-system skills packs",
+      "summary": "Package your design system rules, tokens and review checklists as agent skills, as the Figma plugin does.",
+      "why_it_matters": "Teams adopting agents need this and few designers write it.",
+      "links": [
+        {
+          "label": "openai/plugins Figma plugin",
+          "url": "https://github.com/openai/plugins/tree/main/plugins/figma"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "o-evidence",
+      "section": "Opportunities",
+      "headline": "Evaluation and audit UI",
+      "summary": "Evaluator access and published reports need dashboards and report formats that non-experts can read.",
+      "why_it_matters": "New regulation creates a design brief with few precedents.",
+      "links": [
+        {
+          "label": "Anthropic policy principles",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "o-abuse",
+      "section": "Opportunities",
+      "headline": "Trust and safety flows for agent products",
+      "summary": "Design review queues, account-level signals and appeals.",
+      "why_it_matters": "Case studies like the recruitment network show demand.",
+      "links": [
+        {
+          "label": "Anthropic case study",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "exp",
+      "section": "Today's Experiment",
+      "headline": "Write your first design-review skill",
+      "summary": "Turn your design critique checklist into a skill. Under 30 minutes.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "Claude Code",
+          "url": "https://www.anthropic.com/claude-code"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-16",
+      "kicker": "25 minutes",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Open the skills in [obra/superpowers](https://github.com/obra/superpowers) and read one `SKILL.md` for structure."
+        },
+        {
+          "label": "Step 2 (15 min)",
+          "text": "Write a `SKILL.md` with your five-point design critique checklist and when it should trigger."
+        },
+        {
+          "label": "Step 3 (5 min)",
+          "text": "Run it in [Claude Code](https://www.anthropic.com/claude-code) on a recent screen and edit wherever it misses your intent."
+        }
+      ]
+    }
+  ],
+  "dont_miss": [
+    "Read Anthropic's seven evaluator principles to learn where AI oversight rules are heading.",
+    "Install Superpowers or Matt Pocock's skills and watch how they structure an agent's work.",
+    "Write one design-review skill (today's experiment)."
+  ],
+  "footnote": "Sourced from Anthropic's news pages, GitHub trending and repository READMEs on Dec 16, 2026. X, Reddit, Hacker News, Product Hunt, OpenAI, Google and design-tool sites were not reachable, so those categories are thin or omitted."
+}
