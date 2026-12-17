@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-17",
+  "title": "AI + Product Design Morning Brief",
+  "doc_url": "https://docs.google.com/document/d/1V_3_k9LCrPNLTjwKoJyqRc8ahwhWt3Ky4gcwM_QVzKc/edit",
+  "highlights": [
+    {
+      "headline": "Anthropic, Arm and Janelia release the Model Hardware Standard",
+      "summary": "One interface and per-device safety limits for agents that operate physical devices.",
+      "ref": "ind-mhs"
+    },
+    {
+      "headline": "Claude builds phone widgets from a prompt",
+      "summary": "Beta on Pro, Max and Ultra, with scoped access and a 15 to 60 minute refresh.",
+      "ref": "ux-widgets"
+    },
+    {
+      "headline": "Artifacts: decide the lifespan first",
+      "summary": "The Claude Code team splits ephemeral from living artifacts and keeps the latter fresh.",
+      "ref": "ux-artifacts"
+    },
+    {
+      "headline": "Context Mode leads GitHub weekly trending",
+      "summary": "Keeps tool output out of the context window, with a reported 99.4% median reduction.",
+      "ref": "t-context"
+    },
+    {
+      "headline": "Claude Enterprise gets an Auto model router",
+      "summary": "Picks model and effort from the first message, then pins it to protect the cache.",
+      "ref": "ind-router"
+    }
+  ],
+  "section_notes": {
+    "AI Industry News": "OpenAI, Google and most news sites were not reachable today, so this covers Anthropic's announcements only.",
+    "Product Design & UX": "Figma, Cursor, Framer and other design-tool sites were not reachable, so no first-party updates from them are included.",
+    "Social Buzz": "X, Reddit, Hacker News and Product Hunt were not reachable. The item comes from GitHub trending.",
+    "Learning Corner": "No video or design resource was verified today, so those slots are omitted."
+  },
+  "entries": [
+    {
+      "id": "ind-mhs",
+      "section": "AI Industry News",
+      "headline": "Anthropic, Arm and HHMI Janelia release the Model Hardware Standard in research preview",
+      "summary": "[Anthropic](https://www.anthropic.com) is working with [Arm](https://www.arm.com) and [HHMI Janelia](https://www.janelia.org) on the Model Hardware Standard (MHS), one interface that lets AI agents operate physical devices with safety limits set per device. Arm contributed networking features that extend MHS from single devices to large networks. [Infineon](https://www.infineon.com) is making its chips compatible, [NXP](https://www.nxp.com) is exploring integration, and [Universal Robots](https://www.universal-robots.com) arms can be programmed by agents inside each robot's safety limits. [AWS](https://aws.amazon.com) is adding MHS support to its open-source [Strands Agents](https://strandsagents.com) toolkit. The standard is planned to go open source.",
+      "why_it_matters": "Agents are moving from screens to labs, factories and sensors. A shared control layer with built-in safety limits is the missing piece for any product that lets an agent act on the physical world.",
+      "links": [
+        {
+          "label": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "Dec 16",
+      "takeaway": {
+        "label": "For designers",
+        "text": "Interfaces for agent-operated devices need visible limits, approvals and an obvious stop control. Start sketching those states now."
+      }
+    },
+    {
+      "id": "ind-router",
+      "section": "AI Industry News",
+      "headline": "Claude Enterprise gets Auto, a model router, in beta",
+      "summary": "[Anthropic](https://www.anthropic.com) added Auto, a beta router for [Claude](https://claude.com) Enterprise. Admins can turn it on for a whole organization or for specific roles, and it becomes the default in the model picker. It reads the first message of each new chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus an effort level. The chat then stays on that model to preserve the prompt cache. There is no extra fee, and an Analytics page tracks usage and spend. Members can still switch manually. It is unavailable with zero data retention or customer-managed keys.",
+      "why_it_matters": "Model choice is being removed from the user's plate. Expect chat products to default to routing, with manual selection as the override.",
+      "links": [
+        {
+          "label": "Introducing a model router for Claude Enterprise",
+          "url": "https://claude.com/resources/articles/auto-model-router"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "Dec 14",
+      "takeaway": {
+        "label": "For builders",
+        "text": "Routing on the first message and then pinning the model is a cheap pattern to copy: it controls cost without breaking prompt caching."
+      }
+    },
+    {
+      "id": "ind-plugin-signin",
+      "section": "AI Industry News",
+      "headline": "Plugin developers can add Claude as a sign-in option",
+      "summary": "[Claude](https://claude.com) now lets plugin developers offer sign-in with a Claude account, so users connect to a plugin without creating a separate account. The feature is in beta. The same week [Anthropic](https://www.anthropic.com) shipped a [Salesforce](https://www.salesforce.com) plugin that lets sellers research companies, prepare for calls, review pipeline and draft CRM updates.",
+      "why_it_matters": "Plugins are getting an identity layer. That lowers the friction of the first run, which is where most plugin installs die.",
+      "links": [
+        {
+          "label": "Let users sign up and connect to your plugin with their Claude account",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+        },
+        {
+          "label": "Bringing Salesforce into Claude",
+          "url": "https://claude.com/resources/articles/salesforce-in-claude"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "Dec 16"
+    },
+    {
+      "id": "ux-widgets",
+      "section": "Product Design & UX",
+      "headline": "Claude can now build custom Home Screen widgets on iPhone, iPad and Android",
+      "summary": "[Claude](https://claude.com) builds widgets from a plain description: you state the content and layout, optionally connect an app, and iterate until it looks right. Each widget uses one connected app or approved websites, and Claude asks permission first. Widgets refresh about every 15 to 60 minutes, and updates pause after seven days without opening the app. The beta runs on Pro, Max and Ultra plans and needs iOS 26.4 or later, or Android 12 or later. Android adds scrollable lists, typing into widgets and wallpaper matching. Widgets cannot be shared yet.",
+      "why_it_matters": "a throwaway glanceable surface (meeting prep, launch countdown, scoreboard) now costs one prompt, which makes it a fast way to test whether a piece of information deserves a permanent place in a product.",
+      "links": [
+        {
+          "label": "Make your own phone widgets with Claude",
+          "url": "https://claude.com/resources/articles/make-widgets"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "Dec 14",
+      "why_label": "Practical value"
+    },
+    {
+      "id": "ux-artifacts",
+      "section": "Product Design & UX",
+      "headline": "How the Claude Code team uses Artifacts: decide the lifespan first",
+      "summary": "The [Claude](https://claude.com) team sorts every artifact by how long it stays relevant. Ephemeral ones support one moment (a hypothesis timeline, a meeting whiteboard, a review brief discarded after merge). Living ones are owned and kept fresh through connectors for live data, a visible last-refreshed time and scheduled cloud tasks. Before discarding an ephemeral artifact, save its reusable part as a skill or a permanent tool.",
+      "why_it_matters": "it gives design teams a simple rule for AI-made prototypes and dashboards, so quick throwaways do not quietly become stale sources of truth.",
+      "links": [
+        {
+          "label": "How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "Dec 16",
+      "why_label": "Practical value"
+    },
+    {
+      "id": "t-context",
+      "section": "New AI Tools",
+      "headline": "Context Mode",
+      "summary": "A local plugin for 11 coding agents, including Claude Code and Codex, that keeps tool output out of the context window. It runs commands in a sandbox and indexes the full output in SQLite FTS5, so the agent sees only what it asks for. The project reports a median 99.4% reduction across 36 large tool outputs. License: Elastic License 2.0. Install in Claude Code with `claude plugin marketplace add mksglu/context-mode`.",
+      "why_it_matters": "Long agent sessions fail when logs and file dumps fill the context. This attacks that directly.",
+      "links": [
+        {
+          "label": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 8,
+      "date": "2026-12-17",
+      "kicker": "Elastic 2.0, JavaScript",
+      "audience": "Developers and designers running long coding-agent sessions."
+    },
+    {
+      "id": "t-widgets",
+      "section": "New AI Tools",
+      "headline": "Claude Home Screen widgets",
+      "summary": "Describe a widget in plain language and Claude builds it for your phone, pulling live data from one connected app. Beta on Pro, Max and Ultra plans.",
+      "why_it_matters": "Fastest way to prototype a glanceable surface and live with it for a day.",
+      "links": [
+        {
+          "label": "Make your own phone widgets with Claude",
+          "url": "https://claude.com/resources/articles/make-widgets"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "tool_rating": 7,
+      "date": "2026-12-17",
+      "kicker": "Beta",
+      "audience": "Designers testing glanceable and mobile-first ideas."
+    },
+    {
+      "id": "t-orca",
+      "section": "New AI Tools",
+      "headline": "Orca",
+      "summary": "An open-source desktop app for running a fleet of coding bots on your own Claude Code or Codex subscriptions. Bots take requests from Slack, Linear or GitHub, work in isolated git worktrees and hand back results for review. A mobile app and remote runtime let you steer agents away from your desk. MIT license, about 189k stars.",
+      "why_it_matters": "Parallel agents in separate worktrees is the setup most teams will end up with, and this packages it.",
+      "links": [
+        {
+          "label": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 7,
+      "date": "2026-12-17",
+      "kicker": "MIT, TypeScript",
+      "audience": "Developers and design engineers running several agent tasks at once."
+    },
+    {
+      "id": "t-passenger",
+      "section": "New AI Tools",
+      "headline": "Passenger",
+      "summary": "A free, open-source IDE for C# and .NET built on Avalonia, with a Roslyn editor, its own debugger with Hot Reload, a profiler and XAML tooling. Its MCP server lets Claude Code, Codex and Copilot build, test, debug, profile and commit through the IDE. In `--mcp-attach` mode it asks approval before each change-making call. MIT license.",
+      "why_it_matters": "A clean example of an agent working through real IDE tools with a human approval gate.",
+      "links": [
+        {
+          "label": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": 6,
+      "date": "2026-12-17",
+      "kicker": "MIT, C#",
+      "audience": ".NET and Avalonia developers who want agents inside their IDE."
+    },
+    {
+      "id": "t-router",
+      "section": "New AI Tools",
+      "headline": "Auto model router for Claude Enterprise",
+      "summary": "Picks a Claude model and effort level from the first message of each chat, pinned for the rest of the chat. Admin-controlled, no extra fee, beta.",
+      "why_it_matters": "Useful if your team pays for Enterprise and wants fewer model-picker decisions.",
+      "links": [
+        {
+          "label": "Introducing a model router for Claude Enterprise",
+          "url": "https://claude.com/resources/articles/auto-model-router"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
+      "tool_rating": 6,
+      "date": "2026-12-17",
+      "kicker": "Beta",
+      "audience": "Claude Enterprise admins."
+    },
+    {
+      "id": "tr-physical",
+      "section": "Trends to Watch",
+      "headline": "Agents are getting hands",
+      "summary": "MHS, Strands Agents support and robot-arm partners all point the same way: one interface, per-device safety limits, agents that act on hardware.",
+      "why_it_matters": "The hard design problem moves from what the agent says to what it is allowed to do, and how a person sees and stops it.",
+      "links": [
+        {
+          "label": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Study approval, limit and kill-switch patterns in safety-critical UIs such as lab and industrial controls."
+      }
+    },
+    {
+      "id": "tr-context",
+      "section": "Trends to Watch",
+      "headline": "Context hygiene is a product feature",
+      "summary": "[Context Mode](https://github.com/mksglu/context-mode) topped GitHub's weekly trending list with roughly 6.5k new stars, and Auto routing pins the model to protect the prompt cache. Both are about spending context deliberately.",
+      "why_it_matters": "Cost, speed and quality in agent products now depend on what you keep out of the context window.",
+      "links": [
+        {
+          "label": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "label": "Introducing a model router for Claude Enterprise",
+          "url": "https://claude.com/resources/articles/auto-model-router"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Learn how prompt caching and retrieval over indexed output change what an agent can do in a long session."
+      }
+    },
+    {
+      "id": "tr-fleets",
+      "section": "Trends to Watch",
+      "headline": "From one agent to a managed fleet",
+      "summary": "[Orca](https://github.com/stablyai/orca) ranked among the top weekly trending repos with about 19.9k new stars. It runs many agents in isolated worktrees, fed by Slack, Linear and GitHub.",
+      "why_it_matters": "Work intake, status and review become the interface. The chat box is no longer the whole product.",
+      "links": [
+        {
+          "label": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Practice designing queue, status and review-diff views for parallel agent work."
+      }
+    },
+    {
+      "id": "i-widgets",
+      "section": "Product Design Inspiration",
+      "headline": "Claude widgets: permission, scope and refresh stated up front",
+      "summary": "Each widget is limited to one connected app or approved sites, Claude asks before connecting, and the refresh cadence (15 to 60 minutes) and the seven-day pause are documented.",
+      "why_it_matters": "Scoped access and honest freshness rules build trust in a surface that runs when nobody is looking. [Claude](https://claude.com) states the limits instead of hiding them.",
+      "links": [
+        {
+          "label": "Make your own phone widgets with Claude",
+          "url": "https://claude.com/resources/articles/make-widgets"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "i-fresh",
+      "section": "Product Design Inspiration",
+      "headline": "Living artifacts show when they were last refreshed",
+      "summary": "The [Claude](https://claude.com) team's guidance for living artifacts: show the last-refreshed time, pull from connectors and update on a schedule.",
+      "why_it_matters": "A timestamp turns a dashboard from a claim into evidence. Users can judge for themselves whether to trust it.",
+      "links": [
+        {
+          "label": "How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "i-attach",
+      "section": "Product Design Inspiration",
+      "headline": "Passenger asks before every change-making call",
+      "summary": "In `--mcp-attach` mode [Passenger](https://github.com/Zaneris/passenger) joins the open IDE window and asks approval before each call that changes something. The windowless `--mcp` mode asks nothing and is meant for unattended work.",
+      "why_it_matters": "Two clear modes, attended with approvals and unattended without, let people pick their own risk level and know which one they are in.",
+      "links": [
+        {
+          "label": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "why_label": "Why it works"
+    },
+    {
+      "id": "g-context",
+      "section": "GitHub & Open Source",
+      "headline": "mksglu/context-mode",
+      "summary": "Local plugin that keeps tool output out of the agent's context using a sandbox and SQLite FTS5 search. About 41.8k stars, Elastic License 2.0.",
+      "why_it_matters": "It led GitHub's weekly trending list with about 6.5k new stars, and the 99% context reduction claim is backed by its own benchmark.",
+      "links": [
+        {
+          "label": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "Elastic 2.0, JavaScript"
+    },
+    {
+      "id": "g-orca",
+      "section": "GitHub & Open Source",
+      "headline": "stablyai/orca",
+      "summary": "Runs a fleet of coding bots on your own subscriptions, with isolated worktrees and a mobile companion. About 189k stars, MIT.",
+      "why_it_matters": "About 19.9k stars this week. It fits how people now work: several agents, one reviewer.",
+      "links": [
+        {
+          "label": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "MIT, TypeScript"
+    },
+    {
+      "id": "g-passenger",
+      "section": "GitHub & Open Source",
+      "headline": "Zaneris/passenger",
+      "summary": "Open-source C# and .NET IDE with a built-in MCP server for agents. About 1.9k stars, MIT.",
+      "why_it_matters": "Trending today with an unusually complete agent story: build, test, debug, profile and Hot Reload through MCP, with an approval mode.",
+      "links": [
+        {
+          "label": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "MIT, C#"
+    },
+    {
+      "id": "g-best",
+      "section": "GitHub & Open Source",
+      "headline": "shanraisshan/claude-code-best-practice",
+      "summary": "A guide from casual vibe coding to disciplined agentic engineering: subagents, commands, skills, hooks, MCP, memory, a Research, Plan, Execute, Review, Ship workflow and about 84 tips. About 71.5k stars, MIT.",
+      "why_it_matters": "It reached daily trending with roughly 750 new stars because it turns scattered advice into one reference.",
+      "links": [
+        {
+          "label": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "MIT"
+    },
+    {
+      "id": "s-gh",
+      "section": "Social Buzz",
+      "headline": "GitHub trending this week: context control and agent fleets lead",
+      "summary": "With X, Reddit, Hacker News and Product Hunt unreachable today, the signal comes from [GitHub](https://github.com/trending?since=weekly) weekly trending. [Context Mode](https://github.com/mksglu/context-mode) gained about 6.5k stars, [Orca](https://github.com/stablyai/orca) about 19.9k, and agent memory and skills collections also placed.",
+      "why_it_matters": "Developer attention is on keeping long agent sessions cheap and running many of them in parallel.",
+      "links": [
+        {
+          "label": "GitHub trending, weekly",
+          "url": "https://github.com/trending?since=weekly"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "GitHub"
+    },
+    {
+      "id": "l-article",
+      "section": "Learning Corner",
+      "headline": "How the Claude Code team uses Artifacts",
+      "summary": "A short piece on separating ephemeral artifacts from living ones and keeping the living ones fresh.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "5 minutes",
+      "takeaway": {
+        "label": "Learn",
+        "text": "A lifespan question to ask before building any AI-generated prototype or dashboard."
+      }
+    },
+    {
+      "id": "l-gh",
+      "section": "Learning Corner",
+      "headline": "shanraisshan/claude-code-best-practice",
+      "summary": "A single reference for subagents, hooks, MCP, memory and workflow patterns.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "GitHub",
+      "takeaway": {
+        "label": "Learn",
+        "text": "Read the workflow section and the tips on context and sessions first."
+      }
+    },
+    {
+      "id": "l-flow",
+      "section": "Learning Corner",
+      "headline": "AI workflow: lifespan-first artifacts",
+      "summary": "Ask Claude to build an artifact, label it ephemeral or living, and for living ones add a connector, a last-refreshed stamp and a scheduled refresh. For ephemeral ones, save the reusable format as a skill before discarding.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "AI workflow"
+    },
+    {
+      "id": "o-widgets",
+      "section": "Opportunities",
+      "headline": "Glanceable AI surfaces",
+      "summary": "Widgets built from a prompt make small, personal surfaces cheap. Product designers can offer templates, data-scope choices and refresh controls for them.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Make your own phone widgets with Claude",
+          "url": "https://claude.com/resources/articles/make-widgets"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17"
+    },
+    {
+      "id": "o-physical",
+      "section": "Opportunities",
+      "headline": "Control UIs for agent-operated hardware",
+      "summary": "MHS needs interfaces that show device limits, pending actions and a stop control. Few designers have done this work, so early portfolio pieces stand out.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ],
+      "image_url": null,
+      "tool_rating": null,
+      "date": "2026-12-17"
+    },
+    {
+      "id": "o-fresh",
+      "section": "Opportunities",
+      "headline": "Artifact governance patterns",
+      "summary": "Teams will accumulate AI-made dashboards. Design ownership, expiry and freshness indicators, then package them as a template or skill.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17"
+    },
+    {
+      "id": "o-signin",
+      "section": "Opportunities",
+      "headline": "First-run flows for plugins",
+      "summary": "Sign-in with Claude shortens plugin onboarding. Design the consent, scope and first-success moments for a plugin in your product area.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Let users sign up and connect to your plugin with their Claude account",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17"
+    },
+    {
+      "id": "exp",
+      "section": "Today's Experiment",
+      "headline": "Build one widget and critique it",
+      "summary": "Use [Claude](https://claude.com) on your phone to build a widget for something you check daily, then judge it against three criteria.",
+      "why_it_matters": null,
+      "links": [
+        {
+          "label": "Make your own phone widgets with Claude",
+          "url": "https://claude.com/resources/articles/make-widgets"
+        }
+      ],
+      "image_url": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+      "tool_rating": null,
+      "date": "2026-12-17",
+      "kicker": "25 minutes",
+      "steps": [
+        {
+          "label": "Step 1 (5 min)",
+          "text": "Write one sentence on the decision the widget should help you make."
+        },
+        {
+          "label": "Step 2 (10 min)",
+          "text": "Ask Claude for the widget, connect one app, and iterate on layout twice."
+        },
+        {
+          "label": "Step 3 (10 min)",
+          "text": "Check after an hour: Is the data fresh enough? Is the key number readable in two seconds? What would you cut?"
+        }
+      ]
+    }
+  ],
+  "dont_miss": [
+    "Read Anthropic's Model Hardware Standard post to see how agent control of physical devices is being standardized.",
+    "Read how the Claude Code team uses Artifacts and apply the lifespan question to your own prototypes.",
+    "Try Claude's phone widgets for a 25 minute design critique."
+  ],
+  "footnote": "Sourced from Anthropic's news pages, Claude's resource articles, GitHub trending and repository READMEs on Dec 17, 2026. X, Reddit, Hacker News, Product Hunt, OpenAI, Google and design-tool sites were not reachable, so those categories are thin or omitted."
+}
